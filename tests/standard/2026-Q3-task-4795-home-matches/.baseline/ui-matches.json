@@ -62,6 +62,15 @@
     "scoreText": null,
     "seenAt": "2026-11-26T10:01:48.768Z"
   },
+  "1ztvu6lf5w1wv9p": {
+    "id": "1ztvu6lf5w1wv9p",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Limonest",
+    "awayTeam": "Hauts Lyonnais",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
   "1ztvu6lf5w7ov9p": {
     "id": "1ztvu6lf5w7ov9p",
     "date": "2026-11-28",
@@ -79,15 +88,6 @@
     "awayTeam": "Riviera",
     "scoreText": null,
     "seenAt": "2026-11-28T09:25:43.762Z"
-  },
-  "1ztvu6lfmnz6v9p": {
-    "id": "1ztvu6lfmnz6v9p",
-    "date": "2026-11-18",
-    "uiState": "upcoming",
-    "homeTeam": "Badajoz",
-    "awayTeam": "Tenerife",
-    "scoreText": null,
-    "seenAt": "2026-11-18T09:05:30.068Z"
   },
   "270vqal55jrzw0m": {
     "id": "270vqal55jrzw0m",
@@ -223,6 +223,15 @@
     "awayTeam": "Levski Sofia",
     "scoreText": null,
     "seenAt": "2026-11-26T10:01:48.768Z"
+  },
+  "4m9appl683r5r6b": {
+    "id": "4m9appl683r5r6b",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Dortmund",
+    "awayTeam": "Leverkusen",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
   },
   "4m9appl68e88r6b": {
     "id": "4m9appl68e88r6b",
@@ -379,12 +388,12 @@
   },
   "54cvbmlf1e3hvp4": {
     "id": "54cvbmlf1e3hvp4",
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "uiState": "upcoming",
     "homeTeam": "Biesheim",
     "awayTeam": "Besancon",
     "scoreText": null,
-    "seenAt": "2026-11-28T09:25:43.762Z"
+    "seenAt": "2026-11-29T09:23:17.365Z"
   },
   "54cvbmlf1k26vp4": {
     "id": "54cvbmlf1k26vp4",
@@ -449,6 +458,24 @@
     "scoreText": null,
     "seenAt": "2026-11-22T08:46:31.831Z"
   },
+  "5z3v0blc120hvu6": {
+    "id": "5z3v0blc120hvu6",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Kellermann",
+    "awayTeam": "Sochaux",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
+  "5z3v0blc12a3vu6": {
+    "id": "5z3v0blc12a3vu6",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Nantes",
+    "awayTeam": "Nueillaubiers",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
   "5z3v0blc12s3vu6": {
     "id": "5z3v0blc12s3vu6",
     "date": "2026-11-28",
@@ -457,15 +484,6 @@
     "awayTeam": "Clermont",
     "scoreText": null,
     "seenAt": "2026-11-28T09:25:43.762Z"
-  },
-  "623z28l5hl8mvx5": {
-    "id": "623z28l5hl8mvx5",
-    "date": "2026-11-18",
-    "uiState": "live",
-    "homeTeam": "Portugalete",
-    "awayTeam": "Real Union",
-    "scoreText": null,
-    "seenAt": "2026-11-18T09:05:30.068Z"
   },
   "623z28l5w5rmvx5": {
     "id": "623z28l5w5rmvx5",
@@ -502,6 +520,15 @@
     "awayTeam": "Pontivyen",
     "scoreText": null,
     "seenAt": "2026-11-28T09:25:43.762Z"
+  },
+  "623z28l5wlr7vx5": {
+    "id": "623z28l5wlr7vx5",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Cruz Azul",
+    "awayTeam": "Leon",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
   },
   "623z28le7l3fvx5": {
     "id": "623z28le7l3fvx5",
@@ -566,6 +593,15 @@
     "scoreText": null,
     "seenAt": "2026-11-22T08:46:31.831Z"
   },
+  "6hqac9lu3osovme": {
+    "id": "6hqac9lu3osovme",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Deportivo",
+    "awayTeam": "Barcelona",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
   "6hqac9lufd3fvme": {
     "id": "6hqac9lufd3fvme",
     "date": "2026-11-26",
@@ -602,6 +638,15 @@
     "scoreText": null,
     "seenAt": "2026-11-26T10:01:48.768Z"
   },
+  "6hqac9lum546vme": {
+    "id": "6hqac9lum546vme",
+    "date": "2026-11-29",
+    "uiState": "live",
+    "homeTeam": "Brighton",
+    "awayTeam": "Newcastle",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
   "6hqac9lum5n6vme": {
     "id": "6hqac9lum5n6vme",
     "date": "2026-11-22",
@@ -619,6 +664,15 @@
     "awayTeam": "Genoa",
     "scoreText": null,
     "seenAt": "2026-11-22T08:46:31.831Z"
+  },
+  "6hqac9lumwg5vme": {
+    "id": "6hqac9lumwg5vme",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Como",
+    "awayTeam": "Juventus",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
   },
   "7kbz8iln2820r9b": {
     "id": "7kbz8iln2820r9b",
@@ -665,6 +719,15 @@
     "scoreText": null,
     "seenAt": "2026-11-26T10:01:48.768Z"
   },
+  "7kbz8ilul459r9b": {
+    "id": "7kbz8ilul459r9b",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Sassuolo",
+    "awayTeam": "Napoli",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
   "7kbz8ilul9yer9b": {
     "id": "7kbz8ilul9yer9b",
     "date": "2026-11-21",
@@ -701,6 +764,15 @@
     "scoreText": null,
     "seenAt": "2026-11-21T08:46:16.378Z"
   },
+  "7xdat6l394mov72": {
+    "id": "7xdat6l394mov72",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Lyon",
+    "awayTeam": "Monaco",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
   "7xdat6l398mwv72": {
     "id": "7xdat6l398mwv72",
     "date": "2026-11-28",
@@ -709,6 +781,24 @@
     "awayTeam": "Parma",
     "scoreText": null,
     "seenAt": "2026-11-28T09:25:43.762Z"
+  },
+  "7xdat6l398nwv72": {
+    "id": "7xdat6l398nwv72",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Udinese",
+    "awayTeam": "Fiorentina",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
+  "7xdat6l39nzav72": {
+    "id": "7xdat6l39nzav72",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Fulham",
+    "awayTeam": "Bournemouth",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
   },
   "7xdat6l3rgckv72": {
     "id": "7xdat6l3rgckv72",
@@ -728,6 +818,15 @@
     "scoreText": null,
     "seenAt": "2026-11-28T09:25:43.762Z"
   },
+  "7xdat6lf6g17v72": {
+    "id": "7xdat6lf6g17v72",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Guadalajara",
+    "awayTeam": "Pachuca",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
   "7xdat6lf6j52v72": {
     "id": "7xdat6lf6j52v72",
     "date": "2026-11-28",
@@ -736,6 +835,15 @@
     "awayTeam": "Villefranche",
     "scoreText": null,
     "seenAt": "2026-11-28T09:25:43.762Z"
+  },
+  "7xdat6lf6jbkv72": {
+    "id": "7xdat6lf6jbkv72",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "RC Chambery",
+    "awayTeam": "Genets Anglet",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
   },
   "7xdat6lf6jo2v72": {
     "id": "7xdat6lf6jo2v72",
@@ -755,6 +863,33 @@
     "scoreText": null,
     "seenAt": "2026-11-25T10:26:19.424Z"
   },
+  "9zuz9plclo8qrm3": {
+    "id": "9zuz9plclo8qrm3",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Arsenal",
+    "awayTeam": "Man City",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
+  "9zuz9plcw1q8rm3": {
+    "id": "9zuz9plcw1q8rm3",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Celta",
+    "awayTeam": "Villarreal",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
+  "9zuz9plr821mrm3": {
+    "id": "9zuz9plr821mrm3",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Endoume",
+    "awayTeam": "Etoile",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
   "9zuz9plr82q7rm3": {
     "id": "9zuz9plr82q7rm3",
     "date": "2026-11-28",
@@ -763,15 +898,6 @@
     "awayTeam": "QRM",
     "scoreText": null,
     "seenAt": "2026-11-28T09:25:43.762Z"
-  },
-  "a8qv3rleo4oar1c": {
-    "id": "a8qv3rleo4oar1c",
-    "date": "2026-11-18",
-    "uiState": "upcoming",
-    "homeTeam": "Minera",
-    "awayTeam": "Cartagena",
-    "scoreText": null,
-    "seenAt": "2026-11-18T09:05:30.068Z"
   },
   "a8qv3rles1nar1c": {
     "id": "a8qv3rles1nar1c",
@@ -808,6 +934,15 @@
     "awayTeam": "San Luis",
     "scoreText": null,
     "seenAt": "2026-11-20T09:09:53.754Z"
+  },
+  "a8qv3rlqler7r1c": {
+    "id": "a8qv3rlqler7r1c",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Crystal Palace",
+    "awayTeam": "Hull",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
   },
   "a8qv3rlqlk54r1c": {
     "id": "a8qv3rlqlk54r1c",
@@ -953,6 +1088,15 @@
     "scoreText": null,
     "seenAt": "2026-11-28T09:25:43.762Z"
   },
+  "b44vv3l36yaerxp": {
+    "id": "b44vv3l36yaerxp",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Auxerre",
+    "awayTeam": "Marseille",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
   "b44vv3l3f728rxp": {
     "id": "b44vv3l3f728rxp",
     "date": "2026-11-26",
@@ -979,6 +1123,15 @@
     "awayTeam": "Real Betis",
     "scoreText": null,
     "seenAt": "2026-11-21T08:46:16.378Z"
+  },
+  "b44vv3l3vkjfrxp": {
+    "id": "b44vv3l3vkjfrxp",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Hoffenheim",
+    "awayTeam": "Augsburg",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
   },
   "b44vv3lk167yrxp": {
     "id": "b44vv3lk167yrxp",
@@ -1024,15 +1177,6 @@
     "awayTeam": "Le Puy 43",
     "scoreText": null,
     "seenAt": "2026-11-27T10:07:31.339Z"
-  },
-  "b44vv3lkd753rxp": {
-    "id": "b44vv3lkd753rxp",
-    "date": "2026-11-18",
-    "uiState": "live",
-    "homeTeam": "Utebo",
-    "awayTeam": "Sabadell",
-    "scoreText": null,
-    "seenAt": "2026-11-18T09:05:30.068Z"
   },
   "cq0afil0rgzfv78": {
     "id": "cq0afil0rgzfv78",
@@ -1133,15 +1277,6 @@
     "scoreText": null,
     "seenAt": "2026-11-24T11:36:13.362Z"
   },
-  "gk7aeql4d8zov0f": {
-    "id": "gk7aeql4d8zov0f",
-    "date": "2026-11-18",
-    "uiState": "upcoming",
-    "homeTeam": "Alcoyano",
-    "awayTeam": "Mallorca",
-    "scoreText": null,
-    "seenAt": "2026-11-18T09:05:30.068Z"
-  },
   "gk7aeql4sw7av0f": {
     "id": "gk7aeql4sw7av0f",
     "date": "2026-11-28",
@@ -1187,6 +1322,15 @@
     "scoreText": null,
     "seenAt": "2026-11-26T10:01:48.768Z"
   },
+  "go6v7il6252xrxk": {
+    "id": "go6v7il6252xrxk",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Les Ulis",
+    "awayTeam": "Linas-Montlhery",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
   "go6v7il6253hrxk": {
     "id": "go6v7il6253hrxk",
     "date": "2026-11-28",
@@ -1214,6 +1358,24 @@
     "scoreText": null,
     "seenAt": "2026-11-26T10:01:48.768Z"
   },
+  "go6v7ilsh1sorxk": {
+    "id": "go6v7ilsh1sorxk",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Valencia",
+    "awayTeam": "Osasuna",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
+  "go6v7ilshobzrxk": {
+    "id": "go6v7ilshobzrxk",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Freiburg",
+    "awayTeam": "Leipzig",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
   "go6v7ilsl38erxk": {
     "id": "go6v7ilsl38erxk",
     "date": "2026-11-28",
@@ -1222,6 +1384,15 @@
     "awayTeam": "Lille",
     "scoreText": null,
     "seenAt": "2026-11-28T09:25:43.762Z"
+  },
+  "go6v7ilslzqmrxk": {
+    "id": "go6v7ilslzqmrxk",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Sunderland",
+    "awayTeam": "Tottenham",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
   },
   "go6v7ilslzylrxk": {
     "id": "go6v7ilslzylrxk",
@@ -1376,6 +1547,15 @@
     "scoreText": null,
     "seenAt": "2026-11-28T09:25:43.762Z"
   },
+  "mx7a61l2te65wi4": {
+    "id": "mx7a61l2te65wi4",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "St Paul en Jarez",
+    "awayTeam": "Chassieu Decines",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
   "mx7a61lrljhawi4": {
     "id": "mx7a61lrljhawi4",
     "date": "2026-11-28",
@@ -1384,6 +1564,15 @@
     "awayTeam": "Lorient",
     "scoreText": null,
     "seenAt": "2026-11-28T09:25:43.762Z"
+  },
+  "mx7a61lrll1qwi4": {
+    "id": "mx7a61lrll1qwi4",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Roma",
+    "awayTeam": "Monza",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
   },
   "mx7a61lrllbowi4": {
     "id": "mx7a61lrllbowi4",
@@ -1483,6 +1672,15 @@
     "awayTeam": "Toluca",
     "scoreText": null,
     "seenAt": "2026-11-28T09:25:43.762Z"
+  },
+  "n97akmln213wwnv": {
+    "id": "n97akmln213wwnv",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Real Sociedad",
+    "awayTeam": "Sevilla",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
   },
   "n97akmln3l1awnv": {
     "id": "n97akmln3l1awnv",
@@ -1619,6 +1817,15 @@
     "scoreText": null,
     "seenAt": "2026-11-28T09:25:43.762Z"
   },
+  "o6jamrlrwznhw7q": {
+    "id": "o6jamrlrwznhw7q",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Rochefort FC",
+    "awayTeam": "Stade Bordelais",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
+  },
   "o8tzjglnd742w47": {
     "id": "o8tzjglnd742w47",
     "date": "2026-11-26",
@@ -1645,6 +1852,15 @@
     "awayTeam": "Roma",
     "scoreText": null,
     "seenAt": "2026-11-25T10:26:19.424Z"
+  },
+  "o8tzjglnh0y6w47": {
+    "id": "o8tzjglnh0y6w47",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Toulouse",
+    "awayTeam": "Rennes",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
   },
   "o8tzjglnhkqpw47": {
     "id": "o8tzjglnhkqpw47",
@@ -1690,6 +1906,15 @@
     "awayTeam": "Nancy",
     "scoreText": null,
     "seenAt": "2026-11-28T09:25:43.762Z"
+  },
+  "o8tzjglqvvaow47": {
+    "id": "o8tzjglqvvaow47",
+    "date": "2026-11-29",
+    "uiState": "upcoming",
+    "homeTeam": "Talange",
+    "awayTeam": "Oberlauterbach",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
   },
   "q69zrnl10lcevee": {
     "id": "q69zrnl10lcevee",
@@ -1817,14 +2042,14 @@
     "scoreText": null,
     "seenAt": "2026-11-28T09:25:43.762Z"
   },
-  "sybadnlsxd9fwhq": {
-    "id": "sybadnlsxd9fwhq",
-    "date": "2026-11-18",
+  "sybadnlso6qwwhq": {
+    "id": "sybadnlso6qwwhq",
+    "date": "2026-11-29",
     "uiState": "upcoming",
-    "homeTeam": "Reus",
-    "awayTeam": "Barakaldo",
+    "homeTeam": "La Tamponnaise",
+    "awayTeam": "Angouleme",
     "scoreText": null,
-    "seenAt": "2026-11-18T09:05:30.068Z"
+    "seenAt": "2026-11-29T09:23:17.365Z"
   },
   "ykcv4ill42g5w5u": {
     "id": "ykcv4ill42g5w5u",
@@ -1843,6 +2068,15 @@
     "awayTeam": "Villarreal",
     "scoreText": null,
     "seenAt": "2026-11-22T08:46:31.831Z"
+  },
+  "ykcv4illw6mww5u": {
+    "id": "ykcv4illw6mww5u",
+    "date": "2026-11-29",
+    "uiState": "live",
+    "homeTeam": "Everton",
+    "awayTeam": "Liverpool",
+    "scoreText": null,
+    "seenAt": "2026-11-29T09:23:17.365Z"
   },
   "ykcv4illw8q9w5u": {
     "id": "ykcv4illw8q9w5u",
