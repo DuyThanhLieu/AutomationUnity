@@ -278,6 +278,15 @@
     "scoreText": null,
     "seenAt": "2026-11-28T09:25:43.762Z"
   },
+  "4m9appl6x60xr6b": {
+    "id": "4m9appl6x60xr6b",
+    "date": "2026-11-30",
+    "uiState": "upcoming",
+    "homeTeam": "Cagliari",
+    "awayTeam": "Milan",
+    "scoreText": null,
+    "seenAt": "2026-11-30T10:32:58.562Z"
+  },
   "4m9appl6xlcer6b": {
     "id": "4m9appl6xlcer6b",
     "date": "2026-11-21",
@@ -881,6 +890,15 @@
     "scoreText": null,
     "seenAt": "2026-11-29T09:23:17.365Z"
   },
+  "9zuz9plr369krm3": {
+    "id": "9zuz9plr369krm3",
+    "date": "2026-11-30",
+    "uiState": "upcoming",
+    "homeTeam": "Germany U23(W)",
+    "awayTeam": "USA U23(W)",
+    "scoreText": null,
+    "seenAt": "2026-11-30T10:32:58.562Z"
+  },
   "9zuz9plr821mrm3": {
     "id": "9zuz9plr821mrm3",
     "date": "2026-11-29",
@@ -1070,6 +1088,15 @@
     "scoreText": null,
     "seenAt": "2026-11-22T08:46:31.831Z"
   },
+  "b1ta1ll5s1rxvff": {
+    "id": "b1ta1ll5s1rxvff",
+    "date": "2026-11-30",
+    "uiState": "live",
+    "homeTeam": "Espanyol",
+    "awayTeam": "Getafe",
+    "scoreText": null,
+    "seenAt": "2026-11-30T10:32:58.562Z"
+  },
   "b1ta1ll6t2o9vff": {
     "id": "b1ta1ll6t2o9vff",
     "date": "2026-11-28",
@@ -1177,15 +1204,6 @@
     "awayTeam": "Le Puy 43",
     "scoreText": null,
     "seenAt": "2026-11-27T10:07:31.339Z"
-  },
-  "cq0afil0rgzfv78": {
-    "id": "cq0afil0rgzfv78",
-    "date": "2026-11-19",
-    "uiState": "live",
-    "homeTeam": "Orlando",
-    "awayTeam": "Cincinnati",
-    "scoreText": null,
-    "seenAt": "2026-11-19T09:28:23.531Z"
   },
   "cq0afil0rk5lv78": {
     "id": "cq0afil0rk5lv78",
@@ -1384,6 +1402,15 @@
     "awayTeam": "Lille",
     "scoreText": null,
     "seenAt": "2026-11-28T09:25:43.762Z"
+  },
+  "go6v7ilsl494rxk": {
+    "id": "go6v7ilsl494rxk",
+    "date": "2026-11-30",
+    "uiState": "upcoming",
+    "homeTeam": "Lecce",
+    "awayTeam": "Atalanta",
+    "scoreText": null,
+    "seenAt": "2026-11-30T10:32:58.562Z"
   },
   "go6v7ilslzqmrxk": {
     "id": "go6v7ilslzqmrxk",
@@ -2086,15 +2113,6 @@
     "awayTeam": "Toulouse",
     "scoreText": null,
     "seenAt": "2026-11-21T08:46:16.378Z"
-  },
-  "ykcv4ilr2eomw5u": {
-    "id": "ykcv4ilr2eomw5u",
-    "date": "2026-11-19",
-    "uiState": "upcoming",
-    "homeTeam": "Seattle",
-    "awayTeam": "Salt Lake",
-    "scoreText": null,
-    "seenAt": "2026-11-19T09:28:23.531Z"
   },
   "ykcv4ilr2nzkw5u": {
     "id": "ykcv4ilr2nzkw5u",
