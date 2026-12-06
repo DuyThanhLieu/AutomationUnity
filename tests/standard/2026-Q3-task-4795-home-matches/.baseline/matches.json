@@ -58,30 +58,16 @@
   "1ztvu6l8r7zhv9p": {
     "id": "1ztvu6l8r7zhv9p",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 2,
+    "awayDisplay": 0,
     "startTimestamp": 1796479200,
     "homeTeam": "Monza",
     "awayTeam": "Como",
     "tournament": "Serie A",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
-  },
-  "1ztvu6l8rjq9v9p": {
-    "id": "1ztvu6l8rjq9v9p",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 0,
-    "awayDisplay": 0,
-    "startTimestamp": 1795273200,
-    "homeTeam": "Aston Villa",
-    "awayTeam": "Sunderland",
-    "tournament": "Premier League",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "1ztvu6l8ro5qv9p": {
     "id": "1ztvu6l8ro5qv9p",
@@ -95,7 +81,7 @@
     "awayTeam": "Crystal Palace",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "1ztvu6l8rvqfv9p": {
     "id": "1ztvu6l8rvqfv9p",
@@ -109,7 +95,7 @@
     "awayTeam": "Nice",
     "tournament": "Ligue 1",
     "firstSeenAt": "2026-12-05T09:46:23.756Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "1ztvu6l8v8a2v9p": {
     "id": "1ztvu6l8v8a2v9p",
@@ -123,21 +109,21 @@
     "awayTeam": "Khanh Hoa",
     "tournament": "V.League 2",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "1ztvu6l8w25hv9p": {
     "id": "1ztvu6l8w25hv9p",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 1,
+    "awayDisplay": 1,
     "startTimestamp": 1796482800,
     "homeTeam": "Norwich",
     "awayTeam": "Wrexham",
     "tournament": "Championship",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "1ztvu6l8w2nhv9p": {
     "id": "1ztvu6l8w2nhv9p",
@@ -152,20 +138,6 @@
     "tournament": "Championship",
     "firstSeenAt": "2026-11-24T11:36:11.486Z",
     "lastSeenAt": "2026-11-29T09:23:14.797Z"
-  },
-  "1ztvu6l8w5rev9p": {
-    "id": "1ztvu6l8w5rev9p",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 1,
-    "awayDisplay": 0,
-    "startTimestamp": 1795271400,
-    "homeTeam": "Frankfurt",
-    "awayTeam": "Hoffenheim",
-    "tournament": "Bundesliga",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
   },
   "1ztvu6l8w5slv9p": {
     "id": "1ztvu6l8w5slv9p",
@@ -193,21 +165,21 @@
     "awayTeam": "Al-Ettifaq",
     "tournament": "Professional League",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "1ztvu6lf5879v9p": {
     "id": "1ztvu6lf5879v9p",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 2,
+    "awayDisplay": 1,
     "startTimestamp": 1796482800,
     "homeTeam": "Wigan",
     "awayTeam": "Barnsley",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "1ztvu6lf5w1wv9p": {
     "id": "1ztvu6lf5w1wv9p",
@@ -263,7 +235,7 @@
     "awayTeam": "Mallorca",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "270vqal5248hw0m": {
     "id": "270vqal5248hw0m",
@@ -277,7 +249,7 @@
     "awayTeam": "Cincinnati",
     "tournament": "Major League Soccer",
     "firstSeenAt": "2026-12-05T09:46:23.756Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "270vqal52758w0m": {
     "id": "270vqal52758w0m",
@@ -291,7 +263,7 @@
     "awayTeam": "Cadiz",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "270vqal55jrzw0m": {
     "id": "270vqal55jrzw0m",
@@ -338,16 +310,16 @@
   "270vqal55wrfw0m": {
     "id": "270vqal55wrfw0m",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 3,
+    "awayDisplay": 2,
     "startTimestamp": 1796482800,
     "homeTeam": "Shrewsbury",
     "awayTeam": "Burton",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "270vqalr7emlw0m": {
     "id": "270vqalr7emlw0m",
@@ -408,16 +380,16 @@
   "270vqalrf36mw0m": {
     "id": "270vqalrf36mw0m",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 3,
+    "awayDisplay": 1,
     "startTimestamp": 1796473800,
     "homeTeam": "Bolton",
     "awayTeam": "Blackburn",
     "tournament": "Championship",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "270vqalrf37mw0m": {
     "id": "270vqalrf37mw0m",
@@ -460,6 +432,20 @@
     "tournament": "UEFA Champions League",
     "firstSeenAt": "2026-11-24T11:36:11.486Z",
     "lastSeenAt": "2026-11-29T09:23:14.797Z"
+  },
+  "270vqalrrg6yw0m": {
+    "id": "270vqalrrg6yw0m",
+    "date": "2026-12-08",
+    "statusCode": 0,
+    "statusType": "not_started",
+    "homeDisplay": null,
+    "awayDisplay": null,
+    "startTimestamp": 1796745600,
+    "homeTeam": "Hussein Irbid",
+    "awayTeam": "Al-Seeb",
+    "tournament": "AFC Champions League 2",
+    "firstSeenAt": "2026-12-06T09:27:40.086Z",
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "270vqalrrgrfw0m": {
     "id": "270vqalrrgrfw0m",
@@ -559,6 +545,20 @@
     "firstSeenAt": "2026-11-23T09:45:11.163Z",
     "lastSeenAt": "2026-11-28T09:25:42.743Z"
   },
+  "4m9appl66368r6b": {
+    "id": "4m9appl66368r6b",
+    "date": "2026-12-08",
+    "statusCode": 0,
+    "statusType": "not_started",
+    "homeDisplay": null,
+    "awayDisplay": null,
+    "startTimestamp": 1796745600,
+    "homeTeam": "Al-Garrafa",
+    "awayTeam": "Al Nassr",
+    "tournament": "AFC Champions League",
+    "firstSeenAt": "2026-12-06T09:27:40.086Z",
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
+  },
   "4m9appl66o7mr6b": {
     "id": "4m9appl66o7mr6b",
     "date": "2026-11-25",
@@ -627,7 +627,7 @@
     "awayTeam": "Dortmund",
     "tournament": "Bundesliga",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "4m9appl68e88r6b": {
     "id": "4m9appl68e88r6b",
@@ -646,16 +646,16 @@
   "4m9appl68em8r6b": {
     "id": "4m9appl68em8r6b",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 2,
+    "awayDisplay": 1,
     "startTimestamp": 1796483700,
     "homeTeam": "Rayo Vallecano",
     "awayTeam": "Levante",
     "tournament": "La Liga",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "4m9appl68eo8r6b": {
     "id": "4m9appl68eo8r6b",
@@ -685,20 +685,6 @@
     "firstSeenAt": "2026-11-26T10:01:46.396Z",
     "lastSeenAt": "2026-11-30T10:32:55.893Z"
   },
-  "4m9appl68z9xr6b": {
-    "id": "4m9appl68z9xr6b",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 0,
-    "awayDisplay": 1,
-    "startTimestamp": 1795273200,
-    "homeTeam": "Lincoln",
-    "awayTeam": "Wrexham",
-    "tournament": "Championship",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
-  },
   "4m9appl6d5g4r6b": {
     "id": "4m9appl6d5g4r6b",
     "date": "2026-11-27",
@@ -727,34 +713,6 @@
     "firstSeenAt": "2026-11-26T10:01:46.396Z",
     "lastSeenAt": "2026-11-30T10:32:55.893Z"
   },
-  "4m9appl6x047r6b": {
-    "id": "4m9appl6x047r6b",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 3,
-    "awayDisplay": 2,
-    "startTimestamp": 1795273200,
-    "homeTeam": "Coventry",
-    "awayTeam": "Crystal Palace",
-    "tournament": "Premier League",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
-  },
-  "4m9appl6x097r6b": {
-    "id": "4m9appl6x097r6b",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 1,
-    "awayDisplay": 1,
-    "startTimestamp": 1795264200,
-    "homeTeam": "Man City",
-    "awayTeam": "Fulham",
-    "tournament": "Premier League",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
-  },
   "4m9appl6x0afr6b": {
     "id": "4m9appl6x0afr6b",
     "date": "2026-12-03",
@@ -767,7 +725,7 @@
     "awayTeam": "Sunderland",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "4m9appl6x0cfr6b": {
     "id": "4m9appl6x0cfr6b",
@@ -1007,20 +965,6 @@
     "firstSeenAt": "2026-11-22T08:46:29.319Z",
     "lastSeenAt": "2026-11-27T10:07:28.913Z"
   },
-  "54cvbml3rd62vp4": {
-    "id": "54cvbml3rd62vp4",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 1,
-    "awayDisplay": 1,
-    "startTimestamp": 1795273200,
-    "homeTeam": "West Ham",
-    "awayTeam": "Preston",
-    "tournament": "Championship",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
-  },
   "54cvbml3rdr2vp4": {
     "id": "54cvbml3rdr2vp4",
     "date": "2026-11-28",
@@ -1061,7 +1005,7 @@
     "awayTeam": "Elche",
     "tournament": "La Liga",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "54cvbmlf1e3hvp4": {
     "id": "54cvbmlf1e3hvp4",
@@ -1091,6 +1035,34 @@
     "firstSeenAt": "2026-11-30T10:32:55.893Z",
     "lastSeenAt": "2026-12-05T09:46:23.756Z"
   },
+  "5z3v0bl2047yvu6": {
+    "id": "5z3v0bl2047yvu6",
+    "date": "2026-12-08",
+    "statusCode": 0,
+    "statusType": "not_started",
+    "homeDisplay": null,
+    "awayDisplay": null,
+    "startTimestamp": 1796667300,
+    "homeTeam": "Al-Sadd",
+    "awayTeam": "Al Jawiya",
+    "tournament": "AFC Champions League",
+    "firstSeenAt": "2026-12-06T09:27:40.086Z",
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
+  },
+  "5z3v0bl204awvu6": {
+    "id": "5z3v0bl204awvu6",
+    "date": "2026-12-08",
+    "statusCode": 0,
+    "statusType": "not_started",
+    "homeDisplay": null,
+    "awayDisplay": null,
+    "startTimestamp": 1796667300,
+    "homeTeam": "Al-Hilal",
+    "awayTeam": "Al-Ain",
+    "tournament": "AFC Champions League",
+    "firstSeenAt": "2026-12-06T09:27:40.086Z",
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
+  },
   "5z3v0bl204cyvu6": {
     "id": "5z3v0bl204cyvu6",
     "date": "2026-12-03",
@@ -1103,7 +1075,7 @@
     "awayTeam": "Svay Rieng",
     "tournament": "AFC Champions League 2",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "5z3v0bl204swvu6": {
     "id": "5z3v0bl204swvu6",
@@ -1192,16 +1164,16 @@
   "5z3v0bl27gjqvu6": {
     "id": "5z3v0bl27gjqvu6",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 3,
+    "awayDisplay": 2,
     "startTimestamp": 1796482800,
     "homeTeam": "Cardiff",
     "awayTeam": "Lincoln",
     "tournament": "Championship",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "5z3v0bl27gmqvu6": {
     "id": "5z3v0bl27gmqvu6",
@@ -1234,30 +1206,30 @@
   "5z3v0bl2l85mvu6": {
     "id": "5z3v0bl2l85mvu6",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 1,
+    "awayDisplay": 1,
     "startTimestamp": 1796487300,
     "homeTeam": "Lille",
     "awayTeam": "Auxerre",
     "tournament": "Ligue 1",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "5z3v0bl2l9czvu6": {
     "id": "5z3v0bl2l9czvu6",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 0,
+    "awayDisplay": 2,
     "startTimestamp": 1796482800,
     "homeTeam": "Bournemouth",
     "awayTeam": "Hull",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "5z3v0bl2l9jzvu6": {
     "id": "5z3v0bl2l9jzvu6",
@@ -1271,7 +1243,7 @@
     "awayTeam": "Arsenal",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "5z3v0bl2t7a7vu6": {
     "id": "5z3v0bl2t7a7vu6",
@@ -1285,21 +1257,21 @@
     "awayTeam": "Quy Nhon",
     "tournament": "V.League 2",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "5z3v0bl2wd9wvu6": {
     "id": "5z3v0bl2wd9wvu6",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 2,
+    "awayDisplay": 6,
     "startTimestamp": 1796481600,
     "homeTeam": "Al-Riyadh",
     "awayTeam": "Al-Hazm",
     "tournament": "Professional League",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "5z3v0blc120hvu6": {
     "id": "5z3v0blc120hvu6",
@@ -1346,16 +1318,16 @@
   "5z3v0blc17swvu6": {
     "id": "5z3v0blc17swvu6",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 120,
+    "statusType": "finished",
+    "homeDisplay": 2,
+    "awayDisplay": 2,
     "startTimestamp": 1796482800,
     "homeTeam": "Port Vale",
     "awayTeam": "Leyton Orient",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "5z3v0blcr3zxvu6": {
     "id": "5z3v0blcr3zxvu6",
@@ -1369,7 +1341,7 @@
     "awayTeam": "Villarreal",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "623z28l58o95vx5": {
     "id": "623z28l58o95vx5",
@@ -1383,21 +1355,21 @@
     "awayTeam": "Sporting",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "623z28l5w1j8vx5": {
     "id": "623z28l5w1j8vx5",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 2,
+    "awayDisplay": 1,
     "startTimestamp": 1796482800,
     "homeTeam": "Reading",
     "awayTeam": "Stockport County",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "623z28l5w5rmvx5": {
     "id": "623z28l5w5rmvx5",
@@ -1467,7 +1439,7 @@
     "awayTeam": "Freiburg",
     "tournament": "DFB Pokal",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "623z28le77m1vx5": {
     "id": "623z28le77m1vx5",
@@ -1495,7 +1467,7 @@
     "awayTeam": "Gangwon",
     "tournament": "AFC Champions League 2",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "623z28le77z8vx5": {
     "id": "623z28le77z8vx5",
@@ -1607,7 +1579,7 @@
     "awayTeam": "Nam Dinh",
     "tournament": "V.League 1",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "623z28lexv3wvx5": {
     "id": "623z28lexv3wvx5",
@@ -1626,16 +1598,16 @@
   "623z28lexvywvx5": {
     "id": "623z28lexvywvx5",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 1,
+    "awayDisplay": 1,
     "startTimestamp": 1796473800,
     "homeTeam": "Middlesbrough",
     "awayTeam": "Derby",
     "tournament": "Championship",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "6hqac9l1913wvme": {
     "id": "6hqac9l1913wvme",
@@ -1649,7 +1621,7 @@
     "awayTeam": "Houston",
     "tournament": "Major League Soccer",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "6hqac9l19w60vme": {
     "id": "6hqac9l19w60vme",
@@ -1663,7 +1635,7 @@
     "awayTeam": "Malaga",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "6hqac9l19ws0vme": {
     "id": "6hqac9l19ws0vme",
@@ -1691,7 +1663,21 @@
     "awayTeam": "St. Louis",
     "tournament": "Major League Soccer",
     "firstSeenAt": "2026-12-05T09:46:23.756Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
+  },
+  "6hqac9l1e9s6vme": {
+    "id": "6hqac9l1e9s6vme",
+    "date": "2026-12-08",
+    "statusCode": 0,
+    "statusType": "not_started",
+    "homeDisplay": null,
+    "awayDisplay": null,
+    "startTimestamp": 1796671800,
+    "homeTeam": "Guiseley",
+    "awayTeam": "Notts County",
+    "tournament": "FA Cup",
+    "firstSeenAt": "2026-12-06T09:27:40.086Z",
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "6hqac9l1exs2vme": {
     "id": "6hqac9l1exs2vme",
@@ -1720,20 +1706,6 @@
     "tournament": "Championship",
     "firstSeenAt": "2026-11-26T10:01:46.396Z",
     "lastSeenAt": "2026-11-30T10:32:55.893Z"
-  },
-  "6hqac9lu3jz5vme": {
-    "id": "6hqac9lu3jz5vme",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 2,
-    "awayDisplay": 0,
-    "startTimestamp": 1795273200,
-    "homeTeam": "Middlesbrough",
-    "awayTeam": "Bristol City",
-    "tournament": "Championship",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
   },
   "6hqac9lu3l1avme": {
     "id": "6hqac9lu3l1avme",
@@ -1887,21 +1859,7 @@
     "awayTeam": "Cremonese",
     "tournament": "Coppa Italia",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
-  },
-  "6hqac9lul93hvme": {
-    "id": "6hqac9lul93hvme",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 3,
-    "awayDisplay": 2,
-    "startTimestamp": 1795258800,
-    "homeTeam": "Phu Tho",
-    "awayTeam": "Long An",
-    "tournament": "V.League 2",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "6hqac9lum546vme": {
     "id": "6hqac9lum546vme",
@@ -1985,7 +1943,7 @@
     "awayTeam": "Brest",
     "tournament": "Ligue 1",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "7kbz8iln2820r9b": {
     "id": "7kbz8iln2820r9b",
@@ -2032,16 +1990,16 @@
   "7kbz8iln2w2lr9b": {
     "id": "7kbz8iln2w2lr9b",
     "date": "2026-12-06",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 120,
+    "statusType": "finished",
+    "homeDisplay": 3,
+    "awayDisplay": 3,
     "startTimestamp": 1796500800,
     "homeTeam": "Barrow",
     "awayTeam": "Kidderminster",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "7kbz8ilns42mr9b": {
     "id": "7kbz8ilns42mr9b",
@@ -2069,7 +2027,7 @@
     "awayTeam": "Al Kholood",
     "tournament": "Professional League",
     "firstSeenAt": "2026-12-05T09:46:23.756Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "7kbz8ilu0dhlr9b": {
     "id": "7kbz8ilu0dhlr9b",
@@ -2127,20 +2085,6 @@
     "firstSeenAt": "2026-11-27T10:07:28.913Z",
     "lastSeenAt": "2026-12-01T18:05:12.112Z"
   },
-  "7kbz8iluljrlr9b": {
-    "id": "7kbz8iluljrlr9b",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 2,
-    "awayDisplay": 0,
-    "startTimestamp": 1795273200,
-    "homeTeam": "Bournemouth",
-    "awayTeam": "Nottingham",
-    "tournament": "Premier League",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
-  },
   "7kbz8ilulx1ar9b": {
     "id": "7kbz8ilulx1ar9b",
     "date": "2026-11-22",
@@ -2167,35 +2111,21 @@
     "awayTeam": "Stuttgart",
     "tournament": "Bundesliga",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
-  "7kbz8ilur1s4r9b": {
-    "id": "7kbz8ilur1s4r9b",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 0,
-    "awayDisplay": 1,
-    "startTimestamp": 1795274100,
-    "homeTeam": "Rayo Vallecano",
-    "awayTeam": "Valencia",
+  "7kbz8ilur1c4r9b": {
+    "id": "7kbz8ilur1c4r9b",
+    "date": "2026-12-08",
+    "statusCode": 0,
+    "statusType": "not_started",
+    "homeDisplay": null,
+    "awayDisplay": null,
+    "startTimestamp": 1796673600,
+    "homeTeam": "Sevilla",
+    "awayTeam": "Malaga",
     "tournament": "La Liga",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
-  },
-  "7kbz8ilurv79r9b": {
-    "id": "7kbz8ilurv79r9b",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 2,
-    "awayDisplay": 1,
-    "startTimestamp": 1795264200,
-    "homeTeam": "Norwich",
-    "awayTeam": "Cardiff",
-    "tournament": "Championship",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
+    "firstSeenAt": "2026-12-06T09:27:40.086Z",
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "7kbz8ilurvn9r9b": {
     "id": "7kbz8ilurvn9r9b",
@@ -2251,7 +2181,7 @@
     "awayTeam": "Al-Faisaly",
     "tournament": "Professional League",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "7xdat6l394mov72": {
     "id": "7xdat6l394mov72",
@@ -2307,7 +2237,7 @@
     "awayTeam": "Arsenal",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "7xdat6l39nzav72": {
     "id": "7xdat6l39nzav72",
@@ -2326,16 +2256,16 @@
   "7xdat6l3o28xv72": {
     "id": "7xdat6l3o28xv72",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 3,
+    "awayDisplay": 1,
     "startTimestamp": 1796468400,
     "homeTeam": "Bac Ninh",
     "awayTeam": "Ha Tinh",
     "tournament": "V.League 1",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "7xdat6l3opc6v72": {
     "id": "7xdat6l3opc6v72",
@@ -2405,7 +2335,7 @@
     "awayTeam": "West Ham",
     "tournament": "Championship",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "7xdat6l3vdhwv72": {
     "id": "7xdat6l3vdhwv72",
@@ -2480,16 +2410,16 @@
   "7xdat6lf6wo3v72": {
     "id": "7xdat6lf6wo3v72",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 3,
+    "awayDisplay": 0,
     "startTimestamp": 1796482800,
     "homeTeam": "Rotherham",
     "awayTeam": "Bristol Rovers",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "7xdat6lfm8r0v72": {
     "id": "7xdat6lfm8r0v72",
@@ -2503,7 +2433,7 @@
     "awayTeam": "Real Valladolid",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "9zuz9plc04o8rm3": {
     "id": "9zuz9plc04o8rm3",
@@ -2559,21 +2489,7 @@
     "awayTeam": "Abha",
     "tournament": "Professional League",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
-  },
-  "9zuz9plcf8jlrm3": {
-    "id": "9zuz9plcf8jlrm3",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 0,
-    "awayDisplay": 2,
-    "startTimestamp": 1795249800,
-    "homeTeam": "Lam Dong",
-    "awayTeam": "Sai Gon",
-    "tournament": "V.League 2",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "9zuz9plclo8qrm3": {
     "id": "9zuz9plclo8qrm3",
@@ -2592,30 +2508,30 @@
   "9zuz9plclookrm3": {
     "id": "9zuz9plclookrm3",
     "date": "2026-12-06",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 1,
+    "awayDisplay": 1,
     "startTimestamp": 1796500800,
     "homeTeam": "Brentford",
     "awayTeam": "Man City",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "9zuz9plclwa1rm3": {
     "id": "9zuz9plclwa1rm3",
     "date": "2026-12-06",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 2,
+    "awayDisplay": 1,
     "startTimestamp": 1796499900,
     "homeTeam": "Monaco",
     "awayTeam": "Angers",
     "tournament": "Ligue 1",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "9zuz9plcw1q8rm3": {
     "id": "9zuz9plcw1q8rm3",
@@ -2657,7 +2573,7 @@
     "awayTeam": "Sevilla",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "9zuz9plr821mrm3": {
     "id": "9zuz9plr821mrm3",
@@ -2690,16 +2606,16 @@
   "9zuz9plr88qqrm3": {
     "id": "9zuz9plr88qqrm3",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 110,
+    "statusType": "finished",
+    "homeDisplay": 2,
+    "awayDisplay": 3,
     "startTimestamp": 1796482800,
     "homeTeam": "Rochdale",
     "awayTeam": "Newport",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "a8qv3rles1nar1c": {
     "id": "a8qv3rles1nar1c",
@@ -2732,16 +2648,16 @@
   "a8qv3rlesv07r1c": {
     "id": "a8qv3rlesv07r1c",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 3,
+    "awayDisplay": 1,
     "startTimestamp": 1796482800,
     "homeTeam": "Exeter",
     "awayTeam": "Stevenage",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "a8qv3rlewk0er1c": {
     "id": "a8qv3rlewk0er1c",
@@ -2769,21 +2685,7 @@
     "awayTeam": "Osasuna",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
-  },
-  "a8qv3rlq285pr1c": {
-    "id": "a8qv3rlq285pr1c",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 2,
-    "awayDisplay": 1,
-    "startTimestamp": 1795258800,
-    "homeTeam": "Nam Dinh",
-    "awayTeam": "Hai Phong",
-    "tournament": "V.League 1",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "a8qv3rlq2vqfr1c": {
     "id": "a8qv3rlq2vqfr1c",
@@ -2813,6 +2715,20 @@
     "firstSeenAt": "2026-11-27T10:07:28.913Z",
     "lastSeenAt": "2026-12-01T18:05:12.112Z"
   },
+  "a8qv3rlqlk43r1c": {
+    "id": "a8qv3rlqlk43r1c",
+    "date": "2026-12-08",
+    "statusCode": 0,
+    "statusType": "not_started",
+    "homeDisplay": null,
+    "awayDisplay": null,
+    "startTimestamp": 1796664600,
+    "homeTeam": "Venezia",
+    "awayTeam": "Sassuolo",
+    "tournament": "Serie A",
+    "firstSeenAt": "2026-12-06T09:27:40.086Z",
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
+  },
   "a8qv3rlqlk54r1c": {
     "id": "a8qv3rlqlk54r1c",
     "date": "2026-11-22",
@@ -2839,7 +2755,7 @@
     "awayTeam": "Udinese",
     "tournament": "Serie A",
     "firstSeenAt": "2026-12-05T09:46:23.756Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "a8qv3rlqlw70r1c": {
     "id": "a8qv3rlqlw70r1c",
@@ -2853,7 +2769,7 @@
     "awayTeam": "PSG",
     "tournament": "Ligue 1",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "a8qv3rlqlwo0r1c": {
     "id": "a8qv3rlqlwo0r1c",
@@ -2868,20 +2784,6 @@
     "tournament": "Ligue 1",
     "firstSeenAt": "2026-11-20T09:09:52.202Z",
     "lastSeenAt": "2026-11-25T10:26:17.080Z"
-  },
-  "a8qv3rlqm0n3r1c": {
-    "id": "a8qv3rlqm0n3r1c",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 4,
-    "awayDisplay": 0,
-    "startTimestamp": 1795273200,
-    "homeTeam": "Sheffield Utd",
-    "awayTeam": "Watford",
-    "tournament": "Championship",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
   },
   "a8qv3rlqm0r3r1c": {
     "id": "a8qv3rlqm0r3r1c",
@@ -2900,16 +2802,16 @@
   "a8qv3rlqm546r1c": {
     "id": "a8qv3rlqm546r1c",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 2,
+    "awayDisplay": 0,
     "startTimestamp": 1796481000,
     "homeTeam": "Augsburg",
     "awayTeam": "Köln",
     "tournament": "Bundesliga",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "a8qv3rlqm5b6r1c": {
     "id": "a8qv3rlqm5b6r1c",
@@ -2951,7 +2853,7 @@
     "awayTeam": "Real Betis",
     "tournament": "La Liga",
     "firstSeenAt": "2026-12-05T09:46:23.756Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "a8qv3rlqt40zr1c": {
     "id": "a8qv3rlqt40zr1c",
@@ -3037,20 +2939,6 @@
     "firstSeenAt": "2026-11-20T09:09:52.202Z",
     "lastSeenAt": "2026-11-25T10:26:17.080Z"
   },
-  "b1ta1ll556zfvff": {
-    "id": "b1ta1ll556zfvff",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 1,
-    "awayDisplay": 3,
-    "startTimestamp": 1795258800,
-    "homeTeam": "Dong Nai",
-    "awayTeam": "Hanoi",
-    "tournament": "V.League 1",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
-  },
   "b1ta1ll5d03xvff": {
     "id": "b1ta1ll5d03xvff",
     "date": "2026-11-23",
@@ -3077,7 +2965,7 @@
     "awayTeam": "Al-Ittihad",
     "tournament": "AFC Champions League",
     "firstSeenAt": "2026-12-05T09:46:23.756Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "b1ta1ll5l302vff": {
     "id": "b1ta1ll5l302vff",
@@ -3091,7 +2979,7 @@
     "awayTeam": "Lyon",
     "tournament": "Ligue 1",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "b1ta1ll5l3y2vff": {
     "id": "b1ta1ll5l3y2vff",
@@ -3135,20 +3023,6 @@
     "firstSeenAt": "2026-11-20T09:09:52.202Z",
     "lastSeenAt": "2026-11-25T10:26:17.080Z"
   },
-  "b1ta1ll5s0bfvff": {
-    "id": "b1ta1ll5s0bfvff",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 0,
-    "awayDisplay": 1,
-    "startTimestamp": 1795271400,
-    "homeTeam": "M'gladbach",
-    "awayTeam": "Dortmund",
-    "tournament": "Bundesliga",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
-  },
   "b1ta1ll5s19xvff": {
     "id": "b1ta1ll5s19xvff",
     "date": "2026-11-23",
@@ -3166,16 +3040,16 @@
   "b1ta1ll5s1cxvff": {
     "id": "b1ta1ll5s1cxvff",
     "date": "2026-12-06",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 4,
+    "awayDisplay": 1,
     "startTimestamp": 1796500800,
     "homeTeam": "Barcelona",
     "awayTeam": "Celta",
     "tournament": "La Liga",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "b1ta1ll5s1rxvff": {
     "id": "b1ta1ll5s1rxvff",
@@ -3205,34 +3079,6 @@
     "firstSeenAt": "2026-11-26T10:01:46.396Z",
     "lastSeenAt": "2026-11-30T10:32:55.893Z"
   },
-  "b1ta1ll5seoevff": {
-    "id": "b1ta1ll5seoevff",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 2,
-    "awayDisplay": 0,
-    "startTimestamp": 1795264200,
-    "homeTeam": "Southampton",
-    "awayTeam": "Derby",
-    "tournament": "Championship",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
-  },
-  "b1ta1ll5seoovff": {
-    "id": "b1ta1ll5seoovff",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 1,
-    "awayDisplay": 1,
-    "startTimestamp": 1795273200,
-    "homeTeam": "Bolton",
-    "awayTeam": "Portsmouth",
-    "tournament": "Championship",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
-  },
   "b1ta1ll624mzvff": {
     "id": "b1ta1ll624mzvff",
     "date": "2026-12-03",
@@ -3245,7 +3091,7 @@
     "awayTeam": "Philadelphia",
     "tournament": "Major League Soccer",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "b1ta1ll62lclvff": {
     "id": "b1ta1ll62lclvff",
@@ -3259,7 +3105,7 @@
     "awayTeam": "Valencia",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "b1ta1ll62lrlvff": {
     "id": "b1ta1ll62lrlvff",
@@ -3301,7 +3147,7 @@
     "awayTeam": "Barnet",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-05T09:46:23.756Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "b1ta1ll6tvrhvff": {
     "id": "b1ta1ll6tvrhvff",
@@ -3357,7 +3203,7 @@
     "awayTeam": "Atalanta",
     "tournament": "Serie A",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "b44vv3l36n25rxp": {
     "id": "b44vv3l36n25rxp",
@@ -3371,7 +3217,7 @@
     "awayTeam": "Sunderland",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "b44vv3l36yaerxp": {
     "id": "b44vv3l36yaerxp",
@@ -3427,7 +3273,7 @@
     "awayTeam": "Kuching",
     "tournament": "AFC Champions League 2",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "b44vv3l3mns6rxp": {
     "id": "b44vv3l3mns6rxp",
@@ -3497,7 +3343,7 @@
     "awayTeam": "Preston",
     "tournament": "Championship",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "b44vv3l3vkjfrxp": {
     "id": "b44vv3l3vkjfrxp",
@@ -3525,7 +3371,7 @@
     "awayTeam": "Paderborn",
     "tournament": "Bundesliga",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "b44vv3lk1488rxp": {
     "id": "b44vv3lk1488rxp",
@@ -3581,7 +3427,7 @@
     "awayTeam": "Bradford",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "b44vv3lk1x77rxp": {
     "id": "b44vv3lk1x77rxp",
@@ -3623,7 +3469,7 @@
     "awayTeam": "Eibar",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "cq0afil05jzmv78": {
     "id": "cq0afil05jzmv78",
@@ -3698,16 +3544,16 @@
   "cq0afiln719wv78": {
     "id": "cq0afiln719wv78",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 1,
+    "awayDisplay": 2,
     "startTimestamp": 1796475600,
     "homeTeam": "Racing Club",
     "awayTeam": "Deportivo",
     "tournament": "La Liga",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "cq0afiln7z0lv78": {
     "id": "cq0afiln7z0lv78",
@@ -3723,33 +3569,19 @@
     "firstSeenAt": "2026-11-26T10:01:46.396Z",
     "lastSeenAt": "2026-11-30T10:32:55.893Z"
   },
-  "cq0afiln7zmlv78": {
-    "id": "cq0afiln7zmlv78",
-    "date": "2026-11-21",
+  "cq0afilnm94yv78": {
+    "id": "cq0afilnm94yv78",
+    "date": "2026-12-05",
     "statusCode": 100,
     "statusType": "finished",
     "homeDisplay": 2,
     "awayDisplay": 1,
-    "startTimestamp": 1795273200,
-    "homeTeam": "Wolves",
-    "awayTeam": "Charlton",
-    "tournament": "Championship",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
-  },
-  "cq0afilnm94yv78": {
-    "id": "cq0afilnm94yv78",
-    "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
     "startTimestamp": 1796482800,
     "homeTeam": "Leeds",
     "awayTeam": "Ipswich",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "cq0afilnmjnlv78": {
     "id": "cq0afilnmjnlv78",
@@ -3763,7 +3595,7 @@
     "awayTeam": "Roma",
     "tournament": "Serie A",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "cq0afilnmjqlv78": {
     "id": "cq0afilnmjqlv78",
@@ -3778,20 +3610,6 @@
     "tournament": "Serie A",
     "firstSeenAt": "2026-11-26T10:01:46.396Z",
     "lastSeenAt": "2026-11-30T10:32:55.893Z"
-  },
-  "cq0afilnmpq5v78": {
-    "id": "cq0afilnmpq5v78",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 2,
-    "awayDisplay": 3,
-    "startTimestamp": 1795277700,
-    "homeTeam": "Nice",
-    "awayTeam": "PSG",
-    "tournament": "Ligue 1",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
   },
   "cq0afilnse8zv78": {
     "id": "cq0afilnse8zv78",
@@ -3889,7 +3707,7 @@
     "awayTeam": "Celta",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "gk7aeql4spamv0f": {
     "id": "gk7aeql4spamv0f",
@@ -3903,7 +3721,7 @@
     "awayTeam": "Blackpool",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "gk7aeql4sw7av0f": {
     "id": "gk7aeql4sw7av0f",
@@ -3950,30 +3768,30 @@
   "gk7aeqls10q1v0f": {
     "id": "gk7aeqls10q1v0f",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 3,
+    "awayDisplay": 3,
     "startTimestamp": 1796482800,
     "homeTeam": "Aston Villa",
     "awayTeam": "Crystal Palace",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "gk7aeqls1gzxv0f": {
     "id": "gk7aeqls1gzxv0f",
     "date": "2026-12-06",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 0,
+    "awayDisplay": 1,
     "startTimestamp": 1796499900,
     "homeTeam": "Lens",
     "awayTeam": "Le Havre",
     "tournament": "Ligue 1",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "gk7aeqls6427v0f": {
     "id": "gk7aeqls6427v0f",
@@ -3987,7 +3805,7 @@
     "awayTeam": "Viettel",
     "tournament": "V.League 1",
     "firstSeenAt": "2026-12-05T09:46:23.756Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "gk7aeqls6p7fv0f": {
     "id": "gk7aeqls6p7fv0f",
@@ -4001,7 +3819,7 @@
     "awayTeam": "Sai Gon",
     "tournament": "V.League 2",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "gk7aeqls8jb5v0f": {
     "id": "gk7aeqls8jb5v0f",
@@ -4020,16 +3838,16 @@
   "gk7aeqls8jm5v0f": {
     "id": "gk7aeqls8jm5v0f",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 2,
+    "awayDisplay": 4,
     "startTimestamp": 1796473800,
     "homeTeam": "Bristol City",
     "awayTeam": "Swansea",
     "tournament": "Championship",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "gk7aeqlse872v0f": {
     "id": "gk7aeqlse872v0f",
@@ -4085,7 +3903,7 @@
     "awayTeam": "Al-Qadasiya",
     "tournament": "Professional League",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "go6v7il620qfrxk": {
     "id": "go6v7il620qfrxk",
@@ -4099,7 +3917,7 @@
     "awayTeam": "Augsburg",
     "tournament": "DFB Pokal",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "go6v7il6252xrxk": {
     "id": "go6v7il6252xrxk",
@@ -4132,16 +3950,16 @@
   "go6v7il62x3lrxk": {
     "id": "go6v7il62x3lrxk",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 0,
+    "awayDisplay": 1,
     "startTimestamp": 1796482800,
     "homeTeam": "Colchester",
     "awayTeam": "Mansfield",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "go6v7il6m4s9rxk": {
     "id": "go6v7il6m4s9rxk",
@@ -4155,7 +3973,7 @@
     "awayTeam": "Leganes",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "go6v7il6me0qrxk": {
     "id": "go6v7il6me0qrxk",
@@ -4169,7 +3987,7 @@
     "awayTeam": "Los Angeles FC",
     "tournament": "Major League Soccer",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "go6v7ils364frxk": {
     "id": "go6v7ils364frxk",
@@ -4199,19 +4017,47 @@
     "firstSeenAt": "2026-11-29T09:23:14.797Z",
     "lastSeenAt": "2026-12-04T02:32:30.613Z"
   },
-  "go6v7ils47j0rxk": {
-    "id": "go6v7ils47j0rxk",
-    "date": "2026-12-05",
+  "go6v7ils3oq6rxk": {
+    "id": "go6v7ils3oq6rxk",
+    "date": "2026-12-08",
     "statusCode": 0,
     "statusType": "not_started",
     "homeDisplay": null,
     "awayDisplay": null,
+    "startTimestamp": 1796745600,
+    "homeTeam": "Al Shorta",
+    "awayTeam": "East Bengal",
+    "tournament": "AFC Champions League 2",
+    "firstSeenAt": "2026-12-06T09:27:40.086Z",
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
+  },
+  "go6v7ils3ororxk": {
+    "id": "go6v7ils3ororxk",
+    "date": "2026-12-08",
+    "statusCode": 0,
+    "statusType": "not_started",
+    "homeDisplay": null,
+    "awayDisplay": null,
+    "startTimestamp": 1796667300,
+    "homeTeam": "Esteghlal",
+    "awayTeam": "Neftchi",
+    "tournament": "AFC Champions League",
+    "firstSeenAt": "2026-12-06T09:27:40.086Z",
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
+  },
+  "go6v7ils47j0rxk": {
+    "id": "go6v7ils47j0rxk",
+    "date": "2026-12-05",
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 0,
+    "awayDisplay": 2,
     "startTimestamp": 1796464800,
     "homeTeam": "Gia Lai",
     "awayTeam": "Dong Nai",
     "tournament": "V.League 1",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "go6v7ils4x02rxk": {
     "id": "go6v7ils4x02rxk",
@@ -4272,16 +4118,16 @@
   "go6v7ilshnq4rxk": {
     "id": "go6v7ilshnq4rxk",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 0,
+    "awayDisplay": 2,
     "startTimestamp": 1796482800,
     "homeTeam": "Portsmouth",
     "awayTeam": "West Brom",
     "tournament": "Championship",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "go6v7ilshobzrxk": {
     "id": "go6v7ilshobzrxk",
@@ -4300,16 +4146,16 @@
   "go6v7ilshomzrxk": {
     "id": "go6v7ilshomzrxk",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 1,
+    "awayDisplay": 3,
     "startTimestamp": 1796481000,
     "homeTeam": "Leipzig",
     "awayTeam": "Mainz 05",
     "tournament": "Bundesliga",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "go6v7ilsl38erxk": {
     "id": "go6v7ilsl38erxk",
@@ -4324,6 +4170,20 @@
     "tournament": "Ligue 1",
     "firstSeenAt": "2026-11-27T10:07:28.913Z",
     "lastSeenAt": "2026-12-01T18:05:12.112Z"
+  },
+  "go6v7ilsl484rxk": {
+    "id": "go6v7ilsl484rxk",
+    "date": "2026-12-08",
+    "statusCode": 0,
+    "statusType": "not_started",
+    "homeDisplay": null,
+    "awayDisplay": null,
+    "startTimestamp": 1796672700,
+    "homeTeam": "Fiorentina",
+    "awayTeam": "Cagliari",
+    "tournament": "Serie A",
+    "firstSeenAt": "2026-12-06T09:27:40.086Z",
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "go6v7ilsl494rxk": {
     "id": "go6v7ilsl494rxk",
@@ -4351,7 +4211,7 @@
     "awayTeam": "Fulham",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "go6v7ilslzqmrxk": {
     "id": "go6v7ilslzqmrxk",
@@ -4366,20 +4226,6 @@
     "tournament": "Premier League",
     "firstSeenAt": "2026-11-27T10:07:28.913Z",
     "lastSeenAt": "2026-12-01T18:05:12.112Z"
-  },
-  "go6v7ilslzylrxk": {
-    "id": "go6v7ilslzylrxk",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 1,
-    "awayDisplay": 4,
-    "startTimestamp": 1795273200,
-    "homeTeam": "Chelsea",
-    "awayTeam": "Leeds",
-    "tournament": "Premier League",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
   },
   "go6v7ilsrd5lrxk": {
     "id": "go6v7ilsrd5lrxk",
@@ -4449,7 +4295,7 @@
     "awayTeam": "Luton",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "hesv5yl2sw0owhu": {
     "id": "hesv5yl2sw0owhu",
@@ -4478,20 +4324,6 @@
     "tournament": "Major League Soccer",
     "firstSeenAt": "2026-11-20T09:09:52.202Z",
     "lastSeenAt": "2026-11-25T10:26:17.080Z"
-  },
-  "hesv5yld2d4zwhu": {
-    "id": "hesv5yld2d4zwhu",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 0,
-    "awayDisplay": 1,
-    "startTimestamp": 1795271400,
-    "homeTeam": "Elversberg",
-    "awayTeam": "Freiburg",
-    "tournament": "Bundesliga",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
   },
   "hesv5yld2db6whu": {
     "id": "hesv5yld2db6whu",
@@ -4524,16 +4356,16 @@
   "hesv5yld2e5kwhu": {
     "id": "hesv5yld2e5kwhu",
     "date": "2026-12-06",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 3,
+    "awayDisplay": 1,
     "startTimestamp": 1796491800,
     "homeTeam": "Villarreal",
     "awayTeam": "Real Sociedad",
     "tournament": "La Liga",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "hesv5yld2eakwhu": {
     "id": "hesv5yld2eakwhu",
@@ -4562,20 +4394,6 @@
     "tournament": "Championship",
     "firstSeenAt": "2026-11-26T10:01:46.396Z",
     "lastSeenAt": "2026-11-30T10:32:55.893Z"
-  },
-  "hesv5yld2zn2whu": {
-    "id": "hesv5yld2zn2whu",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 2,
-    "awayDisplay": 2,
-    "startTimestamp": 1795273200,
-    "homeTeam": "Swansea",
-    "awayTeam": "West Brom",
-    "tournament": "Championship",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
   },
   "hesv5yld9oalwhu": {
     "id": "hesv5yld9oalwhu",
@@ -4678,16 +4496,16 @@
   "hesv5yldt4h7whu": {
     "id": "hesv5yldt4h7whu",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
-    "startTimestamp": 1796482800,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 3,
+    "awayDisplay": 1,
+    "startTimestamp": 1796488500,
     "homeTeam": "Man Utd",
     "awayTeam": "Coventry",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "hesv5yldt4y7whu": {
     "id": "hesv5yldt4y7whu",
@@ -4701,7 +4519,7 @@
     "awayTeam": "Leeds",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "hesv5yldtko5whu": {
     "id": "hesv5yldtko5whu",
@@ -4716,20 +4534,6 @@
     "tournament": "Serie A",
     "firstSeenAt": "2026-11-21T08:46:14.395Z",
     "lastSeenAt": "2026-11-26T10:01:46.396Z"
-  },
-  "hesv5yldtvm8whu": {
-    "id": "hesv5yldtvm8whu",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 3,
-    "awayDisplay": 1,
-    "startTimestamp": 1795203900,
-    "homeTeam": "Troyes",
-    "awayTeam": "Le Havre",
-    "tournament": "Ligue 1",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
   },
   "hesv5yldvl0awhu": {
     "id": "hesv5yldvl0awhu",
@@ -4771,7 +4575,7 @@
     "awayTeam": "Leipzig",
     "tournament": "DFB Pokal",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "mx7a61l2t337wi4": {
     "id": "mx7a61l2t337wi4",
@@ -4785,7 +4589,7 @@
     "awayTeam": "MK Dons",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "mx7a61l2te2zwi4": {
     "id": "mx7a61l2te2zwi4",
@@ -4841,21 +4645,21 @@
     "awayTeam": "Granada",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "mx7a61lr6320wi4": {
     "id": "mx7a61lr6320wi4",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 1,
+    "awayDisplay": 2,
     "startTimestamp": 1796464800,
     "homeTeam": "Van Hien Univ",
     "awayTeam": "Long An",
     "tournament": "V.League 2",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "mx7a61lr69jewi4": {
     "id": "mx7a61lr69jewi4",
@@ -4869,21 +4673,21 @@
     "awayTeam": "Ha Noi Police",
     "tournament": "V.League 1",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "mx7a61lrdxaqwi4": {
     "id": "mx7a61lrdxaqwi4",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 1,
+    "awayDisplay": 2,
     "startTimestamp": 1796473800,
     "homeTeam": "Watford",
     "awayTeam": "Millwall",
     "tournament": "Championship",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "mx7a61lrdxqqwi4": {
     "id": "mx7a61lrdxqqwi4",
@@ -4911,7 +4715,7 @@
     "awayTeam": "Diriyah",
     "tournament": "Professional League",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "mx7a61lrljhawi4": {
     "id": "mx7a61lrljhawi4",
@@ -4955,20 +4759,6 @@
     "firstSeenAt": "2026-11-22T08:46:29.319Z",
     "lastSeenAt": "2026-11-27T10:07:28.913Z"
   },
-  "mx7a61lrllyowi4": {
-    "id": "mx7a61lrllyowi4",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 2,
-    "awayDisplay": 0,
-    "startTimestamp": 1795269600,
-    "homeTeam": "Como",
-    "awayTeam": "Cagliari",
-    "tournament": "Serie A",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
-  },
   "mx7a61lrlvahwi4": {
     "id": "mx7a61lrlvahwi4",
     "date": "2026-12-03",
@@ -4981,7 +4771,7 @@
     "awayTeam": "Everton",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "mx7a61lrmp27wi4": {
     "id": "mx7a61lrmp27wi4",
@@ -5065,7 +4855,7 @@
     "awayTeam": "Deportivo",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "n97akml9d55qwnv": {
     "id": "n97akml9d55qwnv",
@@ -5126,16 +4916,16 @@
   "n97akml9dea2wnv": {
     "id": "n97akml9dea2wnv",
     "date": "2026-12-06",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 0,
+    "awayDisplay": 5,
     "startTimestamp": 1796490900,
     "homeTeam": "Dover",
     "awayTeam": "Leicester",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "n97akml9dgamwnv": {
     "id": "n97akml9dgamwnv",
@@ -5210,16 +5000,16 @@
   "n97akmln2yb0wnv": {
     "id": "n97akmln2yb0wnv",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 2,
+    "awayDisplay": 1,
     "startTimestamp": 1796482800,
     "homeTeam": "Charlton",
     "awayTeam": "Birmingham",
     "tournament": "Championship",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "n97akmln386wwnv": {
     "id": "n97akmln386wwnv",
@@ -5233,7 +5023,7 @@
     "awayTeam": "Tai Po",
     "tournament": "AFC Champions League 2",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "n97akmln38a2wnv": {
     "id": "n97akmln38a2wnv",
@@ -5261,7 +5051,7 @@
     "awayTeam": "Tractor",
     "tournament": "AFC Champions League",
     "firstSeenAt": "2026-12-05T09:46:23.756Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "n97akmln3l1awnv": {
     "id": "n97akmln3l1awnv",
@@ -5308,16 +5098,16 @@
   "n97akmlnl441wnv": {
     "id": "n97akmlnl441wnv",
     "date": "2026-12-06",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 0,
+    "awayDisplay": 0,
     "startTimestamp": 1796491800,
     "homeTeam": "Nottingham",
     "awayTeam": "Brighton",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "n97akmlnl4b1wnv": {
     "id": "n97akmlnl4b1wnv",
@@ -5345,7 +5135,7 @@
     "awayTeam": "Man Utd",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "n97akmlnl4y2wnv": {
     "id": "n97akmlnl4y2wnv",
@@ -5387,21 +5177,7 @@
     "awayTeam": "Parma",
     "tournament": "Serie A",
     "firstSeenAt": "2026-12-05T09:46:23.756Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
-  },
-  "n97akmlnlv78wnv": {
-    "id": "n97akmlnlv78wnv",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 3,
-    "awayDisplay": 0,
-    "startTimestamp": 1795269600,
-    "homeTeam": "Lazio",
-    "awayTeam": "Lecce",
-    "tournament": "Serie A",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "n97akmlnsdz2wnv": {
     "id": "n97akmlnsdz2wnv",
@@ -5448,30 +5224,16 @@
   "o6jamrl14540w7q": {
     "id": "o6jamrl14540w7q",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 3,
+    "awayDisplay": 1,
     "startTimestamp": 1796481000,
     "homeTeam": "Leverkusen",
     "awayTeam": "M'gladbach",
     "tournament": "Bundesliga",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
-  },
-  "o6jamrl14598w7q": {
-    "id": "o6jamrl14598w7q",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 1,
-    "awayDisplay": 1,
-    "startTimestamp": 1795203000,
-    "homeTeam": "Bayern",
-    "awayTeam": "Köln",
-    "tournament": "Bundesliga",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o6jamrl145a0w7q": {
     "id": "o6jamrl145a0w7q",
@@ -5486,20 +5248,6 @@
     "tournament": "Bundesliga",
     "firstSeenAt": "2026-11-26T10:01:46.396Z",
     "lastSeenAt": "2026-11-30T10:32:55.893Z"
-  },
-  "o6jamrl14p1ow7q": {
-    "id": "o6jamrl14p1ow7q",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 0,
-    "awayDisplay": 1,
-    "startTimestamp": 1795204800,
-    "homeTeam": "Athletic Club",
-    "awayTeam": "Espanyol",
-    "tournament": "La Liga",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
   },
   "o6jamrl14v6qw7q": {
     "id": "o6jamrl14v6qw7q",
@@ -5518,30 +5266,30 @@
   "o6jamrl14vyqw7q": {
     "id": "o6jamrl14vyqw7q",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 1,
+    "awayDisplay": 0,
     "startTimestamp": 1796482800,
     "homeTeam": "Stoke",
     "awayTeam": "QPR",
     "tournament": "Championship",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o6jamrl19jz9w7q": {
     "id": "o6jamrl19jz9w7q",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 3,
+    "awayDisplay": 1,
     "startTimestamp": 1796472900,
     "homeTeam": "Al-Fayha",
     "awayTeam": "Al-Fateh",
     "tournament": "Professional League",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o6jamrl1h519w7q": {
     "id": "o6jamrl1h519w7q",
@@ -5602,30 +5350,30 @@
   "o6jamrl1odb3w7q": {
     "id": "o6jamrl1odb3w7q",
     "date": "2026-12-05",
-    "statusCode": 7,
-    "statusType": "inprogress",
-    "homeDisplay": 0,
-    "awayDisplay": 1,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 1,
+    "awayDisplay": 2,
     "startTimestamp": 1796459400,
     "homeTeam": "Lam Dong",
     "awayTeam": "Hung Yen",
     "tournament": "V.League 2",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o6jamrl1ox3kw7q": {
     "id": "o6jamrl1ox3kw7q",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 0,
+    "awayDisplay": 0,
     "startTimestamp": 1796468400,
     "homeTeam": "CAND",
     "awayTeam": "Thai Nguyen",
     "tournament": "V.League 2",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o6jamrl1oy08w7q": {
     "id": "o6jamrl1oy08w7q",
@@ -5639,7 +5387,7 @@
     "awayTeam": "Thanh Hoa",
     "tournament": "V.League 1",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o6jamrl1recyw7q": {
     "id": "o6jamrl1recyw7q",
@@ -5658,16 +5406,16 @@
   "o6jamrl1rocqw7q": {
     "id": "o6jamrl1rocqw7q",
     "date": "2026-12-06",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 4,
+    "awayDisplay": 4,
     "startTimestamp": 1796490000,
     "homeTeam": "Frosinone",
     "awayTeam": "Inter",
     "tournament": "Serie A",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o6jamrlr1oo6w7q": {
     "id": "o6jamrlr1oo6w7q",
@@ -5681,7 +5429,7 @@
     "awayTeam": "Tenerife",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o6jamrlrw8yfw7q": {
     "id": "o6jamrlrw8yfw7q",
@@ -5695,21 +5443,21 @@
     "awayTeam": "Dortmund",
     "tournament": "DFB Pokal",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o6jamrlrwd19w7q": {
     "id": "o6jamrlrwd19w7q",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 3,
+    "awayDisplay": 2,
     "startTimestamp": 1796482800,
     "homeTeam": "Grimsby",
     "awayTeam": "Oldham",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o6jamrlrwz17w7q": {
     "id": "o6jamrlrwz17w7q",
@@ -5765,21 +5513,21 @@
     "awayTeam": "Hai Phong",
     "tournament": "V.League 1",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o8tzjgln5x54w47": {
     "id": "o8tzjgln5x54w47",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 4,
+    "awayDisplay": 1,
     "startTimestamp": 1796468400,
     "homeTeam": "Phu Tho",
     "awayTeam": "Hue",
     "tournament": "V.League 2",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o8tzjglnd742w47": {
     "id": "o8tzjglnd742w47",
@@ -5849,7 +5597,7 @@
     "awayTeam": "Tampines Rovers",
     "tournament": "AFC Champions League 2",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o8tzjglndwr6w47": {
     "id": "o8tzjglndwr6w47",
@@ -5891,35 +5639,21 @@
     "awayTeam": "Brighton",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
-  },
-  "o8tzjglnhkqpw47": {
-    "id": "o8tzjglnhkqpw47",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 2,
-    "awayDisplay": 0,
-    "startTimestamp": 1795273200,
-    "homeTeam": "Tottenham",
-    "awayTeam": "Ipswich",
-    "tournament": "Premier League",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o8tzjglns47ew47": {
     "id": "o8tzjglns47ew47",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 4,
+    "awayDisplay": 1,
     "startTimestamp": 1796482800,
     "homeTeam": "Wolves",
     "awayTeam": "Southampton",
     "tournament": "Championship",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o8tzjglns49ew47": {
     "id": "o8tzjglns49ew47",
@@ -5935,33 +5669,19 @@
     "firstSeenAt": "2026-11-24T11:36:11.486Z",
     "lastSeenAt": "2026-11-29T09:23:14.797Z"
   },
-  "o8tzjglnsenlw47": {
-    "id": "o8tzjglnsenlw47",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 4,
-    "awayDisplay": 0,
-    "startTimestamp": 1795271400,
-    "homeTeam": "Leverkusen",
-    "awayTeam": "Paderborn",
-    "tournament": "Bundesliga",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
-  },
   "o8tzjglnses8w47": {
     "id": "o8tzjglnses8w47",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 1,
+    "awayDisplay": 1,
     "startTimestamp": 1796481000,
     "homeTeam": "Freiburg",
     "awayTeam": "Hoffenheim",
     "tournament": "Bundesliga",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o8tzjglnsez8w47": {
     "id": "o8tzjglnsez8w47",
@@ -5989,7 +5709,7 @@
     "awayTeam": "Al-Ittihad",
     "tournament": "Professional League",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o8tzjglq4n13w47": {
     "id": "o8tzjglq4n13w47",
@@ -6003,7 +5723,7 @@
     "awayTeam": "Castellon",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "o8tzjglqv372w47": {
     "id": "o8tzjglqv372w47",
@@ -6064,16 +5784,16 @@
   "o8tzjglqvx6pw47": {
     "id": "o8tzjglqvx6pw47",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 3,
+    "awayDisplay": 1,
     "startTimestamp": 1796482800,
     "homeTeam": "Chesterfield",
     "awayTeam": "Cheltenham",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "q69zrnl10lcevee": {
     "id": "q69zrnl10lcevee",
@@ -6129,35 +5849,21 @@
     "awayTeam": "Valencia",
     "tournament": "La Liga",
     "firstSeenAt": "2026-12-05T09:46:23.756Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "q69zrnlu4kr2vee": {
     "id": "q69zrnlu4kr2vee",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 1,
+    "awayDisplay": 2,
     "startTimestamp": 1796481000,
     "homeTeam": "Union Berlin",
     "awayTeam": "Hamburger",
     "tournament": "Bundesliga",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
-  },
-  "q69zrnlu4x57vee": {
-    "id": "q69zrnlu4x57vee",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 1,
-    "awayDisplay": 0,
-    "startTimestamp": 1795273200,
-    "homeTeam": "Stoke",
-    "awayTeam": "Birmingham",
-    "tournament": "Championship",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "q69zrnlu4xh7vee": {
     "id": "q69zrnlu4xh7vee",
@@ -6227,7 +5933,7 @@
     "awayTeam": "Nottingham",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "q69zrnlug68mvee": {
     "id": "q69zrnlug68mvee",
@@ -6255,7 +5961,7 @@
     "awayTeam": "Fulham",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "q69zrnlug8olvee": {
     "id": "q69zrnlug8olvee",
@@ -6297,7 +6003,7 @@
     "awayTeam": "Pathum Utd",
     "tournament": "AFC Champions League 2",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "q69zrnlutk4mvee": {
     "id": "q69zrnlutk4mvee",
@@ -6369,20 +6075,6 @@
     "firstSeenAt": "2026-11-25T10:26:17.080Z",
     "lastSeenAt": "2026-11-30T10:32:55.893Z"
   },
-  "sybadnlf2w66whq": {
-    "id": "sybadnlf2w66whq",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 3,
-    "awayDisplay": 1,
-    "startTimestamp": 1795195800,
-    "homeTeam": "Al-Ahli",
-    "awayTeam": "Al Nassr",
-    "tournament": "Professional League",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
-  },
   "sybadnlf2w8xwhq": {
     "id": "sybadnlf2w8xwhq",
     "date": "2026-12-04",
@@ -6395,7 +6087,7 @@
     "awayTeam": "Al Kholood",
     "tournament": "Professional League",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "sybadnlf4206whq": {
     "id": "sybadnlf4206whq",
@@ -6409,7 +6101,7 @@
     "awayTeam": "Al Shamal",
     "tournament": "AFC Champions League",
     "firstSeenAt": "2026-12-05T09:46:23.756Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "sybadnlf4223whq": {
     "id": "sybadnlf4223whq",
@@ -6493,49 +6185,35 @@
     "awayTeam": "Torino",
     "tournament": "Serie A",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "sybadnlfejg2whq": {
     "id": "sybadnlfejg2whq",
     "date": "2026-12-06",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 0,
+    "awayDisplay": 0,
     "startTimestamp": 1796499900,
     "homeTeam": "Paris",
     "awayTeam": "Le Mans",
     "tournament": "Ligue 1",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
-  },
-  "sybadnlfln0owhq": {
-    "id": "sybadnlfln0owhq",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 5,
-    "awayDisplay": 0,
-    "startTimestamp": 1795258800,
-    "homeTeam": "Becamex HCM",
-    "awayTeam": "Hue",
-    "tournament": "V.League 2",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "sybadnlfw2nkwhq": {
     "id": "sybadnlfw2nkwhq",
     "date": "2026-12-06",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 2,
+    "awayDisplay": 1,
     "startTimestamp": 1796491800,
     "homeTeam": "Frankfurt",
     "awayTeam": "Bremen",
     "tournament": "Bundesliga",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "sybadnlfw2rewhq": {
     "id": "sybadnlfw2rewhq",
@@ -6591,7 +6269,7 @@
     "awayTeam": "Espanyol",
     "tournament": "La Liga",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "sybadnlfwvh3whq": {
     "id": "sybadnlfwvh3whq",
@@ -6605,21 +6283,7 @@
     "awayTeam": "Atl. Madrid",
     "tournament": "La Liga",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
-  },
-  "sybadnlfwvh6whq": {
-    "id": "sybadnlfwvh6whq",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 3,
-    "awayDisplay": 1,
-    "startTimestamp": 1795266000,
-    "homeTeam": "Alaves",
-    "awayTeam": "Deportivo",
-    "tournament": "La Liga",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "sybadnls9gamwhq": {
     "id": "sybadnls9gamwhq",
@@ -6633,21 +6297,21 @@
     "awayTeam": "Getafe",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "sybadnls9zjewhq": {
     "id": "sybadnls9zjewhq",
     "date": "2026-12-06",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
-    "startTimestamp": 1796517000,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 2,
+    "awayDisplay": 1,
+    "startTimestamp": 1796517600,
     "homeTeam": "New England Rev",
     "awayTeam": "Columbus",
     "tournament": "Major League Soccer",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "sybadnlso66hwhq": {
     "id": "sybadnlso66hwhq",
@@ -6689,35 +6353,7 @@
     "awayTeam": "Plymouth",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
-  },
-  "ykcv4ill42g5w5u": {
-    "id": "ykcv4ill42g5w5u",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 1,
-    "awayDisplay": 5,
-    "startTimestamp": 1795271400,
-    "homeTeam": "Union Berlin",
-    "awayTeam": "Leipzig",
-    "tournament": "Bundesliga",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
-  },
-  "ykcv4ill4j71w5u": {
-    "id": "ykcv4ill4j71w5u",
-    "date": "2026-11-21",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 0,
-    "awayDisplay": 1,
-    "startTimestamp": 1795264200,
-    "homeTeam": "Millwall",
-    "awayTeam": "QPR",
-    "tournament": "Championship",
-    "firstSeenAt": "2026-11-19T09:28:22.130Z",
-    "lastSeenAt": "2026-11-24T11:36:11.486Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "ykcv4ill4jj1w5u": {
     "id": "ykcv4ill4jj1w5u",
@@ -6745,7 +6381,7 @@
     "awayTeam": "Real Madrid",
     "tournament": "La Liga",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "ykcv4ill4x6lw5u": {
     "id": "ykcv4ill4x6lw5u",
@@ -6773,7 +6409,7 @@
     "awayTeam": "Real Madrid",
     "tournament": "La Liga",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "ykcv4illg02pw5u": {
     "id": "ykcv4illg02pw5u",
@@ -6801,7 +6437,7 @@
     "awayTeam": "Sassuolo",
     "tournament": "Coppa Italia",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "ykcv4illv214w5u": {
     "id": "ykcv4illv214w5u",
@@ -6862,30 +6498,30 @@
   "ykcv4illw4c1w5u": {
     "id": "ykcv4illw4c1w5u",
     "date": "2026-12-06",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 0,
+    "awayDisplay": 1,
     "startTimestamp": 1796499900,
     "homeTeam": "Napoli",
     "awayTeam": "Lecce",
     "tournament": "Serie A",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "ykcv4illw6aww5u": {
     "id": "ykcv4illw6aww5u",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 3,
+    "awayDisplay": 0,
     "startTimestamp": 1796473800,
     "homeTeam": "Chelsea",
     "awayTeam": "Liverpool",
     "tournament": "Premier League",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "ykcv4illw6mww5u": {
     "id": "ykcv4illw6mww5u",
@@ -6904,16 +6540,16 @@
   "ykcv4illw8b9w5u": {
     "id": "ykcv4illw8b9w5u",
     "date": "2026-12-06",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 0,
+    "awayDisplay": 2,
     "startTimestamp": 1796499900,
     "homeTeam": "Strasbourg",
     "awayTeam": "Lorient",
     "tournament": "Ligue 1",
     "firstSeenAt": "2026-12-04T02:32:30.613Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "ykcv4illw8q9w5u": {
     "id": "ykcv4illw8q9w5u",
@@ -6932,16 +6568,16 @@
   "ykcv4ilr20zew5u": {
     "id": "ykcv4ilr20zew5u",
     "date": "2026-12-05",
-    "statusCode": 0,
-    "statusType": "not_started",
-    "homeDisplay": null,
-    "awayDisplay": null,
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 6,
+    "awayDisplay": 2,
     "startTimestamp": 1796482800,
     "homeTeam": "York",
     "awayTeam": "Carlisle",
     "tournament": "FA Cup",
     "firstSeenAt": "2026-12-02T23:21:52.939Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "ykcv4ilr2nzkw5u": {
     "id": "ykcv4ilr2nzkw5u",
@@ -6969,7 +6605,7 @@
     "awayTeam": "Burgos",
     "tournament": "Copa del Rey",
     "firstSeenAt": "2026-12-01T18:05:12.112Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   },
   "ykcv4ilro4z8w5u": {
     "id": "ykcv4ilro4z8w5u",
@@ -6997,6 +6633,6 @@
     "awayTeam": "San Jose",
     "tournament": "Major League Soccer",
     "firstSeenAt": "2026-12-05T09:46:23.756Z",
-    "lastSeenAt": "2026-12-05T09:46:23.756Z"
+    "lastSeenAt": "2026-12-06T09:27:40.086Z"
   }
 }
