@@ -1,0 +1,35 @@
+import fs from 'fs';
+const data = JSON.parse(fs.readFileSync('/tmp/team_avatars.json','utf8'));
+data['FC Dallas'] = [
+"https://img.uniscore.com/football/player/y0or5jhg1065qwz/image/medium/dark",
+"https://img.uniscore.com/football/player/1l4rjnhzpek9m7v/image/medium/dark",
+"https://img.uniscore.com/football/player/2y8m4zh4vnnql07/image/medium/dark",
+"https://img.uniscore.com/football/player/318q66hvp4e3qo9/image/medium/dark",
+"https://img.uniscore.com/football/player/318q66hj345nqo9/image/medium/dark",
+"https://img.uniscore.com/football/player/n54qllhk7e8qvy9/image/medium/dark",
+"https://img.uniscore.com/football/player/1l4rjnhky7wm7vx/image/medium/dark",
+"https://img.uniscore.com/football/player/dj2ryohjl6gdq1z/image/medium/dark",
+"https://img.uniscore.com/football/player/4jwq2ghxgp8dm0v/image/medium/dark",
+"https://img.uniscore.com/football/player/x7lm7php34nm2wd/image/medium/dark",
+"https://img.uniscore.com/football/player/4wyrn4hvw415q86/image/medium/dark",
+"https://img.uniscore.com/football/player/x7lm7ph0n25jm2w/image/medium/dark",
+"https://img.uniscore.com/football/player/y39mp1h1o4ggmoj/image/medium/dark",
+"https://img.uniscore.com/football/player/pxwrxlhjp37lryk/image/medium/dark",
+"https://img.uniscore.com/football/player/y39mp1hy71ezmoj/image/medium/dark",
+"https://img.uniscore.com/football/player/4wyrn4hdw6djq86/image/medium/dark",
+"https://img.uniscore.com/football/player/x7lm7ph0xg9m2wd/image/medium/dark",
+"https://img.uniscore.com/football/player/y39mp1hj6j1vmoj/image/medium/dark",
+"https://img.uniscore.com/football/player/pxwrxlhj6o61ryk/image/medium/dark",
+"https://img.uniscore.com/football/player/x7lm7ph9edywm2w/image/medium/dark",
+"https://img.uniscore.com/football/player/y39mp1h122n7moj/image/medium/dark",
+"https://img.uniscore.com/football/player/x7lm7ph9p58xm2w/image/medium/dark",
+"https://img.uniscore.com/football/player/dn1m1gh80pxmoep/image/medium/dark",
+"https://img.uniscore.com/football/player/pxwrxlh1gdjryk0/image/medium/dark",
+"https://img.uniscore.com/football/player/k82rekh3eldvrep/image/medium/dark",
+"https://img.uniscore.com/football/player/8yomo4hvzvwkq0j/image/medium/dark",
+"https://img.uniscore.com/football/player/ednm9whz7zngryo/image/medium/dark",
+"https://img.uniscore.com/football/player/vjxm8ghpeyxr6od/image/medium/dark",
+"https://img.uniscore.com/football/player/6ypq3nhl5xj0md7/image/medium/dark",
+];
+fs.writeFileSync('/tmp/team_avatars.json', JSON.stringify(data, null, 2));
+console.log('saved', data['FC Dallas'].length);

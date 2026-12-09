@@ -1,0 +1,38 @@
+import fs from 'fs';
+const data = JSON.parse(fs.readFileSync('/tmp/team_avatars.json','utf8'));
+data['Portland Timbers'] = [
+"https://img.uniscore.com/football/player/x7lm7phn905m2wd/image/medium/dark",
+"https://img.uniscore.com/football/player/3glrw7hj5zkjqdy/image/medium/dark",
+"https://img.uniscore.com/football/player/dn1m1ghn0554moe/image/medium/dark",
+"https://img.uniscore.com/football/player/vjxm8gh88xz7r6o/image/medium/dark",
+"https://img.uniscore.com/football/player/dn1m1ghk091moep/image/medium/dark",
+"https://img.uniscore.com/football/player/pxwrxlh1w65zryk/image/medium/dark",
+"https://img.uniscore.com/football/player/dn1m1gh8xd48moe/image/medium/dark",
+"https://img.uniscore.com/football/player/vjxm8gh809gzr6o/image/medium/dark",
+"https://img.uniscore.com/football/player/318q66hvx56qo9j/image/medium/dark",
+"https://img.uniscore.com/football/player/y39mp1hjdjvpmoj/image/medium/dark",
+"https://img.uniscore.com/football/player/3glrw7hy5d7qdyj/image/medium/dark",
+"https://img.uniscore.com/football/player/3glrw7hj902lqdy/image/medium/dark",
+"https://img.uniscore.com/football/player/6ypq3nhwj97emd7/image/medium/dark",
+"https://img.uniscore.com/football/player/l5ergphv6ovnr8k/image/medium/dark",
+"https://img.uniscore.com/football/player/dj2ryohjp02jq1z/image/medium/dark",
+"https://img.uniscore.com/football/player/4wyrn4hdwyd4q86/image/medium/dark",
+"https://img.uniscore.com/football/player/4jwq2ghv6pg3m0v/image/medium/dark",
+"https://img.uniscore.com/football/player/dj2ryohkeo5q1zp/image/medium/dark",
+"https://img.uniscore.com/football/player/l5ergphv26zpr8k/image/medium/dark",
+"https://img.uniscore.com/football/player/dn1m1ghnpy78moe/image/medium/dark",
+"https://img.uniscore.com/football/player/vjxm8ghpo7ejr6o/image/medium/dark",
+"https://img.uniscore.com/football/player/l7oqdeh1wdkr510/image/medium/dark",
+"https://img.uniscore.com/football/player/jw2r09hjjwonrz8/image/medium/dark",
+"https://img.uniscore.com/football/player/l5ergpheo22r8k0/image/medium/dark",
+"https://img.uniscore.com/football/player/x7lm7phwp5e6m2w/image/medium/dark",
+"https://img.uniscore.com/football/player/vjxm8ghjejevr6o/image/medium/dark",
+"https://img.uniscore.com/football/player/3glrw7hj40nqdyj/image/medium/dark",
+"https://img.uniscore.com/football/player/y0or5jhg52y9qwz/image/medium/dark",
+"https://img.uniscore.com/football/player/pxwrxlh9evjkryk/image/medium/dark",
+"https://img.uniscore.com/football/player/2y8m4zhg7voql07/image/medium/dark",
+"https://img.uniscore.com/football/player/8yomo4hvdjjeq0j/image/medium/dark",
+"https://img.uniscore.com/football/player/1l4rjnhxvl5vm7v/image/medium/dark",
+];
+fs.writeFileSync('/tmp/team_avatars.json', JSON.stringify(data, null, 2));
+console.log('saved', data['Portland Timbers'].length);

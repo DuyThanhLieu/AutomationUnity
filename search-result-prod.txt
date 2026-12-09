@@ -1,0 +1,1995 @@
+- generic [ref=f5e1]:
+  - generic [ref=f5e4]:
+    - banner [ref=f5e5]:
+      - generic [ref=f5e10]:
+        - generic [ref=f5e11]:
+          - link [ref=f5e13] [cursor=pointer]:
+            - /url: /en
+          - button [expanded] [ref=f5e4348] [cursor=pointer]:
+            - textbox "Search" [active] [ref=f5e22]: Milan Rodic
+          - dialog [ref=f5e4147]:
+            - generic [ref=f5e4148]:
+              - generic [ref=f5e4149]:
+                - combobox [ref=f5e4150] [cursor=pointer]:
+                  - img [aria-hidden]: ▼
+                - textbox [aria-hidden] [ref=f5e4151]: football
+                - generic [ref=f5e4152]:
+                  - button "icons" [ref=f5e4153] [cursor=pointer]: Team
+                  - button "icons" [ref=f5e4154] [cursor=pointer]: Player
+                  - button "icons" [ref=f5e4155] [cursor=pointer]: League
+                  - button "icons" [ref=f5e4156] [cursor=pointer]: Match
+              - generic [ref=f5e4350] [cursor=pointer]:
+                - img "M. Rodić" [ref=f5e4351]
+                - generic [ref=f5e4352]:
+                  - paragraph [ref=f5e4353]: M. Rodić
+                  - generic [ref=f5e4354]:
+                    - img "OFK Beograd" [ref=f5e4355]
+                    - paragraph [ref=f5e4356]: OFK Beograd
+        - navigation [ref=f5e23]:
+          - list [ref=f5e24]:
+            - listitem [ref=f5e25]:
+              - link "Transfers" [ref=f5e26] [cursor=pointer]:
+                - /url: /en/football/player-transfers
+            - listitem [ref=f5e27]:
+              - link "RANKING" [ref=f5e28] [cursor=pointer]:
+                - /url: /en/football/ranking
+        - generic [ref=f5e30]:
+          - link [ref=f5e32] [cursor=pointer]:
+            - /url: /en/favorite
+          - button [ref=f5e36] [cursor=pointer]
+    - main [ref=f5e43]:
+      - generic [ref=f5e44]:
+        - generic [ref=f5e49]:
+          - generic [ref=f5e52]:
+            - generic [ref=f5e53]:
+              - generic [ref=f5e54] [cursor=pointer]
+              - generic [ref=f5e55]:
+                - generic [ref=f5e57]:
+                  - button [ref=f5e59] [cursor=pointer]
+                  - link "icons":
+                    - /url: /en/football/match/azerbaijan-liechtenstein/sybadnlft8rkwhq
+                    - button "icons"
+                - generic [ref=f5e65]:
+                  - generic [ref=f5e68] [cursor=pointer]:
+                    - generic [ref=f5e69]: "FIFA: #125"
+                    - generic [ref=f5e70]: Azerbaijan
+                    - generic [ref=f5e72]:
+                      - button "Add to favorites" [ref=f5e74]:
+                        - button [ref=f5e75]
+                      - link [ref=f5e79]:
+                        - /url: /en/football/competitor/azerbaijan/g38gsxoor3crl7t
+                        - img "image-g38gsxoor3crl7t" [ref=f5e81]
+                  - generic [ref=f5e83]:
+                    - paragraph [ref=f5e84]: 23:00
+                    - paragraph [ref=f5e85]: Today
+                  - generic [ref=f5e88] [cursor=pointer]:
+                    - generic [ref=f5e89]: "FIFA: #206"
+                    - generic [ref=f5e90]: Liechtenstein
+                    - generic [ref=f5e92]:
+                      - button "Add to favorites" [ref=f5e94]:
+                        - button [ref=f5e95]
+                      - link [ref=f5e99]:
+                        - /url: /en/football/competitor/liechtenstein/2wogs0kol4ns1xj
+                        - img "image-2wogs0kol4ns1xj" [ref=f5e101]
+                - link "UEFA Nations League, League D, Group 2 Round 3" [ref=f5e105] [cursor=pointer]:
+                  - /url: /en/football/competition/uefa-nations-league-group-b/g38gsxoo23rrl7t
+                  - generic [ref=f5e106]:
+                    - generic [ref=f5e107]: UEFA Nations League, League D, Group 2
+                    - generic [ref=f5e109]: Round 3
+            - generic "Scrollable tabs container" [ref=f5e112]:
+              - generic [ref=f5e113]:
+                - tab "Details" [selected] [ref=f5e114] [cursor=pointer]
+                - tab "Lineups" [ref=f5e118] [cursor=pointer]
+                - tab "AI Prediction" [ref=f5e122] [cursor=pointer]
+                - tab "H2H" [ref=f5e128] [cursor=pointer]
+                - tab "Datalytics" [ref=f5e133] [cursor=pointer]
+                - tab "Standings" [ref=f5e138] [cursor=pointer]
+              - generic:
+                - button "Scroll right"
+          - generic [ref=f5e143]:
+            - generic [ref=f5e144]:
+              - generic [ref=f5e145]:
+                - generic [ref=f5e146]: "#"
+                - generic [ref=f5e147]: Team
+                - button [ref=f5e149] [cursor=pointer]
+                - generic [ref=f5e152]: PTS
+                - button [ref=f5e153] [cursor=pointer]
+              - generic [ref=f5e158]:
+                - generic [ref=f5e159]:
+                  - generic [ref=f5e160]: "2"
+                  - img "image-g38gsxoor3crl7t" [ref=f5e166]
+                  - generic [ref=f5e173]: "1.3"
+                  - generic [ref=f5e175]: "1"
+                  - generic "Scrollable tabs container" [ref=f5e179]:
+                    - generic [ref=f5e180]:
+                      - link "image-7au4xbkod1br31c 1 - 1 image-g38gsxoor3crl7t" [ref=f5e182] [cursor=pointer]:
+                        - /url: /en/football/match/lithuania-azerbaijan/hesv5yld3y3wwhu
+                        - generic [ref=f5e183]:
+                          - img "image-7au4xbkod1br31c" [ref=f5e187]
+                          - generic [ref=f5e188]: 1 - 1
+                          - img "image-g38gsxoor3crl7t" [ref=f5e192]
+                      - link "image-g38gsxoor3crl7t 1 - 0 image-o8tzjglug75s006" [ref=f5e194] [cursor=pointer]:
+                        - /url: /en/football/match/azerbaijan-tajikistan/7kbz8ilnw0akr9b
+                        - generic [ref=f5e195]:
+                          - img "image-g38gsxoor3crl7t" [ref=f5e199]
+                          - generic [ref=f5e200]: 1 - 0
+                          - img "image-o8tzjglug75s006" [ref=f5e204]
+                      - link "image-c467w80o3kbrt8p 1 - 2 image-g38gsxoor3crl7t" [ref=f5e206] [cursor=pointer]:
+                        - /url: /en/football/match/san-marino-azerbaijan/ykcv4ill56z8w5u
+                        - generic [ref=f5e207]:
+                          - img "image-c467w80o3kbrt8p" [ref=f5e211]
+                          - generic [ref=f5e212]: 1 - 2
+                          - img "image-g38gsxoor3crl7t" [ref=f5e216]
+                      - link "image-g38gsxoor3crl7t 0 - 2 image-jy2us9to4egn7fj" [ref=f5e218] [cursor=pointer]:
+                        - /url: /en/football/match/azerbaijan-malta/ykcv4ill56zaw5u
+                        - generic [ref=f5e219]:
+                          - img "image-g38gsxoor3crl7t" [ref=f5e223]
+                          - generic [ref=f5e224]: 0 - 2
+                          - img "image-jy2us9to4egn7fj" [ref=f5e228]
+                      - link "image-g38gsxoor3crl7t 1 - 1 image-9zuz9pl77pmni6u" [ref=f5e230] [cursor=pointer]:
+                        - /url: /en/football/match/azerbaijan-sierra-leone/b44vv3l3w3sqrxp
+                        - generic [ref=f5e231]:
+                          - img "image-g38gsxoor3crl7t" [ref=f5e235]
+                          - generic [ref=f5e236]: 1 - 1
+                          - img "image-9zuz9pl77pmni6u" [ref=f5e240]
+                - generic [ref=f5e242]:
+                  - generic [ref=f5e243]: "3"
+                  - img "image-2wogs0kol4ns1xj" [ref=f5e249]
+                  - generic [ref=f5e256]: "0.3"
+                  - generic [ref=f5e258]: "0"
+                  - generic "Scrollable tabs container" [ref=f5e262]:
+                    - generic [ref=f5e263]:
+                      - link "image-jy2us9to4egn7fj 2 - 0 image-2wogs0kol4ns1xj" [ref=f5e265] [cursor=pointer]:
+                        - /url: /en/football/match/malta-liechtenstein/b1ta1ll6fj06vff
+                        - generic [ref=f5e266]:
+                          - img "image-jy2us9to4egn7fj" [ref=f5e270]
+                          - generic [ref=f5e271]: 2 - 0
+                          - img "image-2wogs0kol4ns1xj" [ref=f5e275]
+                      - link "image-2wogs0kol4ns1xj 0 - 2 image-7au4xbkod1br31c" [ref=f5e277] [cursor=pointer]:
+                        - /url: /en/football/match/liechtenstein-lithuania/n97akmln0p99wnv
+                        - generic [ref=f5e278]:
+                          - img "image-2wogs0kol4ns1xj" [ref=f5e282]
+                          - generic [ref=f5e283]: 0 - 2
+                          - img "image-7au4xbkod1br31c" [ref=f5e287]
+                      - link "image-2wogs0kol4ns1xj 0 - 2 image-nkb1x23ohx5se70" [ref=f5e289] [cursor=pointer]:
+                        - /url: /en/football/match/liechtenstein-cyprus/7xdat6l33n50v72
+                        - generic [ref=f5e290]:
+                          - img "image-2wogs0kol4ns1xj" [ref=f5e294]
+                          - generic [ref=f5e295]: 0 - 2
+                          - img "image-nkb1x23ohx5se70" [ref=f5e299]
+                      - link "image-1z88sr5oo6rntsd 2 - 0 image-2wogs0kol4ns1xj" [ref=f5e301] [cursor=pointer]:
+                        - /url: /en/football/match/andorra-liechtenstein/ykcv4ill5668w5u
+                        - generic [ref=f5e302]:
+                          - img "image-1z88sr5oo6rntsd" [ref=f5e306]
+                          - generic [ref=f5e307]: 2 - 0
+                          - img "image-2wogs0kol4ns1xj" [ref=f5e311]
+                      - link "image-hesv5ylre4jsdxd 4 - 1 image-2wogs0kol4ns1xj" [ref=f5e313] [cursor=pointer]:
+                        - /url: /en/football/match/aruba-liechtenstein/ykcv4ill8py3w5u
+                        - generic [ref=f5e314]:
+                          - img "image-hesv5ylre4jsdxd" [ref=f5e318]
+                          - generic [ref=f5e319]: 4 - 1
+                          - img "image-2wogs0kol4ns1xj" [ref=f5e323]
+                - button "Scroll right" [ref=f5e324] [cursor=pointer]
+            - generic [ref=f5e327]:
+              - generic [ref=f5e328]:
+                - generic [ref=f5e329]: Team Balance
+                - button [ref=f5e330] [cursor=pointer]
+              - generic [ref=f5e4304]:
+                - img [ref=f5e4306]:
+                  - generic [ref=f5e4307]:
+                    - generic [ref=f5e4308]: "35"
+                    - generic [ref=f5e4310]: "17"
+                    - generic [ref=f5e4312]: Rating
+                  - generic [ref=f5e4313]:
+                    - generic [ref=f5e4314]: "59"
+                    - generic [ref=f5e4316]: "42"
+                    - generic [ref=f5e4318]: Attack
+                  - generic [ref=f5e4319]:
+                    - generic [ref=f5e4320]: "62"
+                    - generic [ref=f5e4322]: "46"
+                    - generic [ref=f5e4324]: Squad
+                  - generic [ref=f5e4325]:
+                    - generic [ref=f5e4326]: "64"
+                    - generic [ref=f5e4328]: "44"
+                    - generic [ref=f5e4330]: Midfield
+                  - generic [ref=f5e4331]:
+                    - generic [ref=f5e4332]: "55"
+                    - generic [ref=f5e4334]: "51"
+                    - generic [ref=f5e4336]: Goalkeeper
+                  - generic [ref=f5e4337]:
+                    - generic [ref=f5e4338]: "63"
+                    - generic [ref=f5e4340]: "48"
+                    - generic [ref=f5e4342]: Defense
+                - generic [ref=f5e4343]:
+                  - generic [ref=f5e4344]: Azerbaijan
+                  - generic [ref=f5e4346]: Liechtenstein
+            - generic [ref=f5e334]:
+              - generic [ref=f5e335]:
+                - paragraph [ref=f5e336]: head to head
+                - generic [ref=f5e337]:
+                  - combobox [ref=f5e338] [cursor=pointer]:
+                    - generic [ref=f5e339]: All
+                    - img [aria-hidden]: ▼
+                  - textbox [aria-hidden] [ref=f5e340]: all
+                  - button [ref=f5e341] [cursor=pointer]
+              - generic [ref=f5e348]:
+                - generic [ref=f5e349]:
+                  - link [ref=f5e350] [cursor=pointer]:
+                    - /url: /en/football/competitor/azerbaijan/g38gsxoor3crl7t
+                    - img "image-g38gsxoor3crl7t" [ref=f5e352]
+                  - generic [ref=f5e353]: Total matches (3)
+                  - link [ref=f5e354] [cursor=pointer]:
+                    - /url: /en/football/competitor/liechtenstein/2wogs0kol4ns1xj
+                    - img "image-2wogs0kol4ns1xj" [ref=f5e356]
+                - generic [ref=f5e360]:
+                  - generic [ref=f5e361]:
+                    - generic [ref=f5e362]: 2 Win
+                    - generic [ref=f5e363]: 67%
+                  - generic [ref=f5e364]:
+                    - generic [ref=f5e365]: 1 Draw
+                    - generic [ref=f5e366]: 33%
+                  - generic [ref=f5e367]:
+                    - generic [ref=f5e368]: 0 Win
+                    - generic [ref=f5e369]: 0%
+              - generic "Scrollable tabs container" [ref=f5e371]:
+                - generic [ref=f5e372]:
+                  - generic [ref=f5e373] [cursor=pointer]:
+                    - img "image-g38gsxoor3crl7t" [ref=f5e377]
+                    - generic [ref=f5e378]: 1 - 0
+                    - img "image-2wogs0kol4ns1xj" [ref=f5e382]
+                  - generic [ref=f5e383] [cursor=pointer]:
+                    - img "image-2wogs0kol4ns1xj" [ref=f5e387]
+                    - generic [ref=f5e388]: 0 - 2
+                    - img "image-g38gsxoor3crl7t" [ref=f5e392]
+                  - generic [ref=f5e393] [cursor=pointer]:
+                    - img "image-g38gsxoor3crl7t" [ref=f5e397]
+                    - generic [ref=f5e398]: 0 - 0
+                    - img "image-2wogs0kol4ns1xj" [ref=f5e402]
+            - generic [ref=f5e406]:
+              - generic [ref=f5e407]: Other Info
+              - generic [ref=f5e408]:
+                - link [ref=f5e411] [cursor=pointer]:
+                  - /url: /en/football/referee/christian-petru-ciochirca/s4luxy1o9jqrihp
+                  - img "image-s4luxy1o9jqrihp" [ref=f5e413]
+                - generic [ref=f5e414]:
+                  - link "Christian-Petru Ciochirca" [ref=f5e416] [cursor=pointer]:
+                    - /url: /en/football/referee/christian-petru-ciochirca/s4luxy1o9jqrihp
+                  - generic [ref=f5e417]:
+                    - img "image-aa804s03p8tp4sj" [ref=f5e419]
+                    - generic [ref=f5e420]: Austria
+                  - generic [ref=f5e421]:
+                    - generic [ref=f5e422]: Avg. cards
+                    - generic [ref=f5e423]: "0.15"
+                    - generic [ref=f5e426]: "3.85"
+              - generic [ref=f5e429]:
+                - generic [ref=f5e430]:
+                  - generic [ref=f5e431]: Tofiq Bəhramov
+                  - generic [ref=f5e436]: 31,090
+                  - generic [ref=f5e441]: Azerbaijan Baku
+                - generic [ref=f5e446]:
+                  - generic [ref=f5e447]: 22°C
+                  - generic [ref=f5e452]: 1.8m/s
+                  - generic [ref=f5e459]: 58%
+              - generic [ref=f5e466]:
+                - generic [ref=f5e467]:
+                  - generic [ref=f5e468]: TV Channels
+                  - generic [ref=f5e473]:
+                    - 'combobox "country: Vietnam" [ref=f5e474] [cursor=pointer]':
+                      - img "image-bm0nxitodju9p9u" [ref=f5e477]
+                      - img [aria-hidden]: ▼
+                    - textbox [aria-hidden] [ref=f5e478]: bm0nxitodju9p9u
+                - generic [ref=f5e479]:
+                  - generic [ref=f5e480]: TV 360
+                  - generic:
+                    - paragraph
+              - generic [ref=f5e483]: 01 October 2026 • 23:00
+              - generic [ref=f5e488]:
+                - generic [ref=f5e489]:
+                  - img "image-g38gsxoor3crl7t" [ref=f5e491]
+                  - generic [ref=f5e492]: "FIFA: #125"
+                - generic [ref=f5e493]:
+                  - generic [ref=f5e494]: "FIFA: #206"
+                  - img "image-2wogs0kol4ns1xj" [ref=f5e496]
+            - generic [ref=f5e497]:
+              - generic [ref=f5e498]: Relevant matches
+              - generic [ref=f5e500] [cursor=pointer]:
+                - generic [ref=f5e501]:
+                  - generic [ref=f5e502]: 01:45
+                  - generic [ref=f5e505]:
+                    - generic [ref=f5e506]:
+                      - img "image-jy2us9to4egn7fj" [ref=f5e511]
+                      - paragraph [ref=f5e513]: Malta
+                    - generic [ref=f5e514]:
+                      - img "image-4m9appl33l1n2ed" [ref=f5e519]
+                      - paragraph [ref=f5e521]: Gibraltar
+                - button [ref=f5e525]
+        - generic [ref=f5e526]:
+          - generic [ref=f5e529]:
+            - link "Football Football" [ref=f5e531] [cursor=pointer]:
+              - /url: /en
+              - img "Football" [ref=f5e533]
+              - generic [ref=f5e534]: Football
+            - link "Basketball" [ref=f5e536] [cursor=pointer]:
+              - /url: /en/basketball
+            - link "Tennis" [ref=f5e544] [cursor=pointer]:
+              - /url: /en/tennis
+            - link "AM Football" [ref=f5e551] [cursor=pointer]:
+              - /url: /en/am-football
+            - link "Baseball" [ref=f5e557] [cursor=pointer]:
+              - /url: /en/baseball
+            - link "Badminton" [ref=f5e568] [cursor=pointer]:
+              - /url: /en/badminton
+            - link "Volleyball" [ref=f5e574] [cursor=pointer]:
+              - /url: /en/volleyball
+            - link "Cricket" [ref=f5e583] [cursor=pointer]:
+              - /url: /en/cricket
+            - link "Hockey" [ref=f5e590] [cursor=pointer]:
+              - /url: /en/hockey
+            - link "Table tennis" [ref=f5e599] [cursor=pointer]:
+              - /url: /en/table-tennis
+          - generic [ref=f5e607]:
+            - generic [ref=f5e609]:
+              - generic [ref=f5e610]: top leagues
+              - generic [ref=f5e616]:
+                - link "image-g38gsxoo23rrl7t UEFA Nations League" [ref=f5e617] [cursor=pointer]:
+                  - /url: /en/football/competition/uefa-nations-league/g38gsxoo23rrl7t
+                  - generic [ref=f5e618]:
+                    - img "image-g38gsxoo23rrl7t" [ref=f5e621]
+                    - generic [ref=f5e622]: UEFA Nations League
+                - link "image-c9dxsq8o5wt1o5r UEFA Champions League" [ref=f5e623] [cursor=pointer]:
+                  - /url: /en/football/competition/uefa-champions-league/c9dxsq8o5wt1o5r
+                  - generic [ref=f5e624]:
+                    - img "image-c9dxsq8o5wt1o5r" [ref=f5e627]
+                    - generic [ref=f5e628]: UEFA Champions League
+                - link "image-mfiws1aoh0uztg4 Premier League" [ref=f5e629] [cursor=pointer]:
+                  - /url: /en/football/competition/premier-league/mfiws1aoh0uztg4
+                  - generic [ref=f5e630]:
+                    - img "image-mfiws1aoh0uztg4" [ref=f5e633]
+                    - generic [ref=f5e634]: Premier League
+                - link "image-ym2xwfiotyu669p La Liga" [ref=f5e635] [cursor=pointer]:
+                  - /url: /en/football/competition/la-liga/ym2xwfiotyu669p
+                  - generic [ref=f5e636]:
+                    - img "image-ym2xwfiotyu669p" [ref=f5e639]
+                    - generic [ref=f5e640]: La Liga
+                - link "image-s5ofw4ko2xzn5ek V.League 1" [ref=f5e641] [cursor=pointer]:
+                  - /url: /en/football/competition/vleague-1/s5ofw4ko2xzn5ek
+                  - generic [ref=f5e642]:
+                    - img "image-s5ofw4ko2xzn5ek" [ref=f5e645]
+                    - generic [ref=f5e646]: V.League 1
+                - link "image-jz5xx7noo6txee9 Bundesliga" [ref=f5e647] [cursor=pointer]:
+                  - /url: /en/football/competition/bundesliga/jz5xx7noo6txee9
+                  - generic [ref=f5e648]:
+                    - img "image-jz5xx7noo6txee9" [ref=f5e651]
+                    - generic [ref=f5e652]: Bundesliga
+                - link "image-7au4xbkox5t97f7 Serie A" [ref=f5e653] [cursor=pointer]:
+                  - /url: /en/football/competition/serie-a/7au4xbkox5t97f7
+                  - generic [ref=f5e654]:
+                    - img "image-7au4xbkox5t97f7" [ref=f5e657]
+                    - generic [ref=f5e658]: Serie A
+                - link "image-bm0nxitovzu9p9u Ligue 1" [ref=f5e659] [cursor=pointer]:
+                  - /url: /en/football/competition/ligue-1/bm0nxitovzu9p9u
+                  - generic [ref=f5e660]:
+                    - img "image-bm0nxitovzu9p9u" [ref=f5e663]
+                    - generic [ref=f5e664]: Ligue 1
+                - link "image-87dyw5ro8xpe2xp UEFA Europa League" [ref=f5e665] [cursor=pointer]:
+                  - /url: /en/football/competition/uefa-europa-league/87dyw5ro8xpe2xp
+                  - generic [ref=f5e666]:
+                    - img "image-87dyw5ro8xpe2xp" [ref=f5e669]
+                    - generic [ref=f5e670]: UEFA Europa League
+                - link "image-s5ofw4ko557n5ek UEFA Conference League" [ref=f5e671] [cursor=pointer]:
+                  - /url: /en/football/competition/uefa-conference-league/s5ofw4ko557n5ek
+                  - generic [ref=f5e672]:
+                    - img "image-s5ofw4ko557n5ek" [ref=f5e675]
+                    - generic [ref=f5e676]: UEFA Conference League
+                - link "image-no03wnpov83rah5 FIFA ASEAN Cup" [ref=f5e677] [cursor=pointer]:
+                  - /url: /en/football/competition/fifa-asean-cup/no03wnpov83rah5
+                  - generic [ref=f5e678]:
+                    - img "image-no03wnpov83rah5" [ref=f5e681]
+                    - generic [ref=f5e682]: FIFA ASEAN Cup
+                - link "image-c467w80omgtp4sj AFC Asian Cup" [ref=f5e683] [cursor=pointer]:
+                  - /url: /en/football/competition/afc-asian-cup/c467w80omgtp4sj
+                  - generic [ref=f5e684]:
+                    - img "image-c467w80omgtp4sj" [ref=f5e687]
+                    - generic [ref=f5e688]: AFC Asian Cup
+                - link "image-c9dxsq8oo69r5s2 AFC Champions League" [ref=f5e689] [cursor=pointer]:
+                  - /url: /en/football/competition/afc-champions-league/c9dxsq8oo69r5s2
+                  - generic [ref=f5e690]:
+                    - img "image-c9dxsq8oo69r5s2" [ref=f5e693]
+                    - generic [ref=f5e694]: AFC Champions League
+                - link "image-87dyw5ro5pgni6u AFC Champions League 2" [ref=f5e695] [cursor=pointer]:
+                  - /url: /en/football/competition/afc-champions-league-2/87dyw5ro5pgni6u
+                  - generic [ref=f5e696]:
+                    - img "image-87dyw5ro5pgni6u" [ref=f5e699]
+                    - generic [ref=f5e700]: AFC Champions League 2
+                - link "image-s4luxy1od1tedsb OCA Asian Games" [ref=f5e701] [cursor=pointer]:
+                  - /url: /en/football/competition/oca-asian-games/s4luxy1od1tedsb
+                  - generic [ref=f5e702]:
+                    - img "image-s4luxy1od1tedsb" [ref=f5e705]
+                    - generic [ref=f5e706]: OCA Asian Games
+            - generic [ref=f5e709]:
+              - generic [ref=f5e710] [cursor=pointer]: all leagues
+              - generic [ref=f5e714]:
+                - generic [ref=f5e715] [cursor=pointer]:
+                  - img "image-international" [ref=f5e717]
+                  - generic [ref=f5e718]: International
+                - generic [ref=f5e723] [cursor=pointer]:
+                  - img "image-bm0nxitodju9p9u" [ref=f5e725]
+                  - generic [ref=f5e726]: Vietnam
+                - generic [ref=f5e731] [cursor=pointer]:
+                  - img "image-2wogs0ko72u7tmm" [ref=f5e733]
+                  - generic [ref=f5e734]: Afghanistan
+                - generic [ref=f5e739] [cursor=pointer]:
+                  - img "image-c467w80ow8tp4sj" [ref=f5e741]
+                  - generic [ref=f5e742]: Albania
+                - generic [ref=f5e747] [cursor=pointer]:
+                  - img "image-jqcfxzporpuzp9p" [ref=f5e749]
+                  - generic [ref=f5e750]: Algeria
+                - generic [ref=f5e755] [cursor=pointer]:
+                  - img "image-c9dxsq8of9t1o5r" [ref=f5e757]
+                  - generic [ref=f5e758]: American Samoa
+                - generic [ref=f5e763] [cursor=pointer]:
+                  - img "image-jy2us9tow0p3bmq" [ref=f5e765]
+                  - generic [ref=f5e766]: Andorra
+                - generic [ref=f5e771] [cursor=pointer]:
+                  - img "image-g38gsxoospth3we" [ref=f5e773]
+                  - generic [ref=f5e774]: Angola
+                - generic [ref=f5e779] [cursor=pointer]:
+                  - img "image-2l31xgoo4lufuip" [ref=f5e781]
+                  - generic [ref=f5e782]: Anguilla
+                - generic [ref=f5e787] [cursor=pointer]:
+                  - img "image-jy2us9toxnp3bmq" [ref=f5e789]
+                  - generic [ref=f5e790]: Antigua and Barbuda
+                - generic [ref=f5e795] [cursor=pointer]:
+                  - img "image-jz5xx7no23txee9" [ref=f5e797]
+                  - generic [ref=f5e798]: Argentina
+                  - generic [ref=f5e800]: "20"
+                - generic [ref=f5e804] [cursor=pointer]:
+                  - img "image-ym2xwfiovwu669p" [ref=f5e806]
+                  - generic [ref=f5e807]: Armenia
+                - generic [ref=f5e812] [cursor=pointer]:
+                  - img "image-m2q3xlrom9p8ag1" [ref=f5e814]
+                  - generic [ref=f5e815]: Aruba
+                - generic [ref=f5e820] [cursor=pointer]:
+                  - img "image-jqcfxzpo7puzp9p" [ref=f5e822]
+                  - generic [ref=f5e823]: Australia
+                - generic [ref=f5e828] [cursor=pointer]:
+                  - img "image-aa804s03p8tp4sj" [ref=f5e830]
+                  - generic [ref=f5e831]: Austria
+                  - generic [ref=f5e833]: "1"
+                - generic [ref=f5e837] [cursor=pointer]:
+                  - img "image-s4luxy1o9wtedsb" [ref=f5e839]
+                  - generic [ref=f5e840]: Azerbaijan
+                - generic [ref=f5e845] [cursor=pointer]:
+                  - img "image-c467w80ooztp4sj" [ref=f5e847]
+                  - generic [ref=f5e848]: Bahamas
+                - generic [ref=f5e853] [cursor=pointer]:
+                  - img "image-g38gsxoolxth3we" [ref=f5e855]
+                  - generic [ref=f5e856]: Bahrain
+                - generic [ref=f5e861] [cursor=pointer]:
+                  - img "image-jy2us9to3np3bmq" [ref=f5e863]
+                  - generic [ref=f5e864]: Bangladesh
+                - generic [ref=f5e869] [cursor=pointer]:
+                  - img "image-no03wnpo73twd8j" [ref=f5e871]
+                  - generic [ref=f5e872]: Barbados
+                - generic [ref=f5e877] [cursor=pointer]:
+                  - img "image-jy2us9tos0p3bmq" [ref=f5e879]
+                  - generic [ref=f5e880]: Belarus
+                - generic [ref=f5e885] [cursor=pointer]:
+                  - img "image-0q9scs6nppp1anu" [ref=f5e887]
+                  - generic [ref=f5e888]: Belgium
+                  - generic [ref=f5e890]: "12"
+                - generic [ref=f5e894] [cursor=pointer]:
+                  - img "image-7au4xbko8et97f7" [ref=f5e896]
+                  - generic [ref=f5e897]: Belize
+                - generic [ref=f5e902] [cursor=pointer]:
+                  - img "image-nkb1x23o98ua33u" [ref=f5e904]
+                  - generic [ref=f5e905]: Benin
+                - generic [ref=f5e910] [cursor=pointer]:
+                  - img "image-2l31xgoovlufuip" [ref=f5e912]
+                  - generic [ref=f5e913]: Bermuda
+                - generic [ref=f5e918] [cursor=pointer]:
+                  - img "image-ym2xwfio9yu669p" [ref=f5e920]
+                  - generic [ref=f5e921]: Bhutan
+                - generic [ref=f5e926] [cursor=pointer]:
+                  - img "image-2es0s3komxppjyr" [ref=f5e928]
+                  - generic [ref=f5e929]: Bolivia
+                  - generic [ref=f5e931]: "4"
+                - generic [ref=f5e935] [cursor=pointer]:
+                  - img "image-h5bhxp8o65t91yb" [ref=f5e937]
+                  - generic [ref=f5e938]: Bosnia and Herzegovina
+                - generic [ref=f5e943] [cursor=pointer]:
+                  - img "image-7au4xbko95t97f7" [ref=f5e945]
+                  - generic [ref=f5e946]: Botswana
+                - generic [ref=f5e951] [cursor=pointer]:
+                  - img "image-no03wnpomjtwd8j" [ref=f5e953]
+                  - generic [ref=f5e954]: Brazil
+                  - generic [ref=f5e956]: "18"
+                - generic [ref=f5e960] [cursor=pointer]:
+                  - img "image-o014smco36u2ln0" [ref=f5e962]
+                  - generic [ref=f5e963]: British Virgin Islands
+                - generic [ref=f5e968] [cursor=pointer]:
+                  - img "image-s4luxy1o43tedsb" [ref=f5e970]
+                  - generic [ref=f5e971]: Brunei
+                - generic [ref=f5e976] [cursor=pointer]:
+                  - img "image-s5ofw4ko2pp1anu" [ref=f5e978]
+                  - generic [ref=f5e979]: Bulgaria
+                - generic [ref=f5e984] [cursor=pointer]:
+                  - img "image-g38gsxooopth3we" [ref=f5e986]
+                  - generic [ref=f5e987]: Burkina Faso
+                - generic [ref=f5e992] [cursor=pointer]:
+                  - img "image-2wogs0ko02u7tmm" [ref=f5e994]
+                  - generic [ref=f5e995]: Burundi
+                - generic [ref=f5e1000] [cursor=pointer]:
+                  - img "image-1z88sr5oxxppogm" [ref=f5e1002]
+                  - generic [ref=f5e1003]: Cambodia
+                - generic [ref=f5e1008] [cursor=pointer]:
+                  - img "image-h5bhxp8odkt91yb" [ref=f5e1010]
+                  - generic [ref=f5e1011]: Cameroon
+                - generic [ref=f5e1016] [cursor=pointer]:
+                  - img "image-bm0nxito1ju9p9u" [ref=f5e1018]
+                  - generic [ref=f5e1019]: Canada
+                  - generic [ref=f5e1021]: "1"
+                - generic [ref=f5e1025] [cursor=pointer]:
+                  - img "image-m2q3xlro19p8ag1" [ref=f5e1027]
+                  - generic [ref=f5e1028]: Cape Verde
+                - generic [ref=f5e1033] [cursor=pointer]:
+                  - img "image-mfiws1aofnuztg4" [ref=f5e1035]
+                  - generic [ref=f5e1036]: Cayman Islands
+                - generic [ref=f5e1041] [cursor=pointer]:
+                  - img "image-2l31xgoo64ufuip" [ref=f5e1043]
+                  - generic [ref=f5e1044]: Central African Republic
+                - generic [ref=f5e1049] [cursor=pointer]:
+                  - img "image-c467w80o0ztp4sj" [ref=f5e1051]
+                  - generic [ref=f5e1052]: Chad
+                - generic [ref=f5e1057] [cursor=pointer]:
+                  - img "image-7au4xbko52t97f7" [ref=f5e1059]
+                  - generic [ref=f5e1060]: Chile
+                  - generic [ref=f5e1062]: "3"
+                - generic [ref=f5e1066] [cursor=pointer]:
+                  - img "image-y3d7s6dorktm560" [ref=f5e1068]
+                  - generic [ref=f5e1069]: China
+                  - generic [ref=f5e1071]: "4"
+                - generic [ref=f5e1075] [cursor=pointer]:
+                  - img "image-1z88sr5o3zppogm" [ref=f5e1077]
+                  - generic [ref=f5e1078]: Colombia
+                  - generic [ref=f5e1080]: "1"
+                - generic [ref=f5e1084] [cursor=pointer]:
+                  - img "image-s4luxy1o8otedsb" [ref=f5e1086]
+                  - generic [ref=f5e1087]: Comoros
+                - generic [ref=f5e1092] [cursor=pointer]:
+                  - img "image-mfiws1aolouztg4" [ref=f5e1094]
+                  - generic [ref=f5e1095]: Congo
+                - generic [ref=f5e1100] [cursor=pointer]:
+                  - img "image-y3d7s6dof4tm560" [ref=f5e1102]
+                  - generic [ref=f5e1103]: Cook Islands
+                - generic [ref=f5e1108] [cursor=pointer]:
+                  - img "image-nkb1x23ovvua33u" [ref=f5e1110]
+                  - generic [ref=f5e1111]: Costa Rica
+                - generic [ref=f5e1116] [cursor=pointer]:
+                  - img "image-m2q3xlro42p8ag1" [ref=f5e1118]
+                  - generic [ref=f5e1119]: Croatia
+                - generic [ref=f5e1124] [cursor=pointer]:
+                  - img "image-2wogs0kof2u7tmm" [ref=f5e1126]
+                  - generic [ref=f5e1127]: Cuba
+                - generic [ref=f5e1132] [cursor=pointer]:
+                  - img "image-s5ofw4ko8gp1anu" [ref=f5e1134]
+                  - generic [ref=f5e1135]: Curacao
+                - generic [ref=f5e1140] [cursor=pointer]:
+                  - img "image-o014smco52u2ln0" [ref=f5e1142]
+                  - generic [ref=f5e1143]: Cyprus
+                - generic [ref=f5e1148] [cursor=pointer]:
+                  - img "image-4w7h4o8gpktm560" [ref=f5e1150]
+                  - generic [ref=f5e1151]: Czech Republic
+                - generic [ref=f5e1156] [cursor=pointer]:
+                  - img "image-no03wnposztwd8j" [ref=f5e1158]
+                  - generic [ref=f5e1159]: Democratic Republic of the Congo
+                - generic [ref=f5e1164] [cursor=pointer]:
+                  - img "image-g0p78tirpgufuip" [ref=f5e1166]
+                  - generic [ref=f5e1167]: Denmark
+                  - generic [ref=f5e1169]: "1"
+                - generic [ref=f5e1173] [cursor=pointer]:
+                  - img "image-jz5xx7no49txee9" [ref=f5e1175]
+                  - generic [ref=f5e1176]: Djibouti
+                - generic [ref=f5e1181] [cursor=pointer]:
+                  - img "image-2es0s3ko54ppjyr" [ref=f5e1183]
+                  - generic [ref=f5e1184]: Dominica
+                - generic [ref=f5e1189] [cursor=pointer]:
+                  - img "image-s4luxy1o83tedsb" [ref=f5e1191]
+                  - generic [ref=f5e1192]: Dominican Republic
+                  - generic [ref=f5e1194]: "1"
+                - generic [ref=f5e1198] [cursor=pointer]:
+                  - img "image-2wogs0ko1lu7tmm" [ref=f5e1200]
+                  - generic [ref=f5e1201]: East Timor
+                - generic [ref=f5e1206] [cursor=pointer]:
+                  - img "image-2l31xgoo7gufuip" [ref=f5e1208]
+                  - generic [ref=f5e1209]: Ecuador
+                - generic [ref=f5e1214] [cursor=pointer]:
+                  - img "image-s4luxy1ogwtedsb" [ref=f5e1216]
+                  - generic [ref=f5e1217]: Egypt
+                  - generic [ref=f5e1219]: "6"
+                - generic [ref=f5e1223] [cursor=pointer]:
+                  - img "image-neo1xasogot2eym" [ref=f5e1225]
+                  - generic [ref=f5e1226]: El Salvador
+                  - generic [ref=f5e1228]: "5"
+                - generic [ref=f5e1232] [cursor=pointer]:
+                  - img "image-nq8prta4pwtedsb" [ref=f5e1234]
+                  - generic [ref=f5e1235]: England
+                  - generic [ref=f5e1237]: "20"
+                - generic [ref=f5e1241] [cursor=pointer]:
+                  - img "image-87dyw5roowpe2xp" [ref=f5e1243]
+                  - generic [ref=f5e1244]: Equatorial Guinea
+                - generic [ref=f5e1249] [cursor=pointer]:
+                  - img "image-m2q3xlro30p8ag1" [ref=f5e1251]
+                  - generic [ref=f5e1252]: Eritrea
+                - generic [ref=f5e1257] [cursor=pointer]:
+                  - img "image-bm0nxitowju9p9u" [ref=f5e1259]
+                  - generic [ref=f5e1260]: Estonia
+                - generic [ref=f5e1265] [cursor=pointer]:
+                  - img "image-bm0nxitovzu9p9u" [ref=f5e1267]
+                  - generic [ref=f5e1268]: Ethiopia
+                - generic [ref=f5e1273] [cursor=pointer]:
+                  - img "image-87dyw5ro8xpe2xp" [ref=f5e1275]
+                  - generic [ref=f5e1276]: Faroe Islands
+                - generic [ref=f5e1281] [cursor=pointer]:
+                  - img "image-jqcfxzpodzuzp9p" [ref=f5e1283]
+                  - generic [ref=f5e1284]: Fiji
+                - generic [ref=f5e1289] [cursor=pointer]:
+                  - img "image-3m451oofp2u2ln0" [ref=f5e1291]
+                  - generic [ref=f5e1292]: Finland
+                  - generic [ref=f5e1294]: "1"
+                - generic [ref=f5e1298] [cursor=pointer]:
+                  - img "image-als40spspjtwd8j" [ref=f5e1300]
+                  - generic [ref=f5e1301]: France
+                - generic [ref=f5e1306] [cursor=pointer]:
+                  - img "image-s4luxy1ototedsb" [ref=f5e1308]
+                  - generic [ref=f5e1309]: Gabon
+                - generic [ref=f5e1314] [cursor=pointer]:
+                  - img "image-ym2xwfiomyu669p" [ref=f5e1316]
+                  - generic [ref=f5e1317]: Gambia
+                - generic [ref=f5e1322] [cursor=pointer]:
+                  - img "image-jqcfxzpo9puzp9p" [ref=f5e1324]
+                  - generic [ref=f5e1325]: Georgia
+                - generic [ref=f5e1330] [cursor=pointer]:
+                  - img "image-qhd9ut9qp3txee9" [ref=f5e1332]
+                  - generic [ref=f5e1333]: Germany
+                  - generic [ref=f5e1335]: "2"
+                - generic [ref=f5e1339] [cursor=pointer]:
+                  - img "image-7au4xbkox5t97f7" [ref=f5e1341]
+                  - generic [ref=f5e1342]: Ghana
+                  - generic [ref=f5e1344]: "1"
+                - generic [ref=f5e1348] [cursor=pointer]:
+                  - img "image-jz5xx7no86txee9" [ref=f5e1350]
+                  - generic [ref=f5e1351]: Gibraltar
+                - generic [ref=f5e1356] [cursor=pointer]:
+                  - img "image-na3huos1pwt1o5r" [ref=f5e1358]
+                  - generic [ref=f5e1359]: Greece
+                - generic [ref=f5e1364] [cursor=pointer]:
+                  - img "image-h5bhxp8o7kt91yb" [ref=f5e1366]
+                  - generic [ref=f5e1367]: Grenada
+                - generic [ref=f5e1372] [cursor=pointer]:
+                  - img "image-jqcfxzpom3uzp9p" [ref=f5e1374]
+                  - generic [ref=f5e1375]: Guam
+                - generic [ref=f5e1380] [cursor=pointer]:
+                  - img "image-ym2xwfio4wu669p" [ref=f5e1382]
+                  - generic [ref=f5e1383]: Guatemala
+                  - generic [ref=f5e1385]: "6"
+                - generic [ref=f5e1389] [cursor=pointer]:
+                  - img "image-7au4xbko05t97f7" [ref=f5e1391]
+                  - generic [ref=f5e1392]: Guinea
+                - generic [ref=f5e1397] [cursor=pointer]:
+                  - img "image-h5bhxp8o5kt91yb" [ref=f5e1399]
+                  - generic [ref=f5e1400]: Guinea-Bissau
+                - generic [ref=f5e1405] [cursor=pointer]:
+                  - img "image-mfiws1aomouztg4" [ref=f5e1407]
+                  - generic [ref=f5e1408]: Guyana
+                - generic [ref=f5e1413] [cursor=pointer]:
+                  - img "image-87dyw5ro2wpe2xp" [ref=f5e1415]
+                  - generic [ref=f5e1416]: Haiti
+                - generic [ref=f5e1421] [cursor=pointer]:
+                  - img "image-h5bhxp8om5t91yb" [ref=f5e1423]
+                  - generic [ref=f5e1424]: Honduras
+                - generic [ref=f5e1429] [cursor=pointer]:
+                  - img "image-c9dxsq8o72t1o5r" [ref=f5e1431]
+                  - generic [ref=f5e1432]: Hong Kong, China
+                - generic [ref=f5e1437] [cursor=pointer]:
+                  - img "image-g38gsxoo1xth3we" [ref=f5e1439]
+                  - generic [ref=f5e1440]: Hungary
+                  - generic [ref=f5e1442]: "1"
+                - generic [ref=f5e1446] [cursor=pointer]:
+                  - img "image-s4luxy1oewtedsb" [ref=f5e1448]
+                  - generic [ref=f5e1449]: Iceland
+                - generic [ref=f5e1454] [cursor=pointer]:
+                  - img "image-h5bhxp8ol5t91yb" [ref=f5e1456]
+                  - generic [ref=f5e1457]: India
+                  - generic [ref=f5e1459]: "7"
+                - generic [ref=f5e1463] [cursor=pointer]:
+                  - img "image-nkb1x23ofvua33u" [ref=f5e1465]
+                  - generic [ref=f5e1466]: Indonesia
+                - generic [ref=f5e1471] [cursor=pointer]:
+                  - img "image-2wogs0korgu7tmm" [ref=f5e1473]
+                  - generic [ref=f5e1474]: Iran
+                - generic [ref=f5e1479] [cursor=pointer]:
+                  - img "image-2es0s3kovxppjyr" [ref=f5e1481]
+                  - generic [ref=f5e1482]: Iraq
+                - generic [ref=f5e1487] [cursor=pointer]:
+                  - img "image-af9fetr1p5t91yb" [ref=f5e1489]
+                  - generic [ref=f5e1490]: Ireland
+                  - generic [ref=f5e1492]: "1"
+                - generic [ref=f5e1496] [cursor=pointer]:
+                  - img "image-2l31xgoodgufuip" [ref=f5e1498]
+                  - generic [ref=f5e1499]: Israel
+                  - generic [ref=f5e1501]: "22"
+                - generic [ref=f5e1505] [cursor=pointer]:
+                  - img "image-70asdo2npgu7tmm" [ref=f5e1507]
+                  - generic [ref=f5e1508]: Italy
+                - generic [ref=f5e1513] [cursor=pointer]:
+                  - img "image-neo1xaso0kt2eym" [ref=f5e1515]
+                  - generic [ref=f5e1516]: Ivory Coast
+                - generic [ref=f5e1521] [cursor=pointer]:
+                  - img "image-2l31xgoo14ufuip" [ref=f5e1523]
+                  - generic [ref=f5e1524]: Jamaica
+                - generic [ref=f5e1529] [cursor=pointer]:
+                  - img "image-c9dxsq8oswt1o5r" [ref=f5e1531]
+                  - generic [ref=f5e1532]: Japan
+                  - generic [ref=f5e1534]: "2"
+                - generic [ref=f5e1538] [cursor=pointer]:
+                  - img "image-s5ofw4kodpp1anu" [ref=f5e1540]
+                  - generic [ref=f5e1541]: Jordan
+                  - generic [ref=f5e1543]: "3"
+                - generic [ref=f5e1547] [cursor=pointer]:
+                  - img "image-2es0s3ko2xppjyr" [ref=f5e1549]
+                  - generic [ref=f5e1550]: Kazakhstan
+                - generic [ref=f5e1555] [cursor=pointer]:
+                  - img "image-2es0s3ko6jppjyr" [ref=f5e1557]
+                  - generic [ref=f5e1558]: Kenya
+                  - generic [ref=f5e1560]: "1"
+                - generic [ref=f5e1564] [cursor=pointer]:
+                  - img "image-m2q3xlros9p8ag1" [ref=f5e1566]
+                  - generic [ref=f5e1567]: Kosovo
+                - generic [ref=f5e1572] [cursor=pointer]:
+                  - img "image-o014smco12u2ln0" [ref=f5e1574]
+                  - generic [ref=f5e1575]: Kuwait
+                - generic [ref=f5e1580] [cursor=pointer]:
+                  - img "image-c9dxsq8o32t1o5r" [ref=f5e1582]
+                  - generic [ref=f5e1583]: Kyrgyzstan
+                - generic [ref=f5e1588] [cursor=pointer]:
+                  - img "image-neo1xasolkt2eym" [ref=f5e1590]
+                  - generic [ref=f5e1591]: Laos
+                - generic [ref=f5e1596] [cursor=pointer]:
+                  - img "image-2wogs0ko2gu7tmm" [ref=f5e1598]
+                  - generic [ref=f5e1599]: Latvia
+                - generic [ref=f5e1604] [cursor=pointer]:
+                  - img "image-c467w80od8tp4sj" [ref=f5e1606]
+                  - generic [ref=f5e1607]: Lebanon
+                - generic [ref=f5e1612] [cursor=pointer]:
+                  - img "image-y3d7s6do2jtm560" [ref=f5e1614]
+                  - generic [ref=f5e1615]: Lesotho
+                - generic [ref=f5e1620] [cursor=pointer]:
+                  - img "image-jqcfxzpo53uzp9p" [ref=f5e1622]
+                  - generic [ref=f5e1623]: Liberia
+                - generic [ref=f5e1628] [cursor=pointer]:
+                  - img "image-2wogs0ko6gu7tmm" [ref=f5e1630]
+                  - generic [ref=f5e1631]: Libya
+                - generic [ref=f5e1636] [cursor=pointer]:
+                  - img "image-nkb1x23o7jua33u" [ref=f5e1638]
+                  - generic [ref=f5e1639]: Liechtenstein
+                - generic [ref=f5e1644] [cursor=pointer]:
+                  - img "image-jz5xx7not3txee9" [ref=f5e1646]
+                  - generic [ref=f5e1647]: Lithuania
+                - generic [ref=f5e1652] [cursor=pointer]:
+                  - img "image-c9dxsq8o5wt1o5r" [ref=f5e1654]
+                  - generic [ref=f5e1655]: Luxembourg
+                - generic [ref=f5e1660] [cursor=pointer]:
+                  - img "image-ym2xwfio0lu669p" [ref=f5e1662]
+                  - generic [ref=f5e1663]: Macao, China
+                - generic [ref=f5e1668] [cursor=pointer]:
+                  - img "image-1z88sr5os8ppogm" [ref=f5e1670]
+                  - generic [ref=f5e1671]: Madagascar
+                - generic [ref=f5e1676] [cursor=pointer]:
+                  - img "image-2es0s3ko9jppjyr" [ref=f5e1678]
+                  - generic [ref=f5e1679]: Malawi
+                  - generic [ref=f5e1681]: "2"
+                - generic [ref=f5e1685] [cursor=pointer]:
+                  - img "image-no03wnpofjtwd8j" [ref=f5e1687]
+                  - generic [ref=f5e1688]: Malaysia
+                  - generic [ref=f5e1690]: "1"
+                - generic [ref=f5e1694] [cursor=pointer]:
+                  - img "image-jy2us9tovnp3bmq" [ref=f5e1696]
+                  - generic [ref=f5e1697]: Maldives
+                - generic [ref=f5e1702] [cursor=pointer]:
+                  - img "image-y3d7s6do9jtm560" [ref=f5e1704]
+                  - generic [ref=f5e1705]: Mali
+                - generic [ref=f5e1710] [cursor=pointer]:
+                  - img "image-y3d7s6do1ktm560" [ref=f5e1712]
+                  - generic [ref=f5e1713]: Malta
+                - generic [ref=f5e1718] [cursor=pointer]:
+                  - img "image-no03wnpolztwd8j" [ref=f5e1720]
+                  - generic [ref=f5e1721]: Mauritania
+                - generic [ref=f5e1726] [cursor=pointer]:
+                  - img "image-jy2us9tovjp3bmq" [ref=f5e1728]
+                  - generic [ref=f5e1729]: Mauritius
+                - generic [ref=f5e1734] [cursor=pointer]:
+                  - img "image-m2q3xlro92p8ag1" [ref=f5e1736]
+                  - generic [ref=f5e1737]: Mexico
+                  - generic [ref=f5e1739]: "3"
+                - generic [ref=f5e1743] [cursor=pointer]:
+                  - img "image-nkb1x23otvua33u" [ref=f5e1745]
+                  - generic [ref=f5e1746]: Moldova
+                - generic [ref=f5e1751] [cursor=pointer]:
+                  - img "image-2es0s3ko84ppjyr" [ref=f5e1753]
+                  - generic [ref=f5e1754]: Monaco
+                - generic [ref=f5e1759] [cursor=pointer]:
+                  - img "image-o014smcoh0u2ln0" [ref=f5e1761]
+                  - generic [ref=f5e1762]: Mongolia
+                  - generic [ref=f5e1764]: "2"
+                - generic [ref=f5e1768] [cursor=pointer]:
+                  - img "image-neo1xasosot2eym" [ref=f5e1770]
+                  - generic [ref=f5e1771]: Montenegro
+                - generic [ref=f5e1776] [cursor=pointer]:
+                  - img "image-no03wnpo93twd8j" [ref=f5e1778]
+                  - generic [ref=f5e1779]: Montserrat
+                - generic [ref=f5e1784] [cursor=pointer]:
+                  - img "image-c9dxsq8o0wt1o5r" [ref=f5e1786]
+                  - generic [ref=f5e1787]: Morocco
+                  - generic [ref=f5e1789]: "6"
+                - generic [ref=f5e1793] [cursor=pointer]:
+                  - img "image-2es0s3kowjppjyr" [ref=f5e1795]
+                  - generic [ref=f5e1796]: Mozambique
+                - generic [ref=f5e1801] [cursor=pointer]:
+                  - img "image-g38gsxoo2pth3we" [ref=f5e1803]
+                  - generic [ref=f5e1804]: Myanmar
+                - generic [ref=f5e1809] [cursor=pointer]:
+                  - img "image-g38gsxoofpth3we" [ref=f5e1811]
+                  - generic [ref=f5e1812]: Namibia
+                - generic [ref=f5e1817] [cursor=pointer]:
+                  - img "image-g38gsxooelth3we" [ref=f5e1819]
+                  - generic [ref=f5e1820]: Nepal
+                - generic [ref=f5e1825] [cursor=pointer]:
+                  - img "image-9k6u0tnup2p8ag1" [ref=f5e1827]
+                  - generic [ref=f5e1828]: Netherlands
+                - generic [ref=f5e1833] [cursor=pointer]:
+                  - img "image-2wogs0ko7lu7tmm" [ref=f5e1835]
+                  - generic [ref=f5e1836]: New Caledonia
+                - generic [ref=f5e1841] [cursor=pointer]:
+                  - img "image-ym2xwfio2wu669p" [ref=f5e1843]
+                  - generic [ref=f5e1844]: new Zealand
+                - generic [ref=f5e1849] [cursor=pointer]:
+                  - img "image-bm0nxitoxzu9p9u" [ref=f5e1851]
+                  - generic [ref=f5e1852]: Nicaragua
+                - generic [ref=f5e1857] [cursor=pointer]:
+                  - img "image-o014smcoo0u2ln0" [ref=f5e1859]
+                  - generic [ref=f5e1860]: Niger
+                - generic [ref=f5e1865] [cursor=pointer]:
+                  - img "image-y3d7s6dooktm560" [ref=f5e1867]
+                  - generic [ref=f5e1868]: Nigeria
+                - generic [ref=f5e1873] [cursor=pointer]:
+                  - img "image-bm0nxito3zu9p9u" [ref=f5e1875]
+                  - generic [ref=f5e1876]: North Korea
+                - generic [ref=f5e1881] [cursor=pointer]:
+                  - img "image-2wogs0koogu7tmm" [ref=f5e1883]
+                  - generic [ref=f5e1884]: North Macedonia
+                - generic [ref=f5e1889] [cursor=pointer]:
+                  - img "image-6zq4ktkwpju9p9u" [ref=f5e1891]
+                  - generic [ref=f5e1892]: Northern Ireland
+                  - generic [ref=f5e1894]: "3"
+                - generic [ref=f5e1898] [cursor=pointer]:
+                  - img "image-h5bhxp8otet91yb" [ref=f5e1900]
+                  - generic [ref=f5e1901]: Northern Mariana Islands
+                - generic [ref=f5e1906] [cursor=pointer]:
+                  - img "image-59d25ot8pzppogm" [ref=f5e1908]
+                  - generic [ref=f5e1909]: Norway
+                  - generic [ref=f5e1911]: "3"
+                - generic [ref=f5e1915] [cursor=pointer]:
+                  - img "image-1z88sr5orzppogm" [ref=f5e1917]
+                  - generic [ref=f5e1918]: Oman
+                  - generic [ref=f5e1920]: "3"
+                - generic [ref=f5e1924] [cursor=pointer]:
+                  - img "image-o014smcov0u2ln0" [ref=f5e1926]
+                  - generic [ref=f5e1927]: Pakistan
+                - generic [ref=f5e1932] [cursor=pointer]:
+                  - img "image-mfiws1aooouztg4" [ref=f5e1934]
+                  - generic [ref=f5e1935]: Palestine
+                - generic [ref=f5e1940] [cursor=pointer]:
+                  - img "image-2l31xgoo94ufuip" [ref=f5e1942]
+                  - generic [ref=f5e1943]: Panama
+                  - generic [ref=f5e1945]: "5"
+                - generic [ref=f5e1949] [cursor=pointer]:
+                  - img "image-mfiws1ao4nuztg4" [ref=f5e1951]
+                  - generic [ref=f5e1952]: Papua New Guinea
+                - generic [ref=f5e1957] [cursor=pointer]:
+                  - img "image-s5ofw4kospp1anu" [ref=f5e1959]
+                  - generic [ref=f5e1960]: Paraguay
+                  - generic [ref=f5e1962]: "7"
+                - generic [ref=f5e1966] [cursor=pointer]:
+                  - img "image-mfiws1ao70uztg4" [ref=f5e1968]
+                  - generic [ref=f5e1969]: Peru
+                  - generic [ref=f5e1971]: "1"
+                - generic [ref=f5e1975] [cursor=pointer]:
+                  - img "image-c467w80osytp4sj" [ref=f5e1977]
+                  - generic [ref=f5e1978]: Philippines
+                - generic [ref=f5e1983] [cursor=pointer]:
+                  - img "image-bwq6ushlpwu669p" [ref=f5e1985]
+                  - generic [ref=f5e1986]: Poland
+                  - generic [ref=f5e1988]: "2"
+                - generic [ref=f5e1992] [cursor=pointer]:
+                  - img "image-2e72dozrpxth3we" [ref=f5e1994]
+                  - generic [ref=f5e1995]: Portugal
+                - generic [ref=f5e2000] [cursor=pointer]:
+                  - img "image-bm0nxitogvu9p9u" [ref=f5e2002]
+                  - generic [ref=f5e2003]: Puerto Rico
+                - generic [ref=f5e2008] [cursor=pointer]:
+                  - img "image-7au4xbkoh2t97f7" [ref=f5e2010]
+                  - generic [ref=f5e2011]: Qatar
+                  - generic [ref=f5e2013]: "1"
+                - generic [ref=f5e2017] [cursor=pointer]:
+                  - img "image-461hvs7upxpe2xp" [ref=f5e2019]
+                  - generic [ref=f5e2020]: Romania
+                - generic [ref=f5e2025] [cursor=pointer]:
+                  - img "image-glof8t46pvua33u" [ref=f5e2027]
+                  - generic [ref=f5e2028]: Russia
+                - generic [ref=f5e2033] [cursor=pointer]:
+                  - img "image-nkb1x23oe8ua33u" [ref=f5e2035]
+                  - generic [ref=f5e2036]: Rwanda
+                - generic [ref=f5e2041] [cursor=pointer]:
+                  - img "image-1z88sr5o78ppogm" [ref=f5e2043]
+                  - generic [ref=f5e2044]: Saint Kitts and Nevis
+                - generic [ref=f5e2049] [cursor=pointer]:
+                  - img "image-o014smco96u2ln0" [ref=f5e2051]
+                  - generic [ref=f5e2052]: Saint Lucia
+                - generic [ref=f5e2057] [cursor=pointer]:
+                  - img "image-h5bhxp8o0et91yb" [ref=f5e2059]
+                  - generic [ref=f5e2060]: Saint Vincent and the Grenadines
+                - generic [ref=f5e2065] [cursor=pointer]:
+                  - img "image-jy2us9to6jp3bmq" [ref=f5e2067]
+                  - generic [ref=f5e2068]: Samoa
+                - generic [ref=f5e2073] [cursor=pointer]:
+                  - img "image-neo1xasovkt2eym" [ref=f5e2075]
+                  - generic [ref=f5e2076]: San Marino
+                - generic [ref=f5e2081] [cursor=pointer]:
+                  - img "image-neo1xaso22t2eym" [ref=f5e2083]
+                  - generic [ref=f5e2084]: Sao Tome and Principe
+                - generic [ref=f5e2089] [cursor=pointer]:
+                  - img "image-s4luxy1orwtedsb" [ref=f5e2091]
+                  - generic [ref=f5e2092]: Saudi Arabia
+                - generic [ref=f5e2097] [cursor=pointer]:
+                  - img "image-a5ey1tdnp2t97f7" [ref=f5e2099]
+                  - generic [ref=f5e2100]: Scotland
+                - generic [ref=f5e2105] [cursor=pointer]:
+                  - img "image-1z88sr5o98ppogm" [ref=f5e2107]
+                  - generic [ref=f5e2108]: Senegal
+                - generic [ref=f5e2113] [cursor=pointer]:
+                  - img "image-1z88sr5o1zppogm" [ref=f5e2115]
+                  - generic [ref=f5e2116]: Serbia
+                - generic [ref=f5e2121] [cursor=pointer]:
+                  - img "image-87dyw5romepe2xp" [ref=f5e2123]
+                  - generic [ref=f5e2124]: Seychelles
+                - generic [ref=f5e2129] [cursor=pointer]:
+                  - img "image-c467w80o5ytp4sj" [ref=f5e2131]
+                  - generic [ref=f5e2132]: Sierra Leone
+                - generic [ref=f5e2137] [cursor=pointer]:
+                  - img "image-jz5xx7nom3txee9" [ref=f5e2139]
+                  - generic [ref=f5e2140]: Singapore
+                - generic [ref=f5e2145] [cursor=pointer]:
+                  - img "image-jqcfxzpoopuzp9p" [ref=f5e2147]
+                  - generic [ref=f5e2148]: Slovakia
+                - generic [ref=f5e2153] [cursor=pointer]:
+                  - img "image-mfiws1aos0uztg4" [ref=f5e2155]
+                  - generic [ref=f5e2156]: Slovenia
+                - generic [ref=f5e2161] [cursor=pointer]:
+                  - img "image-y3d7s6dovjtm560" [ref=f5e2163]
+                  - generic [ref=f5e2164]: Solomon Islands
+                - generic [ref=f5e2169] [cursor=pointer]:
+                  - img "image-s5ofw4koxyp1anu" [ref=f5e2171]
+                  - generic [ref=f5e2172]: Somalia
+                - generic [ref=f5e2177] [cursor=pointer]:
+                  - img "image-neo1xasorot2eym" [ref=f5e2179]
+                  - generic [ref=f5e2180]: South Africa
+                - generic [ref=f5e2185] [cursor=pointer]:
+                  - img "image-87dyw5ro3xpe2xp" [ref=f5e2187]
+                  - generic [ref=f5e2188]: South Korea
+                - generic [ref=f5e2193] [cursor=pointer]:
+                  - img "image-s5ofw4ko4yp1anu" [ref=f5e2195]
+                  - generic [ref=f5e2196]: South Sudan
+                - generic [ref=f5e2201] [cursor=pointer]:
+                  - img "image-3hc6ro1wp0p3bmq" [ref=f5e2203]
+                  - generic [ref=f5e2204]: Spain
+                  - generic [ref=f5e2206]: "6"
+                - generic [ref=f5e2210] [cursor=pointer]:
+                  - img "image-87dyw5ro9wpe2xp" [ref=f5e2212]
+                  - generic [ref=f5e2213]: Sri Lanka
+                - generic [ref=f5e2218] [cursor=pointer]:
+                  - img "image-jy2us9to7np3bmq" [ref=f5e2220]
+                  - generic [ref=f5e2221]: Sudan
+                - generic [ref=f5e2226] [cursor=pointer]:
+                  - img "image-jz5xx7nor6txee9" [ref=f5e2228]
+                  - generic [ref=f5e2229]: Suriname
+                - generic [ref=f5e2234] [cursor=pointer]:
+                  - img "image-jqcfxzpo5zuzp9p" [ref=f5e2236]
+                  - generic [ref=f5e2237]: Swaziland
+                - generic [ref=f5e2242] [cursor=pointer]:
+                  - img "image-0kjmto3dp0uztg4" [ref=f5e2244]
+                  - generic [ref=f5e2245]: Sweden
+                  - generic [ref=f5e2247]: "5"
+                - generic [ref=f5e2251] [cursor=pointer]:
+                  - img "image-50iw7o5npxppjyr" [ref=f5e2253]
+                  - generic [ref=f5e2254]: Switzerland
+                  - generic [ref=f5e2256]: "2"
+                - generic [ref=f5e2260] [cursor=pointer]:
+                  - img "image-s5ofw4ko5gp1anu" [ref=f5e2262]
+                  - generic [ref=f5e2263]: Syria
+                - generic [ref=f5e2268] [cursor=pointer]:
+                  - img "image-jz5xx7nor9txee9" [ref=f5e2270]
+                  - generic [ref=f5e2271]: Tahiti
+                - generic [ref=f5e2276] [cursor=pointer]:
+                  - img "image-nkb1x23ox8ua33u" [ref=f5e2278]
+                  - generic [ref=f5e2279]: Taipei, China
+                - generic [ref=f5e2284] [cursor=pointer]:
+                  - img "image-jz5xx7no96txee9" [ref=f5e2286]
+                  - generic [ref=f5e2287]: Tajikistan
+                - generic [ref=f5e2292] [cursor=pointer]:
+                  - img "image-ym2xwfiolyu669p" [ref=f5e2294]
+                  - generic [ref=f5e2295]: Tanzania
+                - generic [ref=f5e2300] [cursor=pointer]:
+                  - img "image-mfiws1aoh0uztg4" [ref=f5e2302]
+                  - generic [ref=f5e2303]: Thailand
+                - generic [ref=f5e2308] [cursor=pointer]:
+                  - img "image-s5ofw4ko9gp1anu" [ref=f5e2310]
+                  - generic [ref=f5e2311]: Togo
+                - generic [ref=f5e2316] [cursor=pointer]:
+                  - img "image-7au4xbko2et97f7" [ref=f5e2318]
+                  - generic [ref=f5e2319]: Tonga
+                - generic [ref=f5e2324] [cursor=pointer]:
+                  - img "image-s4luxy1owotedsb" [ref=f5e2326]
+                  - generic [ref=f5e2327]: Trinidad and Tobago
+                - generic [ref=f5e2332] [cursor=pointer]:
+                  - img "image-87dyw5rohxpe2xp" [ref=f5e2334]
+                  - generic [ref=f5e2335]: Tunisia
+                - generic [ref=f5e2340] [cursor=pointer]:
+                  - img "image-7au4xbkor2t97f7" [ref=f5e2342]
+                  - generic [ref=f5e2343]: Turkey
+                - generic [ref=f5e2348] [cursor=pointer]:
+                  - img "image-neo1xaso3kt2eym" [ref=f5e2350]
+                  - generic [ref=f5e2351]: Turkmenistan
+                - generic [ref=f5e2356] [cursor=pointer]:
+                  - img "image-1z88sr5oexppogm" [ref=f5e2358]
+                  - generic [ref=f5e2359]: Turks and Caicos Islands
+                - generic [ref=f5e2364] [cursor=pointer]:
+                  - img "image-jqcfxzpo0zuzp9p" [ref=f5e2366]
+                  - generic [ref=f5e2367]: Uganda
+                - generic [ref=f5e2372] [cursor=pointer]:
+                  - img "image-2lis8tcvpot2eym" [ref=f5e2374]
+                  - generic [ref=f5e2375]: Ukraine
+                  - generic [ref=f5e2377]: "1"
+                - generic [ref=f5e2381] [cursor=pointer]:
+                  - img "image-jy2us9to80p3bmq" [ref=f5e2383]
+                  - generic [ref=f5e2384]: United Arab Emirates
+                  - generic [ref=f5e2386]: "3"
+                - generic [ref=f5e2390] [cursor=pointer]:
+                  - img "image-g38gsxoowxth3we" [ref=f5e2392]
+                  - generic [ref=f5e2393]: United States
+                  - generic [ref=f5e2395]: "7"
+                - generic [ref=f5e2399] [cursor=pointer]:
+                  - img "image-o014smco22u2ln0" [ref=f5e2401]
+                  - generic [ref=f5e2402]: Uruguay
+                  - generic [ref=f5e2404]: "5"
+                - generic [ref=f5e2408] [cursor=pointer]:
+                  - img "image-g38gsxoo7lth3we" [ref=f5e2410]
+                  - generic [ref=f5e2411]: US Virgin Islands
+                - generic [ref=f5e2416] [cursor=pointer]:
+                  - img "image-c9dxsq8o82t1o5r" [ref=f5e2418]
+                  - generic [ref=f5e2419]: Uzbekistan
+                - generic [ref=f5e2424] [cursor=pointer]:
+                  - img "image-m2q3xlro00p8ag1" [ref=f5e2426]
+                  - generic [ref=f5e2427]: Vanuatu
+                - generic [ref=f5e2432] [cursor=pointer]:
+                  - img "image-c467w80o88tp4sj" [ref=f5e2434]
+                  - generic [ref=f5e2435]: Venezuela
+                  - generic [ref=f5e2437]: "4"
+                - generic [ref=f5e2441] [cursor=pointer]:
+                  - img "image-no03wnpo0jtwd8j" [ref=f5e2443]
+                  - generic [ref=f5e2444]: Wales
+                - generic [ref=f5e2449] [cursor=pointer]:
+                  - img "image-m2q3xlroh2p8ag1" [ref=f5e2451]
+                  - generic [ref=f5e2452]: Yemen
+                - generic [ref=f5e2457] [cursor=pointer]:
+                  - img "image-c9dxsq8oh2t1o5r" [ref=f5e2459]
+                  - generic [ref=f5e2460]: Zambia
+                  - generic [ref=f5e2462]: "1"
+                - generic [ref=f5e2466] [cursor=pointer]:
+                  - img "image-c467w80orytp4sj" [ref=f5e2468]
+                  - generic [ref=f5e2469]: Zimbabwe
+        - generic [ref=f5e2476]:
+          - generic [ref=f5e2477]:
+            - generic [ref=f5e2484]:
+              - generic:
+                - button "Wed 23/09" [ref=f5e2485] [cursor=pointer]:
+                  - generic [ref=f5e2486]:
+                    - generic [ref=f5e2487]: Wed
+                    - generic [ref=f5e2488]: 23/09
+                - button "Thu 24/09" [ref=f5e2489] [cursor=pointer]:
+                  - generic [ref=f5e2490]:
+                    - generic [ref=f5e2491]: Thu
+                    - generic [ref=f5e2492]: 24/09
+                - button "Fri 25/09" [ref=f5e2493] [cursor=pointer]:
+                  - generic [ref=f5e2494]:
+                    - generic [ref=f5e2495]: Fri
+                    - generic [ref=f5e2496]: 25/09
+                - button "Sat 26/09" [ref=f5e2497] [cursor=pointer]:
+                  - generic [ref=f5e2498]:
+                    - generic [ref=f5e2499]: Sat
+                    - generic [ref=f5e2500]: 26/09
+                - button "Sun 27/09" [ref=f5e2501] [cursor=pointer]:
+                  - generic [ref=f5e2502]:
+                    - generic [ref=f5e2503]: Sun
+                    - generic [ref=f5e2504]: 27/09
+                - button "Mon 28/09" [ref=f5e2505] [cursor=pointer]:
+                  - generic [ref=f5e2506]:
+                    - generic [ref=f5e2507]: Mon
+                    - generic [ref=f5e2508]: 28/09
+                - button "Tue 29/09" [ref=f5e2509] [cursor=pointer]:
+                  - generic [ref=f5e2510]:
+                    - generic [ref=f5e2511]: Tue
+                    - generic [ref=f5e2512]: 29/09
+                - button "Wed 30/09" [ref=f5e2513] [cursor=pointer]:
+                  - generic [ref=f5e2514]:
+                    - generic [ref=f5e2515]: Wed
+                    - generic [ref=f5e2516]: 30/09
+                - button "Today 01/10" [pressed] [ref=f5e2517] [cursor=pointer]:
+                  - generic [ref=f5e2518]:
+                    - generic [ref=f5e2519]: Today
+                    - generic [ref=f5e2520]: 01/10
+                - button "Fri 02/10" [ref=f5e2521] [cursor=pointer]:
+                  - generic [ref=f5e2522]:
+                    - generic [ref=f5e2523]: Fri
+                    - generic [ref=f5e2524]: 02/10
+                - button "Sat 03/10" [ref=f5e2525] [cursor=pointer]:
+                  - generic [ref=f5e2526]:
+                    - generic [ref=f5e2527]: Sat
+                    - generic [ref=f5e2528]: 03/10
+                - button "Sun 04/10" [ref=f5e2529] [cursor=pointer]:
+                  - generic [ref=f5e2530]:
+                    - generic [ref=f5e2531]: Sun
+                    - generic [ref=f5e2532]: 04/10
+                - button "Mon 05/10" [ref=f5e2533] [cursor=pointer]:
+                  - generic [ref=f5e2534]:
+                    - generic [ref=f5e2535]: Mon
+                    - generic [ref=f5e2536]: 05/10
+                - button "Tue 06/10" [ref=f5e2537] [cursor=pointer]:
+                  - generic [ref=f5e2538]:
+                    - generic [ref=f5e2539]: Tue
+                    - generic [ref=f5e2540]: 06/10
+                - button "Wed 07/10" [ref=f5e2541] [cursor=pointer]:
+                  - generic [ref=f5e2542]:
+                    - generic [ref=f5e2543]: Wed
+                    - generic [ref=f5e2544]: 07/10
+                - button "Thu 08/10" [ref=f5e2545] [cursor=pointer]:
+                  - generic [ref=f5e2546]:
+                    - generic [ref=f5e2547]: Thu
+                    - generic [ref=f5e2548]: 08/10
+                - button "Fri 09/10" [ref=f5e2549] [cursor=pointer]:
+                  - generic [ref=f5e2550]:
+                    - generic [ref=f5e2551]: Fri
+                    - generic [ref=f5e2552]: 09/10
+            - generic [ref=f5e2561]:
+              - generic "Scrollable tabs container" [ref=f5e2563]:
+                - generic [ref=f5e2564]:
+                  - button "All" [ref=f5e2566] [cursor=pointer]
+                  - button "Live 1" [ref=f5e2569] [cursor=pointer]:
+                    - generic [ref=f5e2571]:
+                      - generic [ref=f5e2579]: Live
+                      - generic [ref=f5e2580]: "1"
+                  - button "Upcoming" [ref=f5e2582] [cursor=pointer]
+                  - button "Finished" [ref=f5e2585] [cursor=pointer]
+                - generic:
+                  - button "Scroll right"
+              - generic [ref=f5e2587]:
+                - button [ref=f5e2588] [cursor=pointer]
+                - button [ref=f5e2591] [cursor=pointer]
+          - generic [ref=f5e2597]:
+            - generic [ref=f5e2600]:
+              - link [ref=f5e2602] [cursor=pointer]:
+                - /url: /en/football/competition/uefa-nations-league/g38gsxoo23rrl7t
+                - img "image-g38gsxoo23rrl7t" [ref=f5e2604]
+              - generic [ref=f5e2605]:
+                - link "UEFA Nations League" [ref=f5e2606] [cursor=pointer]:
+                  - /url: /en/football/competition/uefa-nations-league/g38gsxoo23rrl7t
+                - generic [ref=f5e2607]: League D • Group 2
+            - generic [ref=f5e2612] [cursor=pointer]:
+              - generic [ref=f5e2615]:
+                - button [ref=f5e2617]:
+                  - paragraph [ref=f5e2619]: Azerbaijan
+                  - img "image-g38gsxoor3crl7t" [ref=f5e2623]
+                - paragraph [ref=f5e2629]: 23:00
+                - button [ref=f5e2631]:
+                  - img "image-2wogs0kol4ns1xj" [ref=f5e2635]
+                  - paragraph [ref=f5e2637]: Liechtenstein
+              - button [ref=f5e2640]
+            - generic [ref=f5e2643]:
+              - link [ref=f5e2645] [cursor=pointer]:
+                - /url: /en/football/competition/fifa-asean-cup/no03wnpov83rah5
+                - img "image-no03wnpov83rah5" [ref=f5e2647]
+              - generic [ref=f5e2648]:
+                - link "FIFA ASEAN Cup" [ref=f5e2649] [cursor=pointer]:
+                  - /url: /en/football/competition/fifa-asean-cup/no03wnpov83rah5
+                - generic [ref=f5e2650]: Division 1 • Group A
+            - generic [ref=f5e2655] [cursor=pointer]:
+              - generic [ref=f5e2658]:
+                - button [ref=f5e2660]:
+                  - paragraph [ref=f5e2662]: Indonesia
+                  - img "image-mfiws1aogwzsdxd" [ref=f5e2666]
+                - paragraph [ref=f5e2672]: 19:30
+                - button [ref=f5e2674]:
+                  - img "image-a8qv3rlrsjqn7fj" [ref=f5e2678]
+                  - paragraph [ref=f5e2680]: Bangladesh
+              - button [ref=f5e2683]
+            - generic [ref=f5e2688] [cursor=pointer]:
+              - generic [ref=f5e2691]:
+                - button [ref=f5e2693]:
+                  - paragraph [ref=f5e2695]: Malaysia
+                  - img "image-1z88sr5o091ntsd" [ref=f5e2699]
+                - paragraph [ref=f5e2705]: 19:30
+                - button [ref=f5e2707]:
+                  - img "image-6hqac9lds9crihp" [ref=f5e2711]
+                  - paragraph [ref=f5e2713]: Singapore
+              - button [ref=f5e2716]
+            - generic [ref=f5e2719]:
+              - link [ref=f5e2721] [cursor=pointer]:
+                - /url: /en/football/competition/major-league-soccer/no03wnpoo2twd8j
+                - img "image-no03wnpoo2twd8j" [ref=f5e2723]
+              - generic [ref=f5e2724]:
+                - link "Major League Soccer" [ref=f5e2725] [cursor=pointer]:
+                  - /url: /en/football/competition/major-league-soccer/no03wnpoo2twd8j
+                - generic [ref=f5e2726]:
+                  - img "image-g38gsxoowxth3we" [ref=f5e2728]
+                  - text: United States
+            - generic [ref=f5e2733] [cursor=pointer]:
+              - generic [ref=f5e2734]: FT
+              - generic [ref=f5e2738]:
+                - button [ref=f5e2740]:
+                  - paragraph [ref=f5e2742]: NY Red Bulls
+                  - img "image-mfiws1aotwhsdxd" [ref=f5e2746]
+                - button "0 3" [ref=f5e2748]:
+                  - generic [ref=f5e2752]:
+                    - generic [ref=f5e2753]: "0"
+                    - generic [ref=f5e2757]: "3"
+                - button [ref=f5e2761]:
+                  - img "image-5z3v0blgvn1rq93" [ref=f5e2765]
+                  - paragraph [ref=f5e2767]: St. Louis
+              - button [ref=f5e2770]
+            - generic [ref=f5e2773]:
+              - link [ref=f5e2775] [cursor=pointer]:
+                - /url: /en/football/competition/international-friendly/mfiws1aos0uztg4
+                - img "image-mfiws1aos0uztg4" [ref=f5e2777]
+              - generic [ref=f5e2778]:
+                - link "Nation Friendly Match" [ref=f5e2779] [cursor=pointer]:
+                  - /url: /en/football/competition/international-friendly/mfiws1aos0uztg4
+                - generic [ref=f5e2780]:
+                  - img "image-nq8prta4pwtedsb" [ref=f5e2782]
+                  - text: International
+            - generic [ref=f5e2787] [cursor=pointer]:
+              - generic [ref=f5e2788]: FT
+              - generic [ref=f5e2792]:
+                - button [ref=f5e2794]:
+                  - paragraph [ref=f5e2796]: Argentina
+                  - img "image-neo1xaso661r6iv" [ref=f5e2800]
+                - button "4 0" [ref=f5e2802]:
+                  - generic [ref=f5e2806]:
+                    - generic [ref=f5e2807]: "4"
+                    - generic [ref=f5e2811]: "0"
+                - button [ref=f5e2815]:
+                  - img "image-2wogs0ko4jhs1xj" [ref=f5e2819]
+                  - paragraph [ref=f5e2821]: Bolivia
+              - button [ref=f5e2824]
+            - generic [ref=f5e2827]:
+              - link [ref=f5e2829] [cursor=pointer]:
+                - /url: /en/football/competition/caf-africa-cup-of-nations/c9dxsq8o50yr5s2
+                - img "image-c9dxsq8o50yr5s2" [ref=f5e2831]
+              - generic [ref=f5e2832]:
+                - link "CAF Africa Cup of Nations" [ref=f5e2833] [cursor=pointer]:
+                  - /url: /en/football/competition/caf-africa-cup-of-nations/c9dxsq8o50yr5s2
+                - generic [ref=f5e2834]: Group D
+            - generic [ref=f5e2839] [cursor=pointer]:
+              - generic [ref=f5e2842]:
+                - button [ref=f5e2844]:
+                  - paragraph [ref=f5e2846]: Guinea
+                  - img "image-g38gsxoo52nrl7t" [ref=f5e2850]
+                - paragraph [ref=f5e2856]: 23:00
+                - button [ref=f5e2858]:
+                  - img "image-ykcv4il1d68s1xj" [ref=f5e2862]
+                  - paragraph [ref=f5e2864]: Kenya
+              - button [ref=f5e2867]
+            - generic [ref=f5e2870]:
+              - link [ref=f5e2872] [cursor=pointer]:
+                - /url: /en/football/competition/primera-a/87dyw5rogype2xp
+                - img "image-87dyw5rogype2xp" [ref=f5e2874]
+              - generic [ref=f5e2875]:
+                - link "Primera A" [ref=f5e2876] [cursor=pointer]:
+                  - /url: /en/football/competition/primera-a/87dyw5rogype2xp
+                - generic [ref=f5e2877]:
+                  - img "image-1z88sr5o3zppogm" [ref=f5e2879]
+                  - text: Colombia
+            - generic [ref=f5e2884] [cursor=pointer]:
+              - generic [ref=f5e2885]: FT
+              - generic [ref=f5e2889]:
+                - button [ref=f5e2891]:
+                  - paragraph [ref=f5e2893]: Atl. Nacional
+                  - img "image-mx7a61lst88se70" [ref=f5e2897]
+                - button "3 1" [ref=f5e2899]:
+                  - generic [ref=f5e2903]:
+                    - generic [ref=f5e2904]: "3"
+                    - generic [ref=f5e2908]: "1"
+                - button [ref=f5e2912]:
+                  - img "image-jqcfxzpo680sdt6" [ref=f5e2916]
+                  - paragraph [ref=f5e2918]: Atl. Junior
+              - button [ref=f5e2921]
+            - generic [ref=f5e2924]:
+              - link [ref=f5e2926] [cursor=pointer]:
+                - /url: /en/football/competition/primera-division/y3d7s6dogdtm560
+                - img "image-y3d7s6dogdtm560" [ref=f5e2928]
+              - generic [ref=f5e2929]:
+                - link "Primera Division" [ref=f5e2930] [cursor=pointer]:
+                  - /url: /en/football/competition/primera-division/y3d7s6dogdtm560
+                - generic [ref=f5e2931]:
+                  - img "image-o014smco22u2ln0" [ref=f5e2933]
+                  - text: Uruguay
+            - generic [ref=f5e2938] [cursor=pointer]:
+              - generic [ref=f5e2939]: FT
+              - generic [ref=f5e2943]:
+                - button [ref=f5e2945]:
+                  - paragraph [ref=f5e2947]: Torque
+                  - img "image-b1ta1ll1vjsrbib" [ref=f5e2951]
+                - button "1 1" [ref=f5e2953]:
+                  - generic [ref=f5e2957]:
+                    - generic [ref=f5e2958]: "1"
+                    - generic [ref=f5e2962]: "1"
+                - button [ref=f5e2966]:
+                  - img "image-o8tzjgluvobs006" [ref=f5e2970]
+                  - paragraph [ref=f5e2972]: Penarol
+              - button [ref=f5e2975]
+            - generic [ref=f5e2978]:
+              - link [ref=f5e2980] [cursor=pointer]:
+                - /url: /en/football/competition/waff-arabian-gulf-cup/jqcfxzposguzp9p
+                - img "image-jqcfxzposguzp9p" [ref=f5e2982]
+              - generic [ref=f5e2983]:
+                - link "WAFF Arabian Gulf Cup" [ref=f5e2984] [cursor=pointer]:
+                  - /url: /en/football/competition/waff-arabian-gulf-cup/jqcfxzposguzp9p
+                - generic [ref=f5e2985]: Group B
+            - generic [ref=f5e2990] [cursor=pointer]:
+              - generic [ref=f5e2991]: FT
+              - generic [ref=f5e2995]:
+                - button [ref=f5e2997]:
+                  - paragraph [ref=f5e2999]: UAE
+                  - img "image-7au4xbko701r31c" [ref=f5e3003]
+                - button "1 1" [ref=f5e3005]:
+                  - generic [ref=f5e3009]:
+                    - generic [ref=f5e3010]: "1"
+                    - generic [ref=f5e3014]: "1"
+                - button [ref=f5e3018]:
+                  - img "image-g38gsxoo9y2rl7t" [ref=f5e3022]
+                  - paragraph [ref=f5e3024]: Qatar
+              - button [ref=f5e3027]
+            - generic [ref=f5e3032] [cursor=pointer]:
+              - generic [ref=f5e3033]: FT
+              - generic [ref=f5e3037]:
+                - button [ref=f5e3039]:
+                  - paragraph [ref=f5e3041]: Bahrain
+                  - img "image-o014smcof56s6pk" [ref=f5e3045]
+                - button "2 5" [ref=f5e3047]:
+                  - generic [ref=f5e3051]:
+                    - generic [ref=f5e3052]: "2"
+                    - generic [ref=f5e3056]: "5"
+                - button [ref=f5e3060]:
+                  - img "image-h5bhxp8ose8r35v" [ref=f5e3064]
+                  - paragraph [ref=f5e3066]: Yemen
+              - button [ref=f5e3069]
+            - generic [ref=f5e3072]:
+              - link [ref=f5e3074] [cursor=pointer]:
+                - /url: /en/football/competition/uefa-european-u21/jy2us9tow0p3bmq
+                - img "image-jy2us9tow0p3bmq" [ref=f5e3076]
+              - generic [ref=f5e3077]:
+                - link "UEFA European U21" [ref=f5e3078] [cursor=pointer]:
+                  - /url: /en/football/competition/uefa-european-u21/jy2us9tow0p3bmq
+                - generic [ref=f5e3079]: Group A
+            - generic [ref=f5e3084] [cursor=pointer]:
+              - generic [ref=f5e3085]: FT
+              - generic [ref=f5e3089]:
+                - button [ref=f5e3091]:
+                  - paragraph [ref=f5e3093]: Kosovo U21
+                  - img "image-q69zrnl9fgarah5" [ref=f5e3097]
+                - button "2 1" [ref=f5e3099]:
+                  - generic [ref=f5e3103]:
+                    - generic [ref=f5e3104]: "2"
+                    - generic [ref=f5e3108]: "1"
+                - button "image-ym2xwfioxg3s006 2 Cyprus U21" [ref=f5e3112]:
+                  - img "image-ym2xwfioxg3s006" [ref=f5e3116]
+                  - generic [ref=f5e3117]:
+                    - generic [ref=f5e3118]: "2"
+                    - paragraph [ref=f5e3120]: Cyprus U21
+              - button [ref=f5e3123]
+            - generic [ref=f5e3126]:
+              - link [ref=f5e3128] [cursor=pointer]:
+                - /url: /en/football/competition/uefa-european-u21/jy2us9tow0p3bmq
+                - img "image-jy2us9tow0p3bmq" [ref=f5e3130]
+              - generic [ref=f5e3131]:
+                - link "UEFA European U21" [ref=f5e3132] [cursor=pointer]:
+                  - /url: /en/football/competition/uefa-european-u21/jy2us9tow0p3bmq
+                - generic [ref=f5e3133]: Group B
+            - generic [ref=f5e3138] [cursor=pointer]:
+              - generic [ref=f5e3139]: FT
+              - generic [ref=f5e3143]:
+                - button [ref=f5e3145]:
+                  - paragraph [ref=f5e3147]: Scotland U21
+                  - img "image-jqcfxzpo6x2sdt6" [ref=f5e3151]
+                - button "5 2" [ref=f5e3153]:
+                  - generic [ref=f5e3157]:
+                    - generic [ref=f5e3158]: "5"
+                    - generic [ref=f5e3162]: "2"
+                - button [ref=f5e3166]:
+                  - img "image-jz5xx7nosjsrbib" [ref=f5e3170]
+                  - paragraph [ref=f5e3172]: Azerbaijan U21
+              - button [ref=f5e3175]
+            - generic [ref=f5e3180] [cursor=pointer]:
+              - generic [ref=f5e3181]: FT
+              - generic [ref=f5e3185]:
+                - button [ref=f5e3187]:
+                  - paragraph [ref=f5e3189]: Portugal U21
+                  - img "image-2wogs0kog1zs1xj" [ref=f5e3193]
+                - button "4 0" [ref=f5e3195]:
+                  - generic [ref=f5e3199]:
+                    - generic [ref=f5e3200]: "4"
+                    - generic [ref=f5e3204]: "0"
+                - button [ref=f5e3208]:
+                  - img "image-270vqal14v8s6pk" [ref=f5e3212]
+                  - paragraph [ref=f5e3214]: Gibraltar U21
+              - button [ref=f5e3217]
+            - generic [ref=f5e3220]:
+              - link [ref=f5e3222] [cursor=pointer]:
+                - /url: /en/football/competition/uefa-european-u21/jy2us9tow0p3bmq
+                - img "image-jy2us9tow0p3bmq" [ref=f5e3224]
+              - generic [ref=f5e3225]:
+                - link "UEFA European U21" [ref=f5e3226] [cursor=pointer]:
+                  - /url: /en/football/competition/uefa-european-u21/jy2us9tow0p3bmq
+                - generic [ref=f5e3227]: Group F
+            - generic [ref=f5e3232] [cursor=pointer]:
+              - generic [ref=f5e3235]:
+                - button [ref=f5e3237]:
+                  - paragraph [ref=f5e3239]: Greece U21
+                  - img "image-2wogs0ko9was1xj" [ref=f5e3243]
+                - paragraph [ref=f5e3249]: 22:00
+                - button [ref=f5e3251]:
+                  - img "image-jy2us9to22sn7fj" [ref=f5e3255]
+                  - paragraph [ref=f5e3257]: Latvia U21
+              - button [ref=f5e3260]
+            - generic [ref=f5e3263]:
+              - link [ref=f5e3265] [cursor=pointer]:
+                - /url: /en/football/competition/uefa-european-u21/jy2us9tow0p3bmq
+                - img "image-jy2us9tow0p3bmq" [ref=f5e3267]
+              - generic [ref=f5e3268]:
+                - link "UEFA European U21" [ref=f5e3269] [cursor=pointer]:
+                  - /url: /en/football/competition/uefa-european-u21/jy2us9tow0p3bmq
+                - generic [ref=f5e3270]: Group E
+            - generic [ref=f5e3275] [cursor=pointer]:
+              - generic [ref=f5e3278]:
+                - button [ref=f5e3280]:
+                  - paragraph [ref=f5e3282]: N. Macedonia U21
+                  - img "image-nkb1x23ol87se70" [ref=f5e3286]
+                - paragraph [ref=f5e3292]: 23:00
+                - button [ref=f5e3294]:
+                  - img "image-6hqac9ld549rihp" [ref=f5e3298]
+                  - paragraph [ref=f5e3300]: Montenegro U21
+              - button [ref=f5e3303]
+            - generic [ref=f5e3308] [cursor=pointer]:
+              - generic [ref=f5e3311]:
+                - button [ref=f5e3313]:
+                  - paragraph [ref=f5e3315]: Armenia U21
+                  - img "image-c467w80o301rt8p" [ref=f5e3319]
+                - paragraph [ref=f5e3325]: 23:30
+                - button [ref=f5e3327]:
+                  - img "image-s4luxy1ol89rihp" [ref=f5e3331]
+                  - paragraph [ref=f5e3333]: Italy U21
+              - button [ref=f5e3336]
+            - generic [ref=f5e3339]:
+              - link [ref=f5e3341] [cursor=pointer]:
+                - /url: /en/football/competition/women-champions-league/7au4xbko52t97f7
+                - img "image-7au4xbko52t97f7" [ref=f5e3343]
+              - generic [ref=f5e3344]:
+                - link "Women Champions League" [ref=f5e3345] [cursor=pointer]:
+                  - /url: /en/football/competition/women-champions-league/7au4xbko52t97f7
+                - generic [ref=f5e3346]:
+                  - img "image-70asdo2npgu7tmm" [ref=f5e3348]
+                  - text: Europe
+            - generic [ref=f5e3353] [cursor=pointer]:
+              - generic [ref=f5e3354]: FT
+              - generic [ref=f5e3358]:
+                - button [ref=f5e3360]:
+                  - paragraph [ref=f5e3362]: Benfica (W)
+                  - img "image-9zuz9pl7t3ani6u" [ref=f5e3366]
+                - button "0 3" [ref=f5e3368]:
+                  - generic [ref=f5e3372]:
+                    - generic [ref=f5e3373]: "0"
+                    - generic [ref=f5e3377]: "3"
+                - button [ref=f5e3381]:
+                  - img "image-5z3v0bl0vwsrq93" [ref=f5e3385]
+                  - paragraph [ref=f5e3387]: Bayern (W)
+              - button [ref=f5e3390]
+            - generic [ref=f5e3395] [cursor=pointer]:
+              - generic [ref=f5e3396]: FT
+              - generic [ref=f5e3400]:
+                - button [ref=f5e3402]:
+                  - paragraph [ref=f5e3404]: Lyon (W)
+                  - img "image-6hqac9ld67grihp" [ref=f5e3408]
+                - button "0 0" [ref=f5e3410]:
+                  - generic [ref=f5e3414]:
+                    - generic [ref=f5e3415]: "0"
+                    - generic [ref=f5e3419]: "0"
+                - button [ref=f5e3423]:
+                  - img "image-c467w80oto8rt8p" [ref=f5e3427]
+                  - paragraph [ref=f5e3429]: Chelsea (W)
+              - button [ref=f5e3432]
+            - generic [ref=f5e3437] [cursor=pointer]:
+              - generic [ref=f5e3440]:
+                - button [ref=f5e3442]:
+                  - paragraph [ref=f5e3444]: Austria Wien (W)
+                  - img "image-b1ta1ll0v0grbib" [ref=f5e3448]
+                - paragraph [ref=f5e3454]: 23:45
+                - button [ref=f5e3456]:
+                  - img "image-n97akml69kjsjyf" [ref=f5e3460]
+                  - paragraph [ref=f5e3462]: Inter (W)
+              - button [ref=f5e3465]
+            - generic [ref=f5e3470] [cursor=pointer]:
+              - generic [ref=f5e3473]:
+                - button [ref=f5e3475]:
+                  - paragraph [ref=f5e3477]: HB Koge (W)
+                  - img "image-4m9applgww7n2ed" [ref=f5e3481]
+                - paragraph [ref=f5e3487]: 23:45
+                - button [ref=f5e3489]:
+                  - img "image-n97akmlfopasjyf" [ref=f5e3493]
+                  - paragraph [ref=f5e3495]: Servette (W)
+              - button [ref=f5e3498]
+            - generic [ref=f5e3499]: Other matches
+            - button "International - 38 matches" [ref=f5e3502] [cursor=pointer]:
+              - img "image-zpwuj" [ref=f5e3504]
+              - generic [ref=f5e3505]: International
+              - generic [ref=f5e3506]: "38"
+              - button [ref=f5e3507]
+            - button "Europe - 5 matches" [ref=f5e3511] [cursor=pointer]:
+              - img "image-hvwxvg" [ref=f5e3513]
+              - generic [ref=f5e3514]: Europe
+              - generic [ref=f5e3515]: "5"
+              - button [ref=f5e3516]
+            - button "Africa - 1 matches" [ref=f5e3520] [cursor=pointer]:
+              - img "image-dgwric" [ref=f5e3522]
+              - generic [ref=f5e3523]: Africa
+              - generic [ref=f5e3524]: "1"
+              - button [ref=f5e3525]
+            - button "Argentina - 19 matches" [ref=f5e3529] [cursor=pointer]:
+              - img "image-jz5xx7no23txee9" [ref=f5e3531]
+              - generic [ref=f5e3532]: Argentina
+              - generic [ref=f5e3533]: "19"
+              - button [ref=f5e3534]
+            - button "Austria - 1 matches" [ref=f5e3538] [cursor=pointer]:
+              - img "image-aa804s03p8tp4sj" [ref=f5e3540]
+              - generic [ref=f5e3541]: Austria
+              - generic [ref=f5e3542]: "1"
+              - button [ref=f5e3543]
+            - button "Belgium - 12 matches" [ref=f5e3547] [cursor=pointer]:
+              - img "image-0q9scs6nppp1anu" [ref=f5e3549]
+              - generic [ref=f5e3550]: Belgium
+              - generic [ref=f5e3551]: "12"
+              - button [ref=f5e3552]
+            - button "Bolivia - 4 matches" [ref=f5e3556] [cursor=pointer]:
+              - img "image-2es0s3komxppjyr" [ref=f5e3558]
+              - generic [ref=f5e3559]: Bolivia
+              - generic [ref=f5e3560]: "4"
+              - button [ref=f5e3561]
+            - button "Brazil - 18 matches" [ref=f5e3565] [cursor=pointer]:
+              - img "image-no03wnpomjtwd8j" [ref=f5e3567]
+              - generic [ref=f5e3568]: Brazil
+              - generic [ref=f5e3569]: "18"
+              - button [ref=f5e3570]
+            - button "Canada - 1 matches" [ref=f5e3574] [cursor=pointer]:
+              - img "image-bm0nxito1ju9p9u" [ref=f5e3576]
+              - generic [ref=f5e3577]: Canada
+              - generic [ref=f5e3578]: "1"
+              - button [ref=f5e3579]
+            - button "Chile - 3 matches" [ref=f5e3583] [cursor=pointer]:
+              - img "image-7au4xbko52t97f7" [ref=f5e3585]
+              - generic [ref=f5e3586]: Chile
+              - generic [ref=f5e3587]: "3"
+              - button [ref=f5e3588]
+            - button "China - 4 matches" [ref=f5e3592] [cursor=pointer]:
+              - img "image-y3d7s6dorktm560" [ref=f5e3594]
+              - generic [ref=f5e3595]: China
+              - generic [ref=f5e3596]: "4"
+              - button [ref=f5e3597]
+            - button "Denmark - 1 matches" [ref=f5e3601] [cursor=pointer]:
+              - img "image-g0p78tirpgufuip" [ref=f5e3603]
+              - generic [ref=f5e3604]: Denmark
+              - generic [ref=f5e3605]: "1"
+              - button [ref=f5e3606]
+            - button "Dominican Republic - 1 matches" [ref=f5e3610] [cursor=pointer]:
+              - img "image-s4luxy1o83tedsb" [ref=f5e3612]
+              - generic [ref=f5e3613]: Dominican Republic
+              - generic [ref=f5e3614]: "1"
+              - button [ref=f5e3615]
+            - button "Egypt - 6 matches" [ref=f5e3619] [cursor=pointer]:
+              - img "image-s4luxy1ogwtedsb" [ref=f5e3621]
+              - generic [ref=f5e3622]: Egypt
+              - generic [ref=f5e3623]: "6"
+              - button [ref=f5e3624]
+            - button "El Salvador - 5 matches" [ref=f5e3628] [cursor=pointer]:
+              - img "image-neo1xasogot2eym" [ref=f5e3630]
+              - generic [ref=f5e3631]: El Salvador
+              - generic [ref=f5e3632]: "5"
+              - button [ref=f5e3633]
+            - button "England - 20 matches" [ref=f5e3637] [cursor=pointer]:
+              - img "image-nq8prta4pwtedsb" [ref=f5e3639]
+              - generic [ref=f5e3640]: England
+              - generic [ref=f5e3641]: "20"
+              - button [ref=f5e3642]
+            - button "Finland - 1 matches" [ref=f5e3646] [cursor=pointer]:
+              - img "image-3m451oofp2u2ln0" [ref=f5e3648]
+              - generic [ref=f5e3649]: Finland
+              - generic [ref=f5e3650]: "1"
+              - button [ref=f5e3651]
+            - button "Germany - 2 matches" [ref=f5e3655] [cursor=pointer]:
+              - img "image-qhd9ut9qp3txee9" [ref=f5e3657]
+              - generic [ref=f5e3658]: Germany
+              - generic [ref=f5e3659]: "2"
+              - button [ref=f5e3660]
+            - button "Ghana - 1 matches" [ref=f5e3664] [cursor=pointer]:
+              - img "image-7au4xbkox5t97f7" [ref=f5e3666]
+              - generic [ref=f5e3667]: Ghana
+              - generic [ref=f5e3668]: "1"
+              - button [ref=f5e3669]
+            - button "Guatemala - 6 matches" [ref=f5e3673] [cursor=pointer]:
+              - img "image-ym2xwfio4wu669p" [ref=f5e3675]
+              - generic [ref=f5e3676]: Guatemala
+              - generic [ref=f5e3677]: "6"
+              - button [ref=f5e3678]
+            - button "Hungary - 1 matches" [ref=f5e3682] [cursor=pointer]:
+              - img "image-g38gsxoo1xth3we" [ref=f5e3684]
+              - generic [ref=f5e3685]: Hungary
+              - generic [ref=f5e3686]: "1"
+              - button [ref=f5e3687]
+            - button "India - 7 matches" [ref=f5e3691] [cursor=pointer]:
+              - img "image-h5bhxp8ol5t91yb" [ref=f5e3693]
+              - generic [ref=f5e3694]: India
+              - generic [ref=f5e3695]: "7"
+              - button [ref=f5e3696]
+            - button "Ireland - 1 matches" [ref=f5e3700] [cursor=pointer]:
+              - img "image-af9fetr1p5t91yb" [ref=f5e3702]
+              - generic [ref=f5e3703]: Ireland
+              - generic [ref=f5e3704]: "1"
+              - button [ref=f5e3705]
+            - button "Israel - 22 matches" [ref=f5e3709] [cursor=pointer]:
+              - img "image-2l31xgoodgufuip" [ref=f5e3711]
+              - generic [ref=f5e3712]: Israel
+              - generic [ref=f5e3713]: "22"
+              - button [ref=f5e3714]
+            - button "Japan - 2 matches" [ref=f5e3718] [cursor=pointer]:
+              - img "image-c9dxsq8oswt1o5r" [ref=f5e3720]
+              - generic [ref=f5e3721]: Japan
+              - status "Live 1 of 2" [ref=f5e3723]:
+                - img "live count" [ref=f5e3724]
+                - generic [ref=f5e3727]:
+                  - generic [ref=f5e3728]: "1"
+                  - generic [ref=f5e3729]: /
+                  - generic [ref=f5e3730]: "2"
+              - button [ref=f5e3731]
+            - button "Jordan - 3 matches" [ref=f5e3735] [cursor=pointer]:
+              - img "image-s5ofw4kodpp1anu" [ref=f5e3737]
+              - generic [ref=f5e3738]: Jordan
+              - generic [ref=f5e3739]: "3"
+              - button [ref=f5e3740]
+            - button "Kenya - 1 matches" [ref=f5e3744] [cursor=pointer]:
+              - img "image-2es0s3ko6jppjyr" [ref=f5e3746]
+              - generic [ref=f5e3747]: Kenya
+              - generic [ref=f5e3748]: "1"
+              - button [ref=f5e3749]
+            - button "Malawi - 2 matches" [ref=f5e3753] [cursor=pointer]:
+              - img "image-2es0s3ko9jppjyr" [ref=f5e3755]
+              - generic [ref=f5e3756]: Malawi
+              - generic [ref=f5e3757]: "2"
+              - button [ref=f5e3758]
+            - button "Malaysia - 1 matches" [ref=f5e3762] [cursor=pointer]:
+              - img "image-no03wnpofjtwd8j" [ref=f5e3764]
+              - generic [ref=f5e3765]: Malaysia
+              - generic [ref=f5e3766]: "1"
+              - button [ref=f5e3767]
+            - button "Mexico - 3 matches" [ref=f5e3771] [cursor=pointer]:
+              - img "image-m2q3xlro92p8ag1" [ref=f5e3773]
+              - generic [ref=f5e3774]: Mexico
+              - generic [ref=f5e3775]: "3"
+              - button [ref=f5e3776]
+            - button "Mongolia - 2 matches" [ref=f5e3780] [cursor=pointer]:
+              - img "image-o014smcoh0u2ln0" [ref=f5e3782]
+              - generic [ref=f5e3783]: Mongolia
+              - generic [ref=f5e3784]: "2"
+              - button [ref=f5e3785]
+            - button "Morocco - 6 matches" [ref=f5e3789] [cursor=pointer]:
+              - img "image-c9dxsq8o0wt1o5r" [ref=f5e3791]
+              - generic [ref=f5e3792]: Morocco
+              - generic [ref=f5e3793]: "6"
+              - button [ref=f5e3794]
+            - button "Northern Ireland - 3 matches" [ref=f5e3798] [cursor=pointer]:
+              - img "image-6zq4ktkwpju9p9u" [ref=f5e3800]
+              - generic [ref=f5e3801]: Northern Ireland
+              - generic [ref=f5e3802]: "3"
+              - button [ref=f5e3803]
+            - button "Norway - 3 matches" [ref=f5e3807] [cursor=pointer]:
+              - img "image-59d25ot8pzppogm" [ref=f5e3809]
+              - generic [ref=f5e3810]: Norway
+              - generic [ref=f5e3811]: "3"
+              - button [ref=f5e3812]
+            - button "Oman - 3 matches" [ref=f5e3816] [cursor=pointer]:
+              - img "image-1z88sr5orzppogm" [ref=f5e3818]
+              - generic [ref=f5e3819]: Oman
+              - generic [ref=f5e3820]: "3"
+              - button [ref=f5e3821]
+            - button "Panama - 5 matches" [ref=f5e3825] [cursor=pointer]:
+              - img "image-2l31xgoo94ufuip" [ref=f5e3827]
+              - generic [ref=f5e3828]: Panama
+              - generic [ref=f5e3829]: "5"
+              - button [ref=f5e3830]
+            - button "Paraguay - 7 matches" [ref=f5e3834] [cursor=pointer]:
+              - img "image-s5ofw4kospp1anu" [ref=f5e3836]
+              - generic [ref=f5e3837]: Paraguay
+              - generic [ref=f5e3838]: "7"
+              - button [ref=f5e3839]
+            - button "Peru - 1 matches" [ref=f5e3843] [cursor=pointer]:
+              - img "image-mfiws1ao70uztg4" [ref=f5e3845]
+              - generic [ref=f5e3846]: Peru
+              - generic [ref=f5e3847]: "1"
+              - button [ref=f5e3848]
+            - button "Poland - 2 matches" [ref=f5e3852] [cursor=pointer]:
+              - img "image-bwq6ushlpwu669p" [ref=f5e3854]
+              - generic [ref=f5e3855]: Poland
+              - generic [ref=f5e3856]: "2"
+              - button [ref=f5e3857]
+            - button "Qatar - 1 matches" [ref=f5e3861] [cursor=pointer]:
+              - img "image-7au4xbkoh2t97f7" [ref=f5e3863]
+              - generic [ref=f5e3864]: Qatar
+              - generic [ref=f5e3865]: "1"
+              - button [ref=f5e3866]
+            - button "Spain - 6 matches" [ref=f5e3870] [cursor=pointer]:
+              - img "image-3hc6ro1wp0p3bmq" [ref=f5e3872]
+              - generic [ref=f5e3873]: Spain
+              - generic [ref=f5e3874]: "6"
+              - button [ref=f5e3875]
+            - button "Sweden - 5 matches" [ref=f5e3879] [cursor=pointer]:
+              - img "image-0kjmto3dp0uztg4" [ref=f5e3881]
+              - generic [ref=f5e3882]: Sweden
+              - generic [ref=f5e3883]: "5"
+              - button [ref=f5e3884]
+            - button "Switzerland - 2 matches" [ref=f5e3888] [cursor=pointer]:
+              - img "image-50iw7o5npxppjyr" [ref=f5e3890]
+              - generic [ref=f5e3891]: Switzerland
+              - generic [ref=f5e3892]: "2"
+              - button [ref=f5e3893]
+            - button "Ukraine - 1 matches" [ref=f5e3897] [cursor=pointer]:
+              - img "image-2lis8tcvpot2eym" [ref=f5e3899]
+              - generic [ref=f5e3900]: Ukraine
+              - generic [ref=f5e3901]: "1"
+              - button [ref=f5e3902]
+            - button "United Arab Emirates - 3 matches" [ref=f5e3906] [cursor=pointer]:
+              - img "image-jy2us9to80p3bmq" [ref=f5e3908]
+              - generic [ref=f5e3909]: United Arab Emirates
+              - generic [ref=f5e3910]: "3"
+              - button [ref=f5e3911]
+            - button "United States - 6 matches" [ref=f5e3915] [cursor=pointer]:
+              - img "image-g38gsxoowxth3we" [ref=f5e3917]
+              - generic [ref=f5e3918]: United States
+              - generic [ref=f5e3919]: "6"
+              - button [ref=f5e3920]
+            - button "Uruguay - 4 matches" [ref=f5e3924] [cursor=pointer]:
+              - img "image-o014smco22u2ln0" [ref=f5e3926]
+              - generic [ref=f5e3927]: Uruguay
+              - generic [ref=f5e3928]: "4"
+              - button [ref=f5e3929]
+            - button "Venezuela - 4 matches" [ref=f5e3933] [cursor=pointer]:
+              - img "image-c467w80o88tp4sj" [ref=f5e3935]
+              - generic [ref=f5e3936]: Venezuela
+              - generic [ref=f5e3937]: "4"
+              - button [ref=f5e3938]
+            - button "Zambia - 1 matches" [ref=f5e3942] [cursor=pointer]:
+              - img "image-c9dxsq8oh2t1o5r" [ref=f5e3944]
+              - generic [ref=f5e3945]: Zambia
+              - generic [ref=f5e3946]: "1"
+              - button [ref=f5e3947]
+      - complementary [ref=f5e3951]:
+        - generic [ref=f5e3952]:
+          - navigation
+          - generic [ref=f5e3954]:
+            - heading "Live Football Scores and Football Results" [level=1] [ref=f5e3955]
+            - paragraph [ref=f5e3956]:
+              - strong [ref=f5e3957]: Uniscore
+              - text: is a leading website in Vietnam for fast and accurate live football score updates. At Uniscore.com, we offer a range of useful features designed to provide users with timely and reliable sports information. The core feature is
+              - strong [ref=f5e3958]: live score
+              - text: updates, delivering real-time results for all daily matches with comprehensive details.
+            - heading "Introduction to Uniscore Live Scores" [level=2] [ref=f5e3959]
+            - paragraph [ref=f5e3960]:
+              - text: In the era of information technology, accessing football updates online has become more convenient thanks to sports websites.
+              - strong [ref=f5e3961]: Uniscore
+              - text: stands out as a pioneer, built by a team of experts and powered by advanced technology to deliver trustworthy football information.
+            - paragraph [ref=f5e3962]
+            - paragraph [ref=f5e3963]
+            - paragraph [ref=f5e3964]:
+              - text: When visiting
+              - link [ref=f5e3965] [cursor=pointer]:
+                - /url: https://uniscore.com/en/
+                - strong [ref=f5e3966]: Uniscore
+              - text: ", users can access multiple features to stay updated on football matches quickly. The live score feature is our highlight, catering to users who cannot watch matches live but still want accurate score updates."
+            - paragraph [ref=f5e3967]:
+              - strong [ref=f5e3968]: Uniscore Live Football Scores
+              - text: operates as a non-profit platform, allowing users to access all features for free at any time. Our website is committed to continuous operation with minimal maintenance.
+            - heading "Uniscore Live Scores’ Development Goals" [level=2] [ref=f5e3969]
+            - paragraph [ref=f5e3970]:
+              - text: With a strong foundation,
+              - strong [ref=f5e3971]: Uniscore
+              - text: aims to be the top football information website. After years of development, we have achieved part of this goal, attracting a large number of users who visit to check live scores and find essential football information.
+            - paragraph [ref=f5e3972]: Moving forward, Uniscore will continue to enhance its platform, introducing more useful features to ensure an excellent user experience.
+            - heading "Uniscore – The Leading Live Score Website" [level=2] [ref=f5e3973]
+            - paragraph [ref=f5e3974]:
+              - text: Uniscore offers various user-friendly features, with live football score updates being the standout. If exciting matches or your favorite team’s games are happening today but you can’t watch live, visit
+              - strong [ref=f5e3975]: Uniscore
+              - text: "for instant score updates. Here’s why:"
+            - heading "Uniscore Provides Live Score Updates for All Leagues" [level=3] [ref=f5e3976]
+            - paragraph [ref=f5e3977]: "By accessing Uniscore, users can easily check live scores for any football match in progress. We provide real-time score updates for nearly all leagues worldwide, including popular ones like:"
+            - list [ref=f5e3978]:
+              - listitem [level=1] [ref=f5e3979]: English Premier League
+              - listitem [level=1] [ref=f5e3980]: French Ligue 1
+              - listitem [level=1] [ref=f5e3981]: Italian Serie A
+              - listitem [level=1] [ref=f5e3982]: German Bundesliga
+              - listitem [level=1] [ref=f5e3983]: Spanish La Liga
+              - listitem [level=1] [ref=f5e3984]: FIFA World Cup
+              - listitem [level=1] [ref=f5e3985]: UEFA European Championship (Euro)
+              - listitem [level=1] [ref=f5e3986]: UEFA Champions League
+              - listitem [level=1] [ref=f5e3987]: UEFA Europa League, and more.
+            - heading "Uniscore Offers Detailed Match Information" [level=3] [ref=f5e3988]
+            - paragraph [ref=f5e3989]: "To help users follow match progress without watching live, we provide live score updates with key details, including:"
+            - list [ref=f5e3990]:
+              - listitem [level=1] [ref=f5e3991]: Match score
+              - listitem [level=1] [ref=f5e3992]: Ball possession time for both teams
+              - listitem [level=1] [ref=f5e3993]: Number of corner kicks and throw-ins
+              - listitem [level=1] [ref=f5e3994]: Yellow and red cards
+              - listitem [level=1] [ref=f5e3995]: Goal scorers and assist providers
+            - heading "Uniscore Delivers Fast and Accurate Live Scores" [level=3] [ref=f5e3996]
+            - paragraph [ref=f5e3997]:
+              - strong [ref=f5e3998]: Uniscore Live Scores
+              - text: leads the way in adopting modern technology. When checking scores on our platform, users receive fast and accurate updates through real-time data. Any match events, such as goals or cards, are displayed instantly.
+            - paragraph [ref=f5e3999]: We guarantee that all information on our scoreboards is completely accurate, ensuring users’ confidence when referencing our data.
+            - heading "Uniscore Features a Modern Scoreboard" [level=3] [ref=f5e4000]
+            - paragraph [ref=f5e4001]: To enable users to track scores from multiple matches happening simultaneously, we’ve designed a smart scoreboard with logically organized information. Users can find the details they need at a glance.
+            - paragraph [ref=f5e4002]: All scoreboard data is updated automatically, eliminating the need to refresh the page, unlike other websites.
+            - heading "How to Check Live Scores on Uniscore" [level=2] [ref=f5e4003]
+            - paragraph [ref=f5e4004]: "Uniscore’s user-friendly interface makes it easy to find and view match scores. Follow these steps:"
+            - list [ref=f5e4005]:
+              - listitem [level=1] [ref=f5e4006]:
+                - text: Visit the
+                - strong [ref=f5e4007]: Uniscore Live Scores
+                - text: website using a phone or computer.
+              - listitem [level=1] [ref=f5e4008]: Select the Live Football Scores feature from the toolbar.
+              - listitem [level=1] [ref=f5e4009]: Locate your desired match using filters like League, Hot Matches, or Time.
+              - listitem [level=1] [ref=f5e4010]: View the scoreboard with comprehensive and accurate details.
+            - paragraph [ref=f5e4011]: Users don’t need to refresh the page for the latest updates. Uniscore operates 24/7, is free to use, and is always ready to serve.
+            - heading "Why Choose Uniscore for Live Scores?" [level=2] [ref=f5e4012]
+            - paragraph [ref=f5e4013]: "Uniscore is the top choice for live football score updates due to its standout advantages:"
+            - list [ref=f5e4014]:
+              - listitem [level=1] [ref=f5e4015]: Real-time score updates for all domestic and international leagues, allowing instant access to match results.
+              - listitem [level=1] [ref=f5e4016]: Detailed information, including possession, goal scorers, cards, and corners, to understand match dynamics.
+              - listitem [level=1] [ref=f5e4017]: Advanced technology for real-time updates, ensuring the latest information is always available.
+              - listitem [level=1] [ref=f5e4018]: A well-organized scoreboard for tracking multiple matches conveniently.
+              - listitem [level=1] [ref=f5e4019]: A simple interface that requires just a few clicks to find desired matches.
+            - heading "Tips for Using Uniscore Live Scores" [level=2] [ref=f5e4020]
+            - paragraph [ref=f5e4021]: "For the best experience, keep these tips in mind:"
+            - list [ref=f5e4022]:
+              - listitem [level=1] [ref=f5e4023]: Our website runs 24/7 with minimal maintenance. If access is blocked, it may be due to network restrictions; try changing DNS or IP to reconnect.
+              - listitem [level=1] [ref=f5e4024]: Scoreboard data updates in real time, so there’s no need to refresh the page.
+              - listitem [level=1] [ref=f5e4025]: Find matches using league, time, or team names. Note that very minor leagues with low viewership may not be covered.
+              - listitem [level=1] [ref=f5e4026]: Uniscore offers audio notifications for new goals, allowing users to stay updated without constantly checking the scoreboard.
+            - heading "Other Useful Features of Uniscore Live Scores" [level=3] [ref=f5e4027]
+            - paragraph [ref=f5e4028]: "Beyond live score updates, Uniscore provides additional features to help users follow football effortlessly:"
+            - heading "View Match Statistics" [level=3] [ref=f5e4029]
+            - paragraph [ref=f5e4030]: "Users can access detailed match statistics to gain deeper insights into game performance, including:"
+            - list [ref=f5e4031]:
+              - listitem [level=1] [ref=f5e4032]: Statistics for all leagues, enabling quick access to match data.
+              - listitem [level=1] [ref=f5e4033]: Updates provided before and after matches, covering metrics like possession, shots, and player performance.
+              - listitem [level=1] [ref=f5e4034]: Data presented clearly and concisely for easy understanding.
+            - heading "View Match Results" [level=3] [ref=f5e4035]
+            - paragraph [ref=f5e4036]: "The match results feature is highly popular:"
+            - list [ref=f5e4037]:
+              - listitem [level=1] [ref=f5e4038]: Results are updated immediately after matches conclude.
+              - listitem [level=1] [ref=f5e4039]: Detailed information includes final scores, goal scorers, assists, possession, cards, and more, all 100% accurate.
+              - listitem [level=1] [ref=f5e4040]: For major matches, Uniscore provides highlight videos to review key moments in a short time.
+            - heading "View Match Schedules" [level=3] [ref=f5e4041]
+            - paragraph [ref=f5e4042]: "To check upcoming matches or your favorite team’s fixtures, visit Uniscore:"
+            - list [ref=f5e4043]:
+              - listitem [level=1] [ref=f5e4044]: Comprehensive and early schedule updates for all leagues.
+              - listitem [level=1] [ref=f5e4045]: Includes details like match times, expected lineups, venues, and referees.
+              - listitem [level=1] [ref=f5e4046]: Additional data on team rankings, recent form, and head-to-head insights.
+            - heading "View League Rankings" [level=3] [ref=f5e4047]
+            - paragraph [ref=f5e4048]:
+              - strong [ref=f5e4049]: Uniscore
+              - text: "is a top destination for checking league rankings:"
+            - list [ref=f5e4050]:
+              - listitem [level=1] [ref=f5e4051]: Rankings updated for all domestic and international leagues.
+              - listitem [level=1] [ref=f5e4052]: Includes details like team positions, points, matches played, goal differences, and recent form.
+              - listitem [level=1] [ref=f5e4053]: Data refreshed after every match for accuracy.
+            - heading "View Football News" [level=3] [ref=f5e4054]
+            - paragraph [ref=f5e4055]: "Uniscore delivers the latest football news:"
+            - list [ref=f5e4056]:
+              - listitem [level=1] [ref=f5e4057]: Updates on players, leagues, coaches, transfers, and more from trusted sources.
+              - listitem [level=1] [ref=f5e4058]: News is organized intelligently, with trending stories displayed prominently.
+              - listitem [level=1] [ref=f5e4059]: Our editorial team works 24/7 to ensure fast and accurate news delivery.
+            - heading "Conclusion" [level=2] [ref=f5e4060]
+            - paragraph [ref=f5e4061]:
+              - strong [ref=f5e4062]: Uniscore Live Scores
+              - text: is Vietnam’s leading football data platform. Visit now to access fast, accurate live football scores and explore all the football information you need with ease.
+            - heading [level=2] [ref=f5e4063]:
+              - strong [ref=f5e4064]: "Uniscore contact information:"
+            - paragraph [ref=f5e4065]: "Content responsibility: Unity Future Bright Sport Limited"
+            - paragraph [ref=f5e4066]: "For advertising inquiries, please contact via email: info@uniscore.com"
+    - contentinfo [ref=f5e4067]:
+      - generic [ref=f5e4069]:
+        - generic [ref=f5e4070]:
+          - link [ref=f5e4072] [cursor=pointer]:
+            - /url: /en
+          - generic [ref=f5e4077]:
+            - paragraph [ref=f5e4079]: Unity Future Bright Sport Limited
+            - paragraph [ref=f5e4083]: "Address: Suite 2, 260 Main Street, GX11 1AA, Gibraltar."
+            - paragraph [ref=f5e4087]: "Email: info@uniscore.com"
+            - paragraph [ref=f5e4089]: Uniscore is considered a live score website top in the World at the present time. Because we help people watch Live soccer scores extremely quickly and accurately in any match. In addition, it also provides many other useful features, to easily find the football information you need.
+            - paragraph [ref=f5e4091]: "Open - Closed: 24h every day."
+          - link [ref=f5e4092] [cursor=pointer]:
+            - /url: https://www.dmca.com/Protection/Status.aspx?ID=6ab93c91-86ab-46d9-b8e7-cd2154648514&refurl=https%3A%2F%2Funiscore.com%2Fen
+            - img "DMCA.com Protection Status" [ref=f5e4093]
+        - generic [ref=f5e4095]:
+          - generic [ref=f5e4096]:
+            - paragraph [ref=f5e4097]: Category
+            - link "News" [ref=f5e4098] [cursor=pointer]:
+              - /url: /en/news
+            - link "Schedule" [ref=f5e4099] [cursor=pointer]:
+              - /url: /en/football/fixtures
+            - link "Result" [ref=f5e4100] [cursor=pointer]:
+              - /url: /en/football/results
+            - link "Standings" [ref=f5e4101] [cursor=pointer]:
+              - /url: /en#
+          - generic [ref=f5e4102]:
+            - paragraph [ref=f5e4103]: Sport
+            - link "Football" [ref=f5e4104] [cursor=pointer]:
+              - /url: /en/football
+            - link "Tennis" [ref=f5e4105] [cursor=pointer]:
+              - /url: /en/tennis
+            - link "Basketball" [ref=f5e4106] [cursor=pointer]:
+              - /url: /en/basketball
+            - link "Badminton" [ref=f5e4107] [cursor=pointer]:
+              - /url: /en/badminton
+          - generic [ref=f5e4108]:
+            - paragraph [ref=f5e4109]: About us
+            - link "Introduce" [ref=f5e4110] [cursor=pointer]:
+              - /url: /en/about-us/358
+            - link "Contact" [ref=f5e4111] [cursor=pointer]:
+              - /url: /en/contact/352
+            - link "Recruitment" [ref=f5e4112] [cursor=pointer]:
+              - /url: /en/recruitment/354
+          - generic [ref=f5e4113]:
+            - paragraph [ref=f5e4114]: Policy
+            - link "Terms of service" [ref=f5e4115] [cursor=pointer]:
+              - /url: /en/terms-of-service/261
+            - link "Privacy policy" [ref=f5e4116] [cursor=pointer]:
+              - /url: /en/privacy-policy/344
+            - link "Cookie policy" [ref=f5e4117] [cursor=pointer]:
+              - /url: /en/cookie-policy/2301
+      - generic [ref=f5e4119]:
+        - paragraph [ref=f5e4120]: Copyright © 2024, All rights reserved
+        - generic [ref=f5e4122]:
+          - link "icon https://www.facebook.com/Uniscore.Official" [ref=f5e4123] [cursor=pointer]:
+            - /url: https://www.facebook.com/Uniscore.Official
+          - link "icon https://www.tiktok.com/@uniscore.global" [ref=f5e4126] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@uniscore.global
+          - link "icon https://x.com/Uniscore_App" [ref=f5e4129] [cursor=pointer]:
+            - /url: https://x.com/Uniscore_App
+    - button "Scan QR to download app" [ref=f5e4133] [cursor=pointer]:
+      - generic: Download app
+  - alert [ref=f5e4142]

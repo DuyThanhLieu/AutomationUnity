@@ -1,0 +1,37 @@
+import fs from 'fs';
+const data = JSON.parse(fs.readFileSync('/tmp/team_avatars.json','utf8'));
+data['Inter Miami CF'] = [
+"https://img.uniscore.com/football/player/y0or5jheojnnqwz/image/medium/dark",
+"https://img.uniscore.com/football/player/3glrw7hjnjx6qdy/image/medium/dark",
+"https://img.uniscore.com/football/player/jw2r09hx961grz8/image/medium/dark",
+"https://img.uniscore.com/football/player/1l4rjnhz0x0km7v/image/medium/dark",
+"https://img.uniscore.com/football/player/x7lm7ph0168wm2w/image/medium/dark",
+"https://img.uniscore.com/football/player/4wyrn4h4vjvjq86/image/medium/dark",
+"https://img.uniscore.com/football/player/y0or5jhe9gl0qwz/image/medium/dark",
+"https://img.uniscore.com/football/player/k82rekho1j79rep/image/medium/dark",
+"https://img.uniscore.com/football/player/jw2r09hp520rz84/image/medium/dark",
+"https://img.uniscore.com/football/player/6ypq3nhl8510md7/image/medium/dark",
+"https://img.uniscore.com/football/player/x7lm7phwl3x3m2w/image/medium/dark",
+"https://img.uniscore.com/football/player/1l4rjnhko2zjm7v/image/medium/dark",
+"https://img.uniscore.com/football/player/2y8m4zhzdnv5ql0/image/medium/dark",
+"https://img.uniscore.com/football/player/zp5rzghzn1yvq82/image/medium/dark",
+"https://img.uniscore.com/football/player/2y8m4zhz1pk6ql0/image/medium/dark",
+"https://img.uniscore.com/football/player/2y8m4zhg82gql07/image/medium/dark",
+"https://img.uniscore.com/football/player/dj2ryohy2lpq1zp/image/medium/dark",
+"https://img.uniscore.com/football/player/ednm9whz7ldkryo/image/medium/dark",
+"https://img.uniscore.com/football/player/pxwrxlhjez2zryk/image/medium/dark",
+"https://img.uniscore.com/football/player/zp5rzghxv0zwq82/image/medium/dark",
+"https://img.uniscore.com/football/player/4jwq2gh7y6vem0v/image/medium/dark",
+"https://img.uniscore.com/football/player/23xmvkhd6e7gqg8/image/medium/dark",
+"https://img.uniscore.com/football/player/k82rekh31l6orep/image/medium/dark",
+"https://img.uniscore.com/football/player/p3glrw7hv73qdyj/image/medium/dark",
+"https://img.uniscore.com/football/player/ednm9whge5nryox/image/medium/dark",
+"https://img.uniscore.com/football/player/gpxwrxlhdv5ryk0/image/medium/dark",
+"https://img.uniscore.com/football/player/6ypq3nhlndz0md7/image/medium/dark",
+"https://img.uniscore.com/football/player/2y8m4zhzngjpql0/image/medium/dark",
+"https://img.uniscore.com/football/player/y0or5jh3gonwqwz/image/medium/dark",
+"https://img.uniscore.com/football/player/4wyrn4h4jykgq86/image/medium/dark",
+"https://img.uniscore.com/football/player/4wyrn4hv54vyq86/image/medium/dark",
+];
+fs.writeFileSync('/tmp/team_avatars.json', JSON.stringify(data, null, 2));
+console.log('saved', data['Inter Miami CF'].length);

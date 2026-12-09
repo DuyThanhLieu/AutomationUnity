@@ -1,0 +1,242 @@
+[
+  {
+    "player": "Messi",
+    "endpoint": "1-cutover-player",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": false
+  },
+  {
+    "player": "Messi",
+    "endpoint": "2-cutover-events",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": false
+  },
+  {
+    "player": "Messi",
+    "endpoint": "3-transfer-history",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": false
+  },
+  {
+    "player": "Messi",
+    "endpoint": "4-summary",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": false
+  },
+  {
+    "player": "Messi",
+    "endpoint": "5-characteristics",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": true
+  },
+  {
+    "player": "Messi",
+    "endpoint": "6-honors",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": false
+  },
+  {
+    "player": "Messi",
+    "endpoint": "7-national-statistics",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": true
+  },
+  {
+    "player": "Messi",
+    "endpoint": "8-team-honors",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": true
+  },
+  {
+    "player": "Messi",
+    "endpoint": "9-individual-awards",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": true
+  },
+  {
+    "player": "Messi",
+    "endpoint": "10-injury",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": true
+  },
+  {
+    "player": "Messi",
+    "endpoint": "11-attribute-overviews",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": false
+  },
+  {
+    "player": "Messi",
+    "endpoint": "15-summary-career",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": true
+  },
+  {
+    "player": "Messi",
+    "endpoint": "16-team-career",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": true
+  },
+  {
+    "player": "Messi",
+    "endpoint": "17-national-team-career",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": true
+  },
+  {
+    "player": "Messi",
+    "endpoint": "14-statistics-seasons",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": true
+  },
+  {
+    "player": "Tolisso",
+    "endpoint": "1-cutover-player",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": false
+  },
+  {
+    "player": "Tolisso",
+    "endpoint": "2-cutover-events",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": false
+  },
+  {
+    "player": "Tolisso",
+    "endpoint": "3-transfer-history",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": false
+  },
+  {
+    "player": "Tolisso",
+    "endpoint": "4-summary",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": false
+  },
+  {
+    "player": "Tolisso",
+    "endpoint": "5-characteristics",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": true
+  },
+  {
+    "player": "Tolisso",
+    "endpoint": "6-honors",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": true
+  },
+  {
+    "player": "Tolisso",
+    "endpoint": "7-national-statistics",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": true
+  },
+  {
+    "player": "Tolisso",
+    "endpoint": "8-team-honors",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": true
+  },
+  {
+    "player": "Tolisso",
+    "endpoint": "9-individual-awards",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": false
+  },
+  {
+    "player": "Tolisso",
+    "endpoint": "10-injury",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": true
+  },
+  {
+    "player": "Tolisso",
+    "endpoint": "11-attribute-overviews",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": false
+  },
+  {
+    "player": "Tolisso",
+    "endpoint": "15-summary-career",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": false
+  },
+  {
+    "player": "Tolisso",
+    "endpoint": "16-team-career",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": false
+  },
+  {
+    "player": "Tolisso",
+    "endpoint": "17-national-team-career",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": true
+  },
+  {
+    "player": "Tolisso",
+    "endpoint": "14-statistics-seasons",
+    "goStatus": 200,
+    "nodeStatus": 200,
+    "statusMatch": true,
+    "dataMatch": true
+  }
+]
