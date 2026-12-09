@@ -204,19 +204,31 @@ const rows = [
   },
   {
     no: 10,
-    title: '[KHÁC DOC — cần dev xác nhận] Response mở 1 giải (scheduled-v1) thiếu hẳn field topMatches mà doc khẳng định 2 lần',
+    title: '[KHÁC DOC — FLAKY, cần dev xác nhận] Field topMatches (scheduled-v1) LÚC CÓ LÚC KHÔNG ngay cùng 1 tham số — không phải "luôn thiếu" như kết luận ban đầu',
     severity: 'Trung bình',
     endpoint: 'scheduled-v1',
     symptom:
-      'Doc gốc (2-5-scheduled-v1.md) khẳng định 2 LẦN (mục 02 và mục 07) rằng response của luồng mở 1 giải (gửi competitionId) có field `topMatches: []`. Quan sát thật (2026-10-16): response CHỈ CÓ 3 field events/otherCompetitions/pagination — topMatches hoàn toàn KHÔNG TỒN TẠI (undefined, không phải mảng rỗng). Rủi ro: nếu có client nào đang code dựa theo doc và đọc field này, sẽ gặp lỗi khi field undefined thay vì mảng rỗng.',
-    uiLink: 'Không áp dụng (hành vi tầng API thuần)',
+      'Doc gốc docs/US-4640-home-matches/2-5-scheduled-v1.md khẳng định field `topMatches` tồn tại ở ĐÚNG 2 chỗ:\n' +
+      '  (1) Dòng 32, bảng field response: "`data.topMatches` | Chỉ có trong luồng `competitionId` và luôn là mảng rỗng `[]`. | V2 không có key này."\n' +
+      '  (2) Dòng 174, mô tả luồng mở 1 giải (mục 07): "Response có `events`, `topMatches: []`, `otherCompetitions: []` và `pagination`."\n' +
+      'KẾT LUẬN BAN ĐẦU SAI, ĐÃ SỬA LẠI: lần verify đầu (2026-10-16, 2026-10-19) chỉ gọi 1 lần mỗi ngày nên tưởng field "luôn thiếu". Gọi LẶP LẠI NHIỀU LẦN cùng 1 tham số (ví dụ chính trong doc: competitionId=ym2xwfio1lu669p, ngày 2026-10-18) mới phát hiện: response DAO ĐỘNG THẬT giữa có/không có `topMatches` dù KHÔNG đổi bất kỳ tham số nào — 5 lần gọi liên tiếp cho events.length lần lượt là 41/4/4/0/4, và hasTopMatches tương ứng false/true/true/true/true. QUAN SÁT: field CÓ xu hướng xuất hiện khi events.length nhỏ (0-4), và BIẾN MẤT khi events.length lớn (41) — nhưng không phải quy luật tuyệt đối (có trường hợp events=2 vẫn luôn có field, có trường hợp events=8 lúc có lúc không) — nghi ngờ do 2 phiên bản code/cache đang chạy song song (rolling deploy hoặc nhiều instance chưa đồng bộ).',
+    uiLink: 'Không áp dụng (hành vi tầng API thuần, không phải lỗi hiển thị UI)',
     apiLink:
-      `POST /scheduled-events-pagination/${TODAY}/locale/VN/type/all  body: {"competitionId": "<1 competition_id lấy từ otherCompetitions>"}\n` +
-      'Kiểm tra Object.keys(response.data) — hiện tại chỉ có events, otherCompetitions, pagination.',
-    sample: 'Test tự động (20-scheduled-v1-full-coverage.spec.ts) xác nhận lặp lại nhiều lần: field topMatches không xuất hiện trong response thật.',
-    qaStatus: 'CHƯA GỬI DEV — cần xác nhận: field bị gỡ có chủ đích (doc lỗi thời) hay bị mất do lỗi code.',
+      `POST /scheduled-events-pagination/2026-10-18/locale/VN/type/all  body: {"competitionId": "ym2xwfio1lu669p"}\n` +
+      '(đúng ví dụ thật trong doc, mục 07 — Ekstraklasa Ba Lan, ngày 15/09 gốc đã hết hạn nên dùng lại id này trên ngày 18/10 để tái hiện)\n' +
+      'Cách kiểm tra: gọi LẶP LẠI lệnh trên ÍT NHẤT 5 LẦN LIÊN TIẾP (không phải 1 lần) — ghi lại events.length và Object.keys(response.data) mỗi lần. Nếu tất cả các lần đều CÓ topMatches → đã fix. Nếu dao động có/không → bug vẫn còn y hệt mô tả.',
+    sample:
+      '5 lần gọi liên tiếp cùng id/ngày (2026-10-19, verify bằng curl trực tiếp):\n' +
+      '  Lần 1: events.length=41 → KHÔNG CÓ topMatches\n' +
+      '  Lần 2: events.length=4  → CÓ topMatches: []\n' +
+      '  Lần 3: events.length=4  → CÓ topMatches: []\n' +
+      '  Lần 4: events.length=0  → CÓ topMatches: []\n' +
+      '  Lần 5: events.length=4  → CÓ topMatches: []\n' +
+      'Đối chiếu thêm: đúng VÍ DỤ GỐC trong doc (competitionId=ym2xwfio1lu669p, ngày 15/09/2026 — ngày doc viết) khi gọi lại HÔM NAY vẫn CÓ topMatches: [] ổn định (6/6 lần gọi) — tức ví dụ cụ thể trong doc vẫn đúng, chỉ các ngày/tham số KHÁC mới thấy dao động.\n' +
+      'Response thật lúc THIẾU field (rút gọn): {"code":1,"data":{"events":[{"awayTeam":{"fullName":"Sevilla FC",...}}], "otherCompetitions":[...], "pagination":{...}}} — Object.keys = ["events","otherCompetitions","pagination"], không có "topMatches".',
+    qaStatus: 'CHƯA GỬI DEV — ĐÃ SỬA LẠI KẾT LUẬN BAN ĐẦU (không phải "luôn thiếu" mà là FLAKY). Cần dev xác nhận: có đúng là đang có nhiều instance/phiên bản code chạy song song cho route này không, và phiên bản nào mới là đúng (có hay không có topMatches).',
     confirm: '',
-    note: 'Mức độ trung bình vì có rủi ro thật cho client cũ còn đọc field này — khác bug #9 (chỉ là hành vi lạ, không có field bị thiếu).',
+    note: 'Mức độ trung bình vì có rủi ro thật cho client cũ còn đọc field này theo đúng doc, và tính KHÔNG ỔN ĐỊNH của response (cùng request, 2 lần trả 2 schema khác nhau) tự nó đã là vấn đề đáng báo — khác bug #9 (chỉ là hành vi lạ, ổn định, không dao động).',
   },
   {
     no: 11,
