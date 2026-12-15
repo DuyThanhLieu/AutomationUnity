@@ -9,7 +9,7 @@
     "homeTeam": "Viettel",
     "awayTeam": "Hanoi",
     "firstSeenAt": "2026-12-11T17:07:50.517Z",
-    "lastSeenAt": "2026-12-13T15:04:06.675Z"
+    "lastSeenAt": "2026-12-15T20:53:45.278Z"
   },
   "4m9appl6x0afr6b": {
     "id": "4m9appl6x0afr6b",
@@ -47,6 +47,18 @@
     "firstSeenAt": "2026-12-09T13:36:12.857Z",
     "lastSeenAt": "2026-12-13T15:04:06.675Z"
   },
+  "7xdat6l3v79mv72": {
+    "id": "7xdat6l3v79mv72",
+    "date": "2026-12-13",
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 3,
+    "awayDisplay": 1,
+    "homeTeam": "Hoffenheim",
+    "awayTeam": "Bayern",
+    "firstSeenAt": "2026-12-15T20:53:45.278Z",
+    "lastSeenAt": "2026-12-15T20:53:45.278Z"
+  },
   "a8qv3rlqle8qr1c": {
     "id": "a8qv3rlqle8qr1c",
     "date": "2026-12-12",
@@ -57,7 +69,7 @@
     "homeTeam": "Liverpool",
     "awayTeam": "Leeds",
     "firstSeenAt": "2026-12-13T15:04:06.675Z",
-    "lastSeenAt": "2026-12-13T15:04:06.675Z"
+    "lastSeenAt": "2026-12-15T20:53:45.278Z"
   },
   "a8qv3rlqtyc0r1c": {
     "id": "a8qv3rlqtyc0r1c",
@@ -69,7 +81,19 @@
     "homeTeam": "Liverpool",
     "awayTeam": "FC Porto",
     "firstSeenAt": "2026-12-11T17:07:50.517Z",
-    "lastSeenAt": "2026-12-13T15:04:06.675Z"
+    "lastSeenAt": "2026-12-15T20:53:45.278Z"
+  },
+  "b1ta1ll5ll5evff": {
+    "id": "b1ta1ll5ll5evff",
+    "date": "2026-12-13",
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 3,
+    "awayDisplay": 3,
+    "homeTeam": "Inter",
+    "awayTeam": "Torino",
+    "firstSeenAt": "2026-12-15T20:53:45.278Z",
+    "lastSeenAt": "2026-12-15T20:53:45.278Z"
   },
   "b1ta1ll5s1cxvff": {
     "id": "b1ta1ll5s1cxvff",
@@ -117,7 +141,19 @@
     "homeTeam": "Arsenal",
     "awayTeam": "Real Madrid",
     "firstSeenAt": "2026-12-11T17:07:50.517Z",
-    "lastSeenAt": "2026-12-13T15:04:06.675Z"
+    "lastSeenAt": "2026-12-15T20:53:45.278Z"
+  },
+  "mx7a61lrd152wi4": {
+    "id": "mx7a61lrd152wi4",
+    "date": "2026-12-14",
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 5,
+    "awayDisplay": 0,
+    "homeTeam": "Real Madrid",
+    "awayTeam": "Osasuna",
+    "firstSeenAt": "2026-12-15T20:53:45.278Z",
+    "lastSeenAt": "2026-12-15T20:53:45.278Z"
   },
   "n97akml9dxbawnv": {
     "id": "n97akml9dxbawnv",
@@ -130,6 +166,18 @@
     "awayTeam": "Hertha",
     "firstSeenAt": "2026-12-09T13:36:12.857Z",
     "lastSeenAt": "2026-12-09T13:36:12.857Z"
+  },
+  "o6jamrl14pzow7q": {
+    "id": "o6jamrl14pzow7q",
+    "date": "2026-12-13",
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 0,
+    "awayDisplay": 6,
+    "homeTeam": "Malaga",
+    "awayTeam": "Barcelona",
+    "firstSeenAt": "2026-12-15T20:53:45.278Z",
+    "lastSeenAt": "2026-12-15T20:53:45.278Z"
   },
   "o6jamrl1rocqw7q": {
     "id": "o6jamrl1rocqw7q",
@@ -165,7 +213,7 @@
     "homeTeam": "Barcelona",
     "awayTeam": "Man City",
     "firstSeenAt": "2026-12-10T15:58:46.919Z",
-    "lastSeenAt": "2026-12-13T15:04:06.675Z"
+    "lastSeenAt": "2026-12-15T20:53:45.278Z"
   },
   "o8tzjglndw60w47": {
     "id": "o8tzjglndw60w47",
@@ -177,7 +225,19 @@
     "homeTeam": "Dortmund",
     "awayTeam": "Inter",
     "firstSeenAt": "2026-12-11T17:07:50.517Z",
-    "lastSeenAt": "2026-12-13T15:04:06.675Z"
+    "lastSeenAt": "2026-12-15T20:53:45.278Z"
+  },
+  "o8tzjglnhk4aw47": {
+    "id": "o8tzjglnhk4aw47",
+    "date": "2026-12-13",
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 4,
+    "awayDisplay": 1,
+    "homeTeam": "Arsenal",
+    "awayTeam": "Bournemouth",
+    "firstSeenAt": "2026-12-15T20:53:45.278Z",
+    "lastSeenAt": "2026-12-15T20:53:45.278Z"
   },
   "sybadnlfwvh3whq": {
     "id": "sybadnlfwvh3whq",
@@ -225,7 +285,7 @@
     "homeTeam": "Bayern",
     "awayTeam": "Slavia",
     "firstSeenAt": "2026-12-10T15:58:46.919Z",
-    "lastSeenAt": "2026-12-13T15:04:06.675Z"
+    "lastSeenAt": "2026-12-15T20:53:45.278Z"
   },
   "ykcv4illw6aww5u": {
     "id": "ykcv4illw6aww5u",

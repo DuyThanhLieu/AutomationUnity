@@ -26,6 +26,15 @@
     "scoreText": null,
     "seenAt": "2026-12-10T15:58:42.759Z"
   },
+  "270vqal5t378w0m": {
+    "id": "270vqal5t378w0m",
+    "date": "2026-12-16",
+    "uiState": "upcoming",
+    "homeTeam": "Napoli",
+    "awayTeam": "Fiorentina",
+    "scoreText": null,
+    "seenAt": "2026-12-15T20:53:40.558Z"
+  },
   "270vqalr77mmw0m": {
     "id": "270vqalr77mmw0m",
     "date": "2026-12-12",
@@ -125,6 +134,15 @@
     "scoreText": null,
     "seenAt": "2026-12-10T15:58:42.759Z"
   },
+  "54cvbmlfw4m4vp4": {
+    "id": "54cvbmlfw4m4vp4",
+    "date": "2026-12-16",
+    "uiState": "upcoming",
+    "homeTeam": "Mirandes",
+    "awayTeam": "Deportivo",
+    "scoreText": null,
+    "seenAt": "2026-12-15T20:53:40.558Z"
+  },
   "5z3v0bl20l6hvu6": {
     "id": "5z3v0bl20l6hvu6",
     "date": "2026-12-10",
@@ -152,6 +170,24 @@
     "scoreText": null,
     "seenAt": "2026-12-11T17:07:40.504Z"
   },
+  "5z3v0blc14b8vu6": {
+    "id": "5z3v0blc14b8vu6",
+    "date": "2026-12-16",
+    "uiState": "upcoming",
+    "homeTeam": "Liverpool",
+    "awayTeam": "Bournemouth",
+    "scoreText": null,
+    "seenAt": "2026-12-15T20:53:40.558Z"
+  },
+  "5z3v0blcrz2fvu6": {
+    "id": "5z3v0blcrz2fvu6",
+    "date": "2026-12-16",
+    "uiState": "upcoming",
+    "homeTeam": "Castellon",
+    "awayTeam": "Albacete",
+    "scoreText": null,
+    "seenAt": "2026-12-15T20:53:40.558Z"
+  },
   "623z28le7lnpvx5": {
     "id": "623z28le7lnpvx5",
     "date": "2026-12-10",
@@ -169,6 +205,15 @@
     "awayTeam": "Lille",
     "scoreText": null,
     "seenAt": "2026-12-09T13:36:10.958Z"
+  },
+  "6hqac9l19zh9vme": {
+    "id": "6hqac9l19zh9vme",
+    "date": "2026-12-16",
+    "uiState": "upcoming",
+    "homeTeam": "Arosa",
+    "awayTeam": "Atl. Madrid",
+    "scoreText": null,
+    "seenAt": "2026-12-15T20:53:40.558Z"
   },
   "6hqac9lu3l03vme": {
     "id": "6hqac9lu3l03vme",
@@ -350,6 +395,15 @@
     "scoreText": null,
     "seenAt": "2026-12-11T17:07:40.504Z"
   },
+  "cq0afil05x28v78": {
+    "id": "cq0afil05x28v78",
+    "date": "2026-12-16",
+    "uiState": "upcoming",
+    "homeTeam": "R. Majadahonda",
+    "awayTeam": "Osasuna",
+    "scoreText": null,
+    "seenAt": "2026-12-15T20:53:40.558Z"
+  },
   "cq0afilnv80hv78": {
     "id": "cq0afilnv80hv78",
     "date": "2026-12-10",
@@ -394,6 +448,15 @@
     "awayTeam": "St. Louis",
     "scoreText": null,
     "seenAt": "2026-12-11T17:07:40.504Z"
+  },
+  "gk7aeql4sd98v0f": {
+    "id": "gk7aeql4sd98v0f",
+    "date": "2026-12-16",
+    "uiState": "live",
+    "homeTeam": "Crystal Palace",
+    "awayTeam": "Sunderland",
+    "scoreText": null,
+    "seenAt": "2026-12-15T20:53:40.558Z"
   },
   "gk7aeqls8246v0f": {
     "id": "gk7aeqls8246v0f",
@@ -476,6 +539,15 @@
     "scoreText": null,
     "seenAt": "2026-12-09T13:36:10.958Z"
   },
+  "mx7a61l2vwylwi4": {
+    "id": "mx7a61l2vwylwi4",
+    "date": "2026-12-16",
+    "uiState": "upcoming",
+    "homeTeam": "Girona",
+    "awayTeam": "Alaves",
+    "scoreText": null,
+    "seenAt": "2026-12-15T20:53:40.558Z"
+  },
   "n97akmln3l94wnv": {
     "id": "n97akmln3l94wnv",
     "date": "2026-12-10",
@@ -538,6 +610,24 @@
     "awayTeam": "Charlotte",
     "scoreText": null,
     "seenAt": "2026-12-11T17:07:40.504Z"
+  },
+  "o8tzjglqvw76w47": {
+    "id": "o8tzjglqvw76w47",
+    "date": "2026-12-16",
+    "uiState": "upcoming",
+    "homeTeam": "PSG",
+    "awayTeam": "Sundowns",
+    "scoreText": null,
+    "seenAt": "2026-12-15T20:53:40.558Z"
+  },
+  "q69zrnl1mj96vee": {
+    "id": "q69zrnl1mj96vee",
+    "date": "2026-12-16",
+    "uiState": "upcoming",
+    "homeTeam": "Sant Andreu",
+    "awayTeam": "Valencia",
+    "scoreText": null,
+    "seenAt": "2026-12-15T20:53:40.558Z"
   },
   "q69zrnlug6n0vee": {
     "id": "q69zrnlug6n0vee",
@@ -619,5 +709,14 @@
     "awayTeam": "Troyes",
     "scoreText": null,
     "seenAt": "2026-12-11T17:07:40.504Z"
+  },
+  "ykcv4ilropraw5u": {
+    "id": "ykcv4ilropraw5u",
+    "date": "2026-12-16",
+    "uiState": "upcoming",
+    "homeTeam": "Reus",
+    "awayTeam": "Real Sociedad",
+    "scoreText": null,
+    "seenAt": "2026-12-15T20:53:40.558Z"
   }
 }
