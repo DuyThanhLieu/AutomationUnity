@@ -9,7 +9,7 @@
     "homeTeam": "Viettel",
     "awayTeam": "Hanoi",
     "firstSeenAt": "2026-12-11T17:07:50.517Z",
-    "lastSeenAt": "2026-12-16T12:53:28.238Z"
+    "lastSeenAt": "2026-12-17T07:45:25.479Z"
   },
   "4m9appl6x0afr6b": {
     "id": "4m9appl6x0afr6b",
@@ -57,7 +57,7 @@
     "homeTeam": "Hoffenheim",
     "awayTeam": "Bayern",
     "firstSeenAt": "2026-12-15T20:53:45.278Z",
-    "lastSeenAt": "2026-12-16T12:53:28.238Z"
+    "lastSeenAt": "2026-12-17T07:45:25.479Z"
   },
   "a8qv3rlqle8qr1c": {
     "id": "a8qv3rlqle8qr1c",
@@ -69,7 +69,7 @@
     "homeTeam": "Liverpool",
     "awayTeam": "Leeds",
     "firstSeenAt": "2026-12-13T15:04:06.675Z",
-    "lastSeenAt": "2026-12-16T12:53:28.238Z"
+    "lastSeenAt": "2026-12-17T07:45:25.479Z"
   },
   "a8qv3rlqtyc0r1c": {
     "id": "a8qv3rlqtyc0r1c",
@@ -81,7 +81,7 @@
     "homeTeam": "Liverpool",
     "awayTeam": "FC Porto",
     "firstSeenAt": "2026-12-11T17:07:50.517Z",
-    "lastSeenAt": "2026-12-16T12:53:28.238Z"
+    "lastSeenAt": "2026-12-17T07:45:25.479Z"
   },
   "b1ta1ll5ll5evff": {
     "id": "b1ta1ll5ll5evff",
@@ -93,7 +93,7 @@
     "homeTeam": "Inter",
     "awayTeam": "Torino",
     "firstSeenAt": "2026-12-15T20:53:45.278Z",
-    "lastSeenAt": "2026-12-16T12:53:28.238Z"
+    "lastSeenAt": "2026-12-17T07:45:25.479Z"
   },
   "b1ta1ll5s1cxvff": {
     "id": "b1ta1ll5s1cxvff",
@@ -107,6 +107,18 @@
     "firstSeenAt": "2026-12-09T13:36:12.857Z",
     "lastSeenAt": "2026-12-13T15:04:06.675Z"
   },
+  "b1ta1ll62gg8vff": {
+    "id": "b1ta1ll62gg8vff",
+    "date": "2026-12-16",
+    "statusCode": 100,
+    "statusType": "finished",
+    "homeDisplay": 0,
+    "awayDisplay": 3,
+    "homeTeam": "Real Zaragoza",
+    "awayTeam": "Barcelona",
+    "firstSeenAt": "2026-12-17T07:45:25.479Z",
+    "lastSeenAt": "2026-12-17T07:45:25.479Z"
+  },
   "b44vv3l3vkofrxp": {
     "id": "b44vv3l3vkofrxp",
     "date": "2026-12-05",
@@ -119,18 +131,6 @@
     "firstSeenAt": "2026-12-09T13:36:12.857Z",
     "lastSeenAt": "2026-12-12T16:06:40.459Z"
   },
-  "hesv5yl26z29whu": {
-    "id": "hesv5yl26z29whu",
-    "date": "2026-12-02",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 1,
-    "awayDisplay": 0,
-    "homeTeam": "Inter",
-    "awayTeam": "Genoa",
-    "firstSeenAt": "2026-12-09T13:36:12.857Z",
-    "lastSeenAt": "2026-12-09T13:36:12.857Z"
-  },
   "hesv5yldry9ewhu": {
     "id": "hesv5yldry9ewhu",
     "date": "2026-12-10",
@@ -141,7 +141,7 @@
     "homeTeam": "Arsenal",
     "awayTeam": "Real Madrid",
     "firstSeenAt": "2026-12-11T17:07:50.517Z",
-    "lastSeenAt": "2026-12-16T12:53:28.238Z"
+    "lastSeenAt": "2026-12-17T07:45:25.479Z"
   },
   "mx7a61lrd152wi4": {
     "id": "mx7a61lrd152wi4",
@@ -153,19 +153,7 @@
     "homeTeam": "Real Madrid",
     "awayTeam": "Osasuna",
     "firstSeenAt": "2026-12-15T20:53:45.278Z",
-    "lastSeenAt": "2026-12-16T12:53:28.238Z"
-  },
-  "n97akml9dxbawnv": {
-    "id": "n97akml9dxbawnv",
-    "date": "2026-12-02",
-    "statusCode": 100,
-    "statusType": "finished",
-    "homeDisplay": 6,
-    "awayDisplay": 1,
-    "homeTeam": "Bayern",
-    "awayTeam": "Hertha",
-    "firstSeenAt": "2026-12-09T13:36:12.857Z",
-    "lastSeenAt": "2026-12-09T13:36:12.857Z"
+    "lastSeenAt": "2026-12-17T07:45:25.479Z"
   },
   "o6jamrl14pzow7q": {
     "id": "o6jamrl14pzow7q",
@@ -177,7 +165,7 @@
     "homeTeam": "Malaga",
     "awayTeam": "Barcelona",
     "firstSeenAt": "2026-12-15T20:53:45.278Z",
-    "lastSeenAt": "2026-12-16T12:53:28.238Z"
+    "lastSeenAt": "2026-12-17T07:45:25.479Z"
   },
   "o6jamrl1rocqw7q": {
     "id": "o6jamrl1rocqw7q",
@@ -225,7 +213,7 @@
     "homeTeam": "Dortmund",
     "awayTeam": "Inter",
     "firstSeenAt": "2026-12-11T17:07:50.517Z",
-    "lastSeenAt": "2026-12-16T12:53:28.238Z"
+    "lastSeenAt": "2026-12-17T07:45:25.479Z"
   },
   "o8tzjglnhk4aw47": {
     "id": "o8tzjglnhk4aw47",
@@ -237,7 +225,7 @@
     "homeTeam": "Arsenal",
     "awayTeam": "Bournemouth",
     "firstSeenAt": "2026-12-15T20:53:45.278Z",
-    "lastSeenAt": "2026-12-16T12:53:28.238Z"
+    "lastSeenAt": "2026-12-17T07:45:25.479Z"
   },
   "sybadnlfwvh3whq": {
     "id": "sybadnlfwvh3whq",
