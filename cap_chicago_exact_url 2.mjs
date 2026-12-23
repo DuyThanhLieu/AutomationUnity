@@ -1,0 +1,12 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch();
+const p = await b.newPage();
+const calls = new Set();
+p.on('request', r => { const u=r.url(); if (u.includes('opta-api.uniscore.vn/api/v2')) calls.add(u.replace('https://opta-api.uniscore.vn','')); });
+await p.goto('https://uniscore.com/amp/en/football/compare-team/chicago-fire/2wogs0kowlrs1xj', { waitUntil: 'load', timeout: 60000 }).catch(e=>console.log('nav err', e.message));
+await p.waitForTimeout(6000);
+console.log('final url:', p.url());
+await p.screenshot({ path: '/tmp/chicago_exact_url_web.png', fullPage: true });
+console.log('--- calls ---');
+[...calls].sort().forEach(u=>console.log(u));
+await b.close();

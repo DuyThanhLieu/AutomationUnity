@@ -1,0 +1,11 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch({ headless: true });
+const p = await b.newPage({ viewport: { width: 1280, height: 900 } });
+await p.goto('https://staging.uniscore.vn/en/tennis', { waitUntil: 'load', timeout: 60000 }).catch(e=>console.log(e.message));
+await p.waitForTimeout(3000);
+await p.mouse.click(550, 397);
+await p.waitForTimeout(2000);
+await p.mouse.wheel(0, 2000);
+await p.waitForTimeout(1500);
+await p.screenshot({ path: '/tmp/us6699_scroll_live.png' });
+await b.close();

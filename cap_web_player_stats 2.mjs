@@ -1,0 +1,14 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch();
+const p = await b.newPage();
+const calls = new Set();
+p.on('request', r => { const u=r.url(); if (u.includes('opta-api.uniscore.vn/api/v2/tennis/player')) calls.add(u.replace('https://opta-api.uniscore.vn','')); });
+await p.goto('https://staging.uniscore.vn/en/tennis/player/wei-sijia/54cvbxjefd1nl7t', { waitUntil: 'load', timeout: 60000 }).catch(e=>console.log(e.message));
+await p.waitForTimeout(4000);
+console.log('url:', p.url());
+const tabs = await p.evaluate(() => [...document.querySelectorAll('button,a,div[role=tab]')].map(e=>e.textContent?.trim()).filter(t=>t && t.length<25 && t.length>0));
+console.log('tabs:', JSON.stringify([...new Set(tabs)]));
+await p.screenshot({ path: '/tmp/us6717_player_page.png', fullPage: false });
+console.log('--- calls ---');
+[...calls].sort().forEach(u=>console.log(u));
+await b.close();

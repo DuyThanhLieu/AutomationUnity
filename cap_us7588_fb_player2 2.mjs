@@ -1,0 +1,12 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch();
+const p = await b.newPage();
+const calls = new Set();
+p.on('request', r => { const u = r.url(); if (u.includes('opta-api.uniscore.vn/api/v2/football')) calls.add(u.replace('https://opta-api.uniscore.vn','')); });
+await p.goto('https://staging.uniscore.vn/en/football/compare-player/paulo-dybala/c467w80o23crt8p', { waitUntil: 'load', timeout: 60000 }).catch(e=>console.log('err',e.message));
+await p.waitForTimeout(5000);
+console.log('url:', p.url());
+await p.screenshot({path:'/tmp/us7588_fb_player_compare_initial.png', fullPage:true});
+console.log('--- calls ---');
+[...calls].sort().forEach(u=>console.log(u));
+await b.close();

@@ -1,0 +1,1886 @@
+[
+  {
+    "teamName": "1 FC Koln",
+    "teamId": "bm0nxitor77s3t6",
+    "league": "Germany_Bundesliga_missing",
+    "total": 4,
+    "real": 3,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 1,
+    "invalidIds": [
+      "3glrw7hjv91qdyj"
+    ],
+    "fallbackUrls": [],
+    "note": "1 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): 3glrw7hjv91qdyj"
+  },
+  {
+    "teamName": "Anderlecht",
+    "teamId": "neo1xaso1ocr6iv",
+    "league": "Belgian_Pro_League_2026",
+    "total": 21,
+    "real": 16,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 5,
+    "invalidIds": [
+      "4jwq2gh70e17m0v",
+      "vjxm8gh26eer6od",
+      "2y8m4zhgp6v0ql0",
+      "4wyrn4h493wyq86",
+      "8yomo4h08v25q0j"
+    ],
+    "fallbackUrls": [],
+    "note": "5 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): 4jwq2gh70e17m0v, vjxm8gh26eer6od, 2y8m4zhgp6v0ql0, 4wyrn4h493wyq86, 8yomo4h08v25q0j"
+  },
+  {
+    "teamName": "Antwerp",
+    "teamId": "o6jamrlvm4os3t6",
+    "league": "Belgian_Pro_League_2026",
+    "total": 25,
+    "real": 17,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 8,
+    "invalidIds": [
+      "3glrw7hjx194qdy",
+      "y0or5jhgjkeoqwz",
+      "4wyrn4h4j9n2q86",
+      "1l4rjnhk1v9ym7v",
+      "3glrw7hzy9w4qdy",
+      "965mkyhnjz53r1g",
+      "x7lm7phw788m2wd",
+      "x7lm7ph91483m2w"
+    ],
+    "fallbackUrls": [],
+    "note": "8 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): 3glrw7hjx194qdy, y0or5jhgjkeoqwz, 4wyrn4h4j9n2q86, 1l4rjnhk1v9ym7v, 3glrw7hzy9w4qdy, 965mkyhnjz53r1g, x7lm7phw788m2wd, x7lm7ph91483m2w"
+  },
+  {
+    "teamName": "Arminia Bielefeld",
+    "teamId": "nkb1x23ol92se70",
+    "league": "Germany_2_Bundesliga_2025",
+    "total": 25,
+    "real": 21,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 4,
+    "invalidIds": [
+      "y39mp1hjj5dymoj",
+      "8yomo4h29z1dq0j",
+      "23xmvkhxddn8qg8",
+      "6ypq3nhldx8vmd7"
+    ],
+    "fallbackUrls": [],
+    "note": "4 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): y39mp1hjj5dymoj, 8yomo4h29z1dq0j, 23xmvkhxddn8qg8, 6ypq3nhldx8vmd7"
+  },
+  {
+    "teamName": "Arsenal",
+    "teamId": "c467w80old4rt8p",
+    "league": "UEFA_Champions_League_2025",
+    "total": 1,
+    "real": 1,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 0,
+    "invalidIds": [],
+    "fallbackUrls": [],
+    "note": ""
+  },
+  {
+    "teamName": "Athletico Paranaense",
+    "teamId": "2wogs0ko471s1xj",
+    "league": "Brazil_Serie_A_2025",
+    "total": 14,
+    "real": 14,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 0,
+    "invalidIds": [],
+    "fallbackUrls": [],
+    "note": ""
+  },
+  {
+    "teamName": "Atlanta United",
+    "teamId": "o6jamrl07nas3t6",
+    "league": "MLS_2026",
+    "total": 2,
+    "real": 1,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 1,
+    "invalidIds": [
+      "1l4rjnhkyxo7m7v"
+    ],
+    "fallbackUrls": [],
+    "note": "1 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): 1l4rjnhkyxo7m7v"
+  },
+  {
+    "teamName": "Atletico Mineiro",
+    "teamId": "jy2us9tom22n7fj",
+    "league": "Brazil_Serie_A_2025",
+    "total": 10,
+    "real": 10,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 0,
+    "invalidIds": [],
+    "fallbackUrls": [],
+    "note": ""
+  },
+  {
+    "teamName": "Austin FC",
+    "teamId": "mx7a61lq53hse70",
+    "league": "MLS_2026",
+    "total": 1,
+    "real": 0,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 1,
+    "invalidIds": [
+      "3glrw7hz5ekoqdy"
+    ],
+    "fallbackUrls": [],
+    "note": "1 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): 3glrw7hz5ekoqdy"
+  },
+  {
+    "teamName": "Bahia",
+    "teamId": "mfiws1ao193sdxd",
+    "league": "Brazil_Serie_A_2025",
+    "total": 12,
+    "real": 12,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 0,
+    "invalidIds": [],
+    "fallbackUrls": [],
+    "note": ""
+  },
+  {
+    "teamName": "Basel",
+    "teamId": "s4luxy1ome4rihp",
+    "league": "Switzerland_Super_League",
+    "total": 30,
+    "real": 24,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 6,
+    "invalidIds": [
+      "4wyrn4hv6n4wq86",
+      "x7lm7ph9wk97m2w",
+      "y0or5jhgnn40qwz",
+      "k82rekh1x3jrepz",
+      "zp5rzghpdg4lq82",
+      "23xmvkhkzyy2qg8"
+    ],
+    "fallbackUrls": [],
+    "note": "6 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): 4wyrn4hv6n4wq86, x7lm7ph9wk97m2w, y0or5jhgnn40qwz, k82rekh1x3jrepz, zp5rzghpdg4lq82, 23xmvkhkzyy2qg8"
+  },
+  {
+    "teamName": "Bayer 04 Leverkusen",
+    "teamId": "7au4xbkomwqr31c",
+    "league": "Germany_Bundesliga_missing",
+    "total": 28,
+    "real": 19,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 9,
+    "invalidIds": [
+      "4jwq2ghx9nxem0v",
+      "4jwq2gh7vx15m0v",
+      "dn1m1gh82yeemoe",
+      "1l4rjnhk382em7v",
+      "4jwq2ghkn43m0ve",
+      "23xmvkhkxgp6qg8",
+      "dj2ryoh5y2eq1zp",
+      "6ypq3nhwzze9md7",
+      "318q66h46j9dqo9"
+    ],
+    "fallbackUrls": [],
+    "note": "9 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): 4jwq2ghx9nxem0v, 4jwq2gh7vx15m0v, dn1m1gh82yeemoe, 1l4rjnhk382em7v, 4jwq2ghkn43m0ve, 23xmvkhkxgp6qg8, dj2ryoh5y2eq1zp, 6ypq3nhwzze9md7, 318q66h46j9dqo9"
+  },
+  {
+    "teamName": "Bayern Munich",
+    "teamId": "bm0nxitory5s3t6",
+    "league": "UEFA_Champions_League_2025",
+    "total": 24,
+    "real": 22,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 2,
+    "invalidIds": [
+      "4jwq2gh7wy63m0v",
+      "y39mp1h3jkgmojx"
+    ],
+    "fallbackUrls": [],
+    "note": "2 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): 4jwq2gh7wy63m0v, y39mp1h3jkgmojx"
+  },
+  {
+    "teamName": "Beveren",
+    "teamId": "c9dxsq8otnjr5s2",
+    "league": "Belgian_Pro_League_2026",
+    "total": 18,
+    "real": 15,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 3,
+    "invalidIds": [
+      "jw2r09hwvkd4rz8",
+      "l5ergphvd712r8k",
+      "vjxm8gh8p3jnr6o"
+    ],
+    "fallbackUrls": [],
+    "note": "3 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): jw2r09hwvkd4rz8, l5ergphvd712r8k, vjxm8gh8p3jnr6o"
+  },
+  {
+    "teamName": "Bochum",
+    "teamId": "no03wnpog13rah5",
+    "league": "Germany_2_Bundesliga_2025",
+    "total": 22,
+    "real": 19,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 3,
+    "invalidIds": [
+      "y39mp1hje6z8moj",
+      "n54qllhje13zqvy",
+      "ednm9whg54y4ryo"
+    ],
+    "fallbackUrls": [],
+    "note": "3 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): y39mp1hje6z8moj, n54qllhje13zqvy, ednm9whg54y4ryo"
+  },
+  {
+    "teamName": "Bodo Glimt",
+    "teamId": "o014smco7xbs6pk",
+    "league": "UEFA_Champions_League_2025",
+    "total": 22,
+    "real": 21,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 1,
+    "invalidIds": [
+      "318q66h4l59pqo9"
+    ],
+    "fallbackUrls": [],
+    "note": "1 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): 318q66h4l59pqo9"
+  },
+  {
+    "teamName": "Borussia Dortmund",
+    "teamId": "7au4xbkom4qr31c",
+    "league": "Germany_Bundesliga_missing",
+    "total": 54,
+    "real": 42,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 12,
+    "invalidIds": [
+      "23xmvkhkpe4jqg8",
+      "k82rekh966jrepz",
+      "4wyrn4hvwyy0q86",
+      "jw2r09hn08vrz84",
+      "ednm9whgl5d1ryo",
+      "zp5rzghx0dp1q82",
+      "4jwq2gh7xk3nm0v",
+      "23xmvkhkpe4jqg8",
+      "k82rekh966jrepz",
+      "jw2r09hn08vrz84",
+      "zp5rzghx0dp1q82",
+      "4jwq2gh7xk3nm0v"
+    ],
+    "fallbackUrls": [],
+    "note": "12 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): 23xmvkhkpe4jqg8, k82rekh966jrepz, 4wyrn4hvwyy0q86, jw2r09hn08vrz84, ednm9whgl5d1ryo, zp5rzghx0dp1q82, 4jwq2gh7xk3nm0v, 23xmvkhkpe4jqg8, k82rekh966jrepz, jw2r09hn08vrz84, zp5rzghx0dp1q82, 4jwq2gh7xk3nm0v"
+  },
+  {
+    "teamName": "Borussia Monchengladbach",
+    "teamId": "o014smco7o7s6pk",
+    "league": "Germany_Bundesliga_missing",
+    "total": 28,
+    "real": 21,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 7,
+    "invalidIds": [
+      "l5ergphvpp4kr8k",
+      "pxwrxlh975nryk0",
+      "l7oqdeh4d8l0r51",
+      "y39mp1h1zw35moj",
+      "965mkyheknxzr1g",
+      "pxwrxlhz4g7yryk",
+      "8y39mp1hg23mojx"
+    ],
+    "fallbackUrls": [],
+    "note": "7 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): l5ergphvpp4kr8k, pxwrxlh975nryk0, l7oqdeh4d8l0r51, y39mp1h1zw35moj, 965mkyheknxzr1g, pxwrxlhz4g7yryk, 8y39mp1hg23mojx"
+  },
+  {
+    "teamName": "Botafogo",
+    "teamId": "87dyw5rolkbni6u",
+    "league": "Brazil_Serie_A_2025",
+    "total": 17,
+    "real": 16,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 1,
+    "invalidIds": [
+      "pxwrxlhzjek5ryk"
+    ],
+    "fallbackUrls": [],
+    "note": "1 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): pxwrxlhzjek5ryk"
+  },
+  {
+    "teamName": "Cercle Brugge",
+    "teamId": "g38gsxooh0qrl7t",
+    "league": "Belgian_Pro_League_2026",
+    "total": 21,
+    "real": 18,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 3,
+    "invalidIds": [
+      "l5ergphv360er8k",
+      "vjxm8gh8509xr6o",
+      "ednm9whg00kvryo"
+    ],
+    "fallbackUrls": [],
+    "note": "3 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): l5ergphv360er8k, vjxm8gh8509xr6o, ednm9whg00kvryo"
+  },
+  {
+    "teamName": "Chapecoense",
+    "teamId": "s5ofw4korj8n5ek",
+    "league": "Brazil_Serie_A_2025",
+    "total": 8,
+    "real": 8,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 0,
+    "invalidIds": [],
+    "fallbackUrls": [],
+    "note": ""
+  },
+  {
+    "teamName": "Charlotte FC",
+    "teamId": "q69zrnl527srah5",
+    "league": "MLS_2026",
+    "total": 1,
+    "real": 0,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 1,
+    "invalidIds": [
+      "dn1m1gh18y3emoe"
+    ],
+    "fallbackUrls": [],
+    "note": "1 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): dn1m1gh18y3emoe"
+  },
+  {
+    "teamName": "Chicago Fire FC",
+    "teamId": "2wogs0kowlrs1xj",
+    "league": "MLS_2026",
+    "total": 1,
+    "real": 1,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 0,
+    "invalidIds": [],
+    "fallbackUrls": [],
+    "note": ""
+  },
+  {
+    "teamName": "Club Brugge",
+    "teamId": "2wogs0kowwrs1xj",
+    "league": "UEFA_Champions_League_2025",
+    "total": 37,
+    "real": 28,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 9,
+    "invalidIds": [
+      "2y8m4zhznelkql0",
+      "x7lm7ph90x0om2w",
+      "l7oqdehl12k0r51",
+      "8yomo4hvld55q0j",
+      "1l4rjnhk9d2km7v",
+      "dj2ryohne59eq1z",
+      "6ypq3nhz3j7kmd7",
+      "3glrw7hynekyqdy",
+      "965mkyhel3wr1ge"
+    ],
+    "fallbackUrls": [],
+    "note": "9 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): 2y8m4zhznelkql0, x7lm7ph90x0om2w, l7oqdehl12k0r51, 8yomo4hvld55q0j, 1l4rjnhk9d2km7v, dj2ryohne59eq1z, 6ypq3nhz3j7kmd7, 3glrw7hynekyqdy, 965mkyhel3wr1ge"
+  },
+  {
+    "teamName": "Colorado Rapids",
+    "teamId": "ym2xwfiosl4s006",
+    "league": "MLS_2026",
+    "total": 1,
+    "real": 1,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 0,
+    "invalidIds": [],
+    "fallbackUrls": [],
+    "note": ""
+  },
+  {
+    "teamName": "Columbus Crew",
+    "teamId": "1z88sr5o66sntsd",
+    "league": "MLS_2026",
+    "total": 4,
+    "real": 3,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 1,
+    "invalidIds": [
+      "zp5rzghx4vn4q82"
+    ],
+    "fallbackUrls": [],
+    "note": "1 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): zp5rzghx4vn4q82"
+  },
+  {
+    "teamName": "Corinthians",
+    "teamId": "y3d7s6do7zqrq93",
+    "league": "Brazil_Serie_A_2025",
+    "total": 16,
+    "real": 16,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 0,
+    "invalidIds": [],
+    "fallbackUrls": [],
+    "note": ""
+  },
+  {
+    "teamName": "Coritiba",
+    "teamId": "2wogs0koweqs1xj",
+    "league": "Brazil_Serie_A_2025",
+    "total": 17,
+    "real": 17,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 0,
+    "invalidIds": [],
+    "fallbackUrls": [],
+    "note": ""
+  },
+  {
+    "teamName": "Cruzeiro",
+    "teamId": "7au4xbkome3r31c",
+    "league": "Brazil_Serie_A_2025",
+    "total": 12,
+    "real": 12,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 0,
+    "invalidIds": [],
+    "fallbackUrls": [],
+    "note": ""
+  },
+  {
+    "teamName": "DC United",
+    "teamId": "s5ofw4korv5n5ek",
+    "league": "MLS_2026",
+    "total": 2,
+    "real": 2,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 0,
+    "invalidIds": [],
+    "fallbackUrls": [],
+    "note": ""
+  },
+  {
+    "teamName": "Darmstadt 98",
+    "teamId": "c467w80og32rt8p",
+    "league": "Germany_2_Bundesliga_2025",
+    "total": 12,
+    "real": 7,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 5,
+    "invalidIds": [
+      "l5ergphnjz1pr8k",
+      "318q66h4x04qo9j",
+      "1l4rjnhkjpgnm7v",
+      "y0or5jhg9ynjqwz",
+      "23xmvkhd9ww5qg8"
+    ],
+    "fallbackUrls": [],
+    "note": "5 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): l5ergphnjz1pr8k, 318q66h4x04qo9j, 1l4rjnhkjpgnm7v, y0or5jhg9ynjqwz, 23xmvkhd9ww5qg8"
+  },
+  {
+    "teamName": "Dynamo Dresden",
+    "teamId": "y3d7s6do7w2rq93",
+    "league": "Germany_2_Bundesliga_2025",
+    "total": 25,
+    "real": 23,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 2,
+    "invalidIds": [
+      "ednm9whzgylryox",
+      "2y8m4zhzez5ql07"
+    ],
+    "fallbackUrls": [],
+    "note": "2 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): ednm9whzgylryox, 2y8m4zhzez5ql07"
+  },
+  {
+    "teamName": "Eintracht Braunschweig",
+    "teamId": "c9dxsq8orwyr5s2",
+    "league": "Germany_2_Bundesliga_2025",
+    "total": 26,
+    "real": 21,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 5,
+    "invalidIds": [
+      "pxwrxlhv03nryk0",
+      "2y8m4zh1g85lql0",
+      "l5ergphvl6lpr8k",
+      "dn1m1ghnw9o7moe",
+      "4wyrn4hdjlyyq86"
+    ],
+    "fallbackUrls": [],
+    "note": "5 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): pxwrxlhv03nryk0, 2y8m4zh1g85lql0, l5ergphvl6lpr8k, dn1m1ghnw9o7moe, 4wyrn4hdjlyyq86"
+  },
+  {
+    "teamName": "Eintracht Frankfurt",
+    "teamId": "s4luxy1omnyrihp",
+    "league": "Germany_Bundesliga_missing",
+    "total": 30,
+    "real": 21,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 9,
+    "invalidIds": [
+      "965mkyhn4kevr1g",
+      "3glrw7hwjn5qdyj",
+      "n54qllhelxnqvy9",
+      "x7lm7ph03n08m2w",
+      "pxwrxlhzyozdryk",
+      "l5ergphn5990r8k",
+      "1l4rjnhk4w24m7v",
+      "dj2ryohndy26q1z",
+      "x7lm7phw73zwm2w"
+    ],
+    "fallbackUrls": [],
+    "note": "9 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): 965mkyhn4kevr1g, 3glrw7hwjn5qdyj, n54qllhelxnqvy9, x7lm7ph03n08m2w, pxwrxlhzyozdryk, l5ergphn5990r8k, 1l4rjnhk4w24m7v, dj2ryohndy26q1z, x7lm7phw73zwm2w"
+  },
+  {
+    "teamName": "Energie Cottbus",
+    "teamId": "7au4xbkomocr31c",
+    "league": "Germany_2_Bundesliga_2025",
+    "total": 21,
+    "real": 15,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 6,
+    "invalidIds": [
+      "6ypq3nhl55gnmd7",
+      "318q66hv63k1qo9",
+      "318q66h48227qo9",
+      "pxwrxlhz17jyryk",
+      "n54qllh8oe8qvy9",
+      "zp5rzghzno91q82"
+    ],
+    "fallbackUrls": [],
+    "note": "6 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): 6ypq3nhl55gnmd7, 318q66hv63k1qo9, 318q66h48227qo9, pxwrxlhz17jyryk, n54qllh8oe8qvy9, zp5rzghzno91q82"
+  },
+  {
+    "teamName": "FC Augsburg",
+    "teamId": "ym2xwfiohvqs006",
+    "league": "Germany_Bundesliga_missing",
+    "total": 28,
+    "real": 19,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 9,
+    "invalidIds": [
+      "6ypq3nhw6gn1md7",
+      "23xmvkhdl0xqg8n",
+      "318q66h7354qo9j",
+      "dn1m1gh30z98moe",
+      "l7oqdeh0plk0r51",
+      "2y8m4zh8wvvql07",
+      "dj2ryohjlev1q1z",
+      "8yomo4h0kvz6q0j",
+      "4wyrn4h4k93q86p"
+    ],
+    "fallbackUrls": [],
+    "note": "9 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): 6ypq3nhw6gn1md7, 23xmvkhdl0xqg8n, 318q66h7354qo9j, dn1m1gh30z98moe, l7oqdeh0plk0r51, 2y8m4zh8wvvql07, dj2ryohjlev1q1z, 8yomo4h0kvz6q0j, 4wyrn4h4k93q86p"
+  },
+  {
+    "teamName": "FC Bayern Munchen",
+    "teamId": "bm0nxitory5s3t6",
+    "league": "Germany_Bundesliga_missing",
+    "total": 29,
+    "real": 22,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 7,
+    "invalidIds": [
+      "x7lm7ph915n5m2w",
+      "jw2r09hx0l3vrz8",
+      "4jwq2gh7wy63m0v",
+      "l5ergphn33egr8k",
+      "y39mp1h3jkgmojx",
+      "x7lm7phwk3vlm2w",
+      "2y8m4zhgyl3ql07"
+    ],
+    "fallbackUrls": [],
+    "note": "7 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): x7lm7ph915n5m2w, jw2r09hx0l3vrz8, 4jwq2gh7wy63m0v, l5ergphn33egr8k, y39mp1h3jkgmojx, x7lm7phwk3vlm2w, 2y8m4zhgyl3ql07"
+  },
+  {
+    "teamName": "FC Dallas",
+    "teamId": "jy2us9tolzhn7fj",
+    "league": "MLS_2026",
+    "total": 1,
+    "real": 0,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 1,
+    "invalidIds": [
+      "dj2ryoh2y8x9q1z"
+    ],
+    "fallbackUrls": [],
+    "note": "1 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): dj2ryoh2y8x9q1z"
+  },
+  {
+    "teamName": "FC Schalke 04",
+    "teamId": "jqcfxzpoekysdt6",
+    "league": "Germany_Bundesliga_missing",
+    "total": 27,
+    "real": 19,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 8,
+    "invalidIds": [
+      "y0or5jhgzk6zqwz",
+      "l5ergphejxyzr8k",
+      "4wyrn4h4z07gq86",
+      "965mkyheg4pr1ge",
+      "k82rekh16yxrepz",
+      "318q66hj4j97qo9",
+      "jw2r09hwx7wrz84",
+      "y39mp1hy1dyymoj"
+    ],
+    "fallbackUrls": [],
+    "note": "8 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): y0or5jhgzk6zqwz, l5ergphejxyzr8k, 4wyrn4h4z07gq86, 965mkyheg4pr1ge, k82rekh16yxrepz, 318q66hj4j97qo9, jw2r09hwx7wrz84, y39mp1hy1dyymoj"
+  },
+  {
+    "teamName": "Flamengo",
+    "teamId": "bm0nxitor47s3t6",
+    "league": "Brazil_Serie_A_2025",
+    "total": 18,
+    "real": 18,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 0,
+    "invalidIds": [],
+    "fallbackUrls": [],
+    "note": ""
+  },
+  {
+    "teamName": "Fluminense",
+    "teamId": "s4luxy1om4yrihp",
+    "league": "Brazil_Serie_A_2025",
+    "total": 14,
+    "real": 14,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 0,
+    "invalidIds": [],
+    "fallbackUrls": [],
+    "note": ""
+  },
+  {
+    "teamName": "Genk",
+    "teamId": "2es0s3kolzjntnv",
+    "league": "Belgian_Pro_League_2026",
+    "total": 21,
+    "real": 15,
+    "fallback": 0,
+    "error": 0,
+    "invalidIdCount": 6,
+    "invalidIds": [
+      "ednm9whvznljryo",
+      "dj2ryohgy8k1q1z",
+      "l5ergphv9873r8k",
+      "8yomo4hv0zy8q0j",
+      "dn1m1gh3w25emoe",
+      "2y8m4zhz17k5ql0"
+    ],
+    "fallbackUrls": [],
+    "note": "6 thesport_id not in Player-tab DOM (likely invalid/non-existent player id, spot-checked as 404): ednm9whvznljryo, dj2ryohgy8k1q1z, l5ergphv9873r8k, 8yomo4hv0zy8q0j, dn1m1gh3w25emoe, 2y8m4zhz17k5ql0"
+  },
+  {
+    "teamName": "Grasshoppers",
+    "teamId": "s4luxy1o36arihp",
+    "league": "Switzerland_Super_League",
+    "total": 28,
+    "real": 28,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "note": ""
+  },
+  {
+    "teamName": "Karlsruher SC",
+    "teamId": "c467w80ox2nrt8p",
+    "league": "Germany_2_Bundesliga_2025",
+    "total": 24,
+    "real": 24,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "note": ""
+  },
+  {
+    "teamName": "Lugano",
+    "teamId": "2l31xgoo20asjyf",
+    "league": "Switzerland_Super_League",
+    "total": 25,
+    "real": 25,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "note": ""
+  },
+  {
+    "teamName": "Kortrijk",
+    "teamId": "h5bhxp8o9jmr35v",
+    "league": "Belgian_Pro_League_2026",
+    "scopeCount": 21,
+    "matchedCount": 19,
+    "total": 19,
+    "real": 19,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "23xmvkhkdn61qg8",
+      "dn1m1gh3z3dwmoe"
+    ],
+    "note": "2 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Lommel",
+    "teamId": "b1ta1llsmgcrbib",
+    "league": "Belgian_Pro_League_2026",
+    "scopeCount": 24,
+    "matchedCount": 18,
+    "total": 18,
+    "real": 18,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "jw2r09hjv68krz8",
+      "y39mp1h9ykdemoj",
+      "dj2ryohnzk35q1z",
+      "318q66hvxo8jqo9",
+      "jw2r09h1j91yrz8",
+      "23xmvkh4p2dyqg8"
+    ],
+    "note": "6 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Mechelen",
+    "teamId": "1z88sr5oty3ntsd",
+    "league": "Belgian_Pro_League_2026",
+    "scopeCount": 24,
+    "matchedCount": 18,
+    "total": 18,
+    "real": 18,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "x7lm7ph92133m2w",
+      "vjxm8ghpe0wor6o",
+      "ednm9whelnlryox",
+      "965mkyhnxnd1r1g",
+      "3glrw7hj3lngqdy",
+      "1l4rjnhek87xm7v"
+    ],
+    "note": "6 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "OH Leuven",
+    "teamId": "no03wnpoon2rah5",
+    "league": "Belgian_Pro_League_2026",
+    "scopeCount": 24,
+    "matchedCount": 18,
+    "total": 18,
+    "real": 18,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "6ypq3nhlendmd7o",
+      "y39mp1hy9ljgmoj",
+      "1l4rjnhk36xm7vx",
+      "pxwrxlhjx5kvryk",
+      "dj2ryohn4281q1z",
+      "l5ergphpej76r8k"
+    ],
+    "note": "6 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Sint Truiden",
+    "teamId": "y3d7s6dolo5rq93",
+    "league": "Belgian_Pro_League_2026",
+    "scopeCount": 22,
+    "matchedCount": 17,
+    "total": 17,
+    "real": 17,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "zp5rzghpgznyq82",
+      "1l4rjnhkn4k0m7v",
+      "y0or5jhgov6dqwz",
+      "1l4rjnhkx7vvm7v",
+      "n54qllhx68poqvy"
+    ],
+    "note": "5 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Sporting Charleroi",
+    "teamId": "jy2us9tol1zn7fj",
+    "league": "Belgian_Pro_League_2026",
+    "scopeCount": 18,
+    "matchedCount": 16,
+    "total": 16,
+    "real": 16,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "l5ergphpnykjr8k",
+      "jw2r09hw2z46rz8"
+    ],
+    "note": "2 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Standard Liege",
+    "teamId": "h5bhxp8o9n4r35v",
+    "league": "Belgian_Pro_League_2026",
+    "scopeCount": 22,
+    "matchedCount": 20,
+    "total": 20,
+    "real": 20,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "318q66hvlp31qo9",
+      "3glrw7hozn5qdyj"
+    ],
+    "note": "2 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Union Saint Gilloise",
+    "teamId": "sybadnln9lasdt6",
+    "league": "Belgian_Pro_League_2026",
+    "scopeCount": 26,
+    "matchedCount": 23,
+    "total": 23,
+    "real": 23,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "k82rekh3el0krep",
+      "1l4rjnhxllvvm7v",
+      "dj2ryohnw3nq1zp"
+    ],
+    "note": "3 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Westerlo",
+    "teamId": "jz5xx7nos1srbib",
+    "league": "Belgian_Pro_League_2026",
+    "scopeCount": 19,
+    "matchedCount": 18,
+    "total": 18,
+    "real": 18,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "y39mp1h1798mojx"
+    ],
+    "note": "1 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Zulte Waregem",
+    "teamId": "bm0nxitor69s3t6",
+    "league": "Belgian_Pro_League_2026",
+    "scopeCount": 25,
+    "matchedCount": 21,
+    "total": 21,
+    "real": 21,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "k82rekhoxjwerep",
+      "ednm9whgy52kryo",
+      "n54qllheljnqvy9",
+      "ednm9whegwdyryo"
+    ],
+    "note": "4 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Gremio",
+    "teamId": "s5ofw4kold2n5ek",
+    "league": "Brazil_Serie_A_2025",
+    "scopeCount": 16,
+    "matchedCount": 16,
+    "total": 16,
+    "real": 16,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [],
+    "note": ""
+  },
+  {
+    "teamName": "Internacional",
+    "teamId": "o014smcofxas6pk",
+    "league": "Brazil_Serie_A_2025",
+    "scopeCount": 13,
+    "matchedCount": 12,
+    "total": 12,
+    "real": 12,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "y39mp1h1n28pmoj"
+    ],
+    "note": "1 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Mirassol",
+    "teamId": "ykcv4il1wx7s1xj",
+    "league": "Brazil_Serie_A_2025",
+    "scopeCount": 8,
+    "matchedCount": 8,
+    "total": 8,
+    "real": 8,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [],
+    "note": ""
+  },
+  {
+    "teamName": "Palmeiras",
+    "teamId": "7au4xbko796r31c",
+    "league": "Brazil_Serie_A_2025",
+    "scopeCount": 7,
+    "matchedCount": 7,
+    "total": 7,
+    "real": 7,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [],
+    "note": ""
+  },
+  {
+    "teamName": "RB Bragantino",
+    "teamId": "sybadnln778sdt6",
+    "league": "Brazil_Serie_A_2025",
+    "scopeCount": 11,
+    "matchedCount": 10,
+    "total": 10,
+    "real": 10,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "jw2r09hwpkd1rz8"
+    ],
+    "note": "1 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Remo",
+    "teamId": "g38gsxoovoarl7t",
+    "league": "Brazil_Serie_A_2025",
+    "scopeCount": 9,
+    "matchedCount": 9,
+    "total": 9,
+    "real": 9,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [],
+    "note": ""
+  },
+  {
+    "teamName": "Santos",
+    "teamId": "o014smcodd0s6pk",
+    "league": "Brazil_Serie_A_2025",
+    "scopeCount": 13,
+    "matchedCount": 12,
+    "total": 12,
+    "real": 12,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "y39mp1h1e8z9moj"
+    ],
+    "note": "1 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Sao Paulo",
+    "teamId": "g38gsxoorj9rl7t",
+    "league": "Brazil_Serie_A_2025",
+    "scopeCount": 19,
+    "matchedCount": 17,
+    "total": 17,
+    "real": 17,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "y0or5jhg5xn3qwz",
+      "23xmvkhxd0w4qg8"
+    ],
+    "note": "2 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Vasco da Gama",
+    "teamId": "mfiws1aotl5sdxd",
+    "league": "Brazil_Serie_A_2025",
+    "scopeCount": 16,
+    "matchedCount": 16,
+    "total": 16,
+    "real": 16,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [],
+    "note": ""
+  },
+  {
+    "teamName": "Vitoria",
+    "teamId": "jz5xx7noldjrbib",
+    "league": "Brazil_Serie_A_2025",
+    "scopeCount": 8,
+    "matchedCount": 8,
+    "total": 8,
+    "real": 8,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [],
+    "note": ""
+  },
+  {
+    "teamName": "Gent",
+    "teamId": "o014smco79bs6pk",
+    "league": "Belgian_Pro_League_2026",
+    "scopeCount": 27,
+    "matchedCount": 20,
+    "total": 20,
+    "real": 20,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "318q66hjyndnqo9",
+      "1l4rjnhzw041m7v",
+      "1l4rjnhkx6kgm7v",
+      "dn1m1gh8zj60moe",
+      "y0or5jhed82jqwz",
+      "23xmvkh4zdkqg8n",
+      "x7lm7ph9ne08m2w"
+    ],
+    "note": "7 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Hannover 96",
+    "teamId": "no03wnpoglsrah5",
+    "league": "Germany_2_Bundesliga_2025",
+    "scopeCount": 17,
+    "matchedCount": 13,
+    "total": 13,
+    "real": 13,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "l7oqdehl66o8r51",
+      "23xmvkh4gok4qg8",
+      "965mkyhny4jxr1g",
+      "vjxm8gh8dyydr6o"
+    ],
+    "note": "4 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Heidenheim",
+    "teamId": "q69zrnl941crah5",
+    "league": "Germany_2_Bundesliga_2025",
+    "scopeCount": 21,
+    "matchedCount": 19,
+    "total": 19,
+    "real": 19,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "1l4rjnhxnwym7vx",
+      "1l4rjnhkov5nm7v"
+    ],
+    "note": "2 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Hertha BSC",
+    "teamId": "jqcfxzpoe3qsdt6",
+    "league": "Germany_2_Bundesliga_2025",
+    "scopeCount": 25,
+    "matchedCount": 18,
+    "total": 18,
+    "real": 18,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "8yomo4h00opyq0j",
+      "l5ergphnxx6r8k0",
+      "vjxm8ghp53wer6o",
+      "ednm9whgonk4ryo",
+      "y39mp1hy46yomoj",
+      "965mkyhewz05r1g",
+      "y39mp1hyldn8moj"
+    ],
+    "note": "7 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Holstein Kiel",
+    "teamId": "2es0s3koglcntnv",
+    "league": "Germany_2_Bundesliga_2025",
+    "scopeCount": 25,
+    "matchedCount": 17,
+    "total": 17,
+    "real": 17,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "zp5rzghpp73lq82",
+      "zp5rzgh1x2oyq82",
+      "6ypq3nhl6083md7",
+      "23xmvkhx4gy7qg8",
+      "l7oqdeh0d6pgr51",
+      "4jwq2ghx3jnem0v",
+      "y39mp1h1n4vwmoj",
+      "6ypq3nhzv4lmd7o"
+    ],
+    "note": "8 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Kaiserslautern",
+    "teamId": "2l31xgoo266sjyf",
+    "league": "Germany_2_Bundesliga_2025",
+    "scopeCount": 27,
+    "matchedCount": 21,
+    "total": 21,
+    "real": 21,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "6ypq3nhl7ep9md7",
+      "x7lm7phwzk3m2wd",
+      "x7lm7ph9o704m2w",
+      "jw2r09hwolpzrz8",
+      "1l4rjnhkweowm7v",
+      "n54qllhjeo34qvy"
+    ],
+    "note": "6 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Magdeburg",
+    "teamId": "mfiws1ao9w9sdxd",
+    "league": "Germany_2_Bundesliga_2025",
+    "scopeCount": 27,
+    "matchedCount": 22,
+    "total": 22,
+    "real": 22,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "8yomo4hvjn3wq0j",
+      "x7lm7ph950e4m2w",
+      "965mkyhn67der1g",
+      "n54qllhje5z1qvy",
+      "y39mp1hy1lpmojx"
+    ],
+    "note": "5 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Nurnberg",
+    "teamId": "2es0s3kol04ntnv",
+    "league": "Germany_2_Bundesliga_2025",
+    "scopeCount": 27,
+    "matchedCount": 21,
+    "total": 21,
+    "real": 21,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "vjxm8gh8nj6xr6o",
+      "dn1m1gh3j9nvmoe",
+      "8yomo4h00kn8q0j",
+      "l5ergphvw0d4r8k",
+      "3glrw7h17v0qdyj",
+      "318q66h41no4qo9"
+    ],
+    "note": "6 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Osnabruck",
+    "teamId": "jqcfxzpow9asdt6",
+    "league": "Germany_2_Bundesliga_2025",
+    "scopeCount": 18,
+    "matchedCount": 16,
+    "total": 16,
+    "real": 16,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "ednm9whv1p34ryo",
+      "dn1m1ghnwg3gmoe"
+    ],
+    "note": "2 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "SpVgg Greuther Furth",
+    "teamId": "neo1xaso172r6iv",
+    "league": "Germany_2_Bundesliga_2025",
+    "scopeCount": 19,
+    "matchedCount": 16,
+    "total": 16,
+    "real": 16,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "k82rekh394d2rep",
+      "965mkyhe9998r1g",
+      "2y8m4zhgkp4oql0"
+    ],
+    "note": "3 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "St Pauli",
+    "teamId": "jz5xx7nosvzrbib",
+    "league": "Germany_2_Bundesliga_2025",
+    "scopeCount": 25,
+    "matchedCount": 20,
+    "total": 20,
+    "real": 20,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "3glrw7hznkdqdyj",
+      "6ypq3nhl842dmd7",
+      "y39mp1hyl81omoj",
+      "3glrw7hzkg6lqdy",
+      "k82rekh13ny7rep"
+    ],
+    "note": "5 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Wolfsburg",
+    "teamId": "87dyw5rolnnni6u",
+    "league": "Germany_2_Bundesliga_2025",
+    "scopeCount": 25,
+    "matchedCount": 20,
+    "total": 20,
+    "real": 20,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "3glrw7hz770qdyj",
+      "y0or5jhezpkoqwz",
+      "dn1m1ghkekpmoep",
+      "pxwrxlhj4p96ryk",
+      "y0or5jh3nx86qwz"
+    ],
+    "note": "5 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "RB Leipzig",
+    "teamId": "c467w80ollhrt8p",
+    "league": "UEFA_Champions_League_2025",
+    "scopeCount": 56,
+    "matchedCount": 48,
+    "total": 48,
+    "real": 48,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "1l4rjnhk3yjkm7v",
+      "y0or5jh1gxlqwzv",
+      "jw2r09hwgo1rz84",
+      "n54qllhjp32nqvy",
+      "zp5rzghz9l5pq82",
+      "1l4rjnhk3yjkm7v",
+      "n54qllhjp32nqvy",
+      "zp5rzghz9l5pq82"
+    ],
+    "note": "8 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "SC Freiburg",
+    "teamId": "o014smco727s6pk",
+    "league": "Germany_Bundesliga_missing",
+    "scopeCount": 28,
+    "matchedCount": 21,
+    "total": 21,
+    "real": 21,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "dj2ryohj4ng9q1z",
+      "dj2ryohjj65dq1z",
+      "1l4rjnhx1ejlm7v",
+      "318q66hj0wexqo9",
+      "y0or5jh4pggqwzv",
+      "318q66h00w8qo9j",
+      "965mkyheowl6r1g"
+    ],
+    "note": "7 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "SC Paderborn 07",
+    "teamId": "no03wnpo4lbrah5",
+    "league": "Germany_Bundesliga_missing",
+    "scopeCount": 5,
+    "matchedCount": 3,
+    "total": 3,
+    "real": 3,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "dj2ryohnvvv1q1z",
+      "n54qllhx28koqvy"
+    ],
+    "note": "2 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "SV 07 Elversberg",
+    "teamId": "c9dxsq8owp3r5s2",
+    "league": "Germany_Bundesliga_missing",
+    "scopeCount": 25,
+    "matchedCount": 19,
+    "total": 19,
+    "real": 19,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "l5ergphej438r8k",
+      "6ypq3nhly96md7o",
+      "dn1m1ghn0ndnmoe",
+      "y0or5jhgo7d3qwz",
+      "8yomo4hvnwl2q0j",
+      "23xmvkhx4ge9qg8"
+    ],
+    "note": "6 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "SV Werder Bremen",
+    "teamId": "2l31xgoolxrsjyf",
+    "league": "Germany_Bundesliga_missing",
+    "scopeCount": 4,
+    "matchedCount": 3,
+    "total": 3,
+    "real": 3,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "zp5rzghpnnyzq82"
+    ],
+    "note": "1 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "VfB Stuttgart",
+    "teamId": "jy2us9tol7hn7fj",
+    "league": "Germany_Bundesliga_missing",
+    "scopeCount": 29,
+    "matchedCount": 23,
+    "total": 23,
+    "real": 23,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "y0or5jhe42wxqwz",
+      "x7lm7ph0jj60m2w",
+      "n54qllh84kxjqvy",
+      "3glrw7hy749xqdy",
+      "dn1m1gh35k78moe",
+      "pxwrxlhj2n53ryk"
+    ],
+    "note": "6 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Inter Miami CF",
+    "teamId": "ykcv4ilqgd4s1xj",
+    "league": "MLS_2026",
+    "scopeCount": 2,
+    "matchedCount": 1,
+    "total": 1,
+    "real": 1,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "2y8m4zh8d9e3ql0"
+    ],
+    "note": "1 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Nashville SC",
+    "teamId": "mx7a61lsw80se70",
+    "league": "MLS_2026",
+    "scopeCount": 2,
+    "matchedCount": 1,
+    "total": 1,
+    "real": 1,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "l5ergphep8ger8k"
+    ],
+    "note": "1 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "New England Revolution",
+    "teamId": "mfiws1ao2z6sdxd",
+    "league": "MLS_2026",
+    "scopeCount": 3,
+    "matchedCount": 1,
+    "total": 1,
+    "real": 1,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "n54qllhj951zqvy",
+      "l7oqdehlek4zr51"
+    ],
+    "note": "2 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Seattle Sounders FC",
+    "teamId": "o6jamrlvt4as3t6",
+    "league": "MLS_2026",
+    "scopeCount": 6,
+    "matchedCount": 4,
+    "total": 4,
+    "real": 4,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "4jwq2gh7w8vom0v",
+      "dj2ryohj02y4q1z"
+    ],
+    "note": "2 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "St Louis City SC",
+    "teamId": "5z3v0blgvn1rq93",
+    "league": "MLS_2026",
+    "scopeCount": 2,
+    "matchedCount": 2,
+    "total": 2,
+    "real": 2,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [],
+    "note": ""
+  },
+  {
+    "teamName": "Vancouver Whitecaps FC",
+    "teamId": "h5bhxp8oxv5r35v",
+    "league": "MLS_2026",
+    "scopeCount": 2,
+    "matchedCount": 0,
+    "total": 0,
+    "real": 0,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "4wyrn4hvj2jxq86",
+      "l7oqdehlv2vxr51"
+    ],
+    "note": "2 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Houston Dynamo FC",
+    "teamId": "jz5xx7nox70rbib",
+    "league": "MLS_2026",
+    "scopeCount": 1,
+    "matchedCount": 1,
+    "total": 1,
+    "real": 1,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [],
+    "note": ""
+  },
+  {
+    "teamName": "Los Angeles Football Club",
+    "teamId": "o6jamrlcx5gs3t6",
+    "league": "MLS_2026",
+    "scopeCount": 2,
+    "matchedCount": 2,
+    "total": 2,
+    "real": 2,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [],
+    "note": ""
+  },
+  {
+    "teamName": "Orlando City",
+    "teamId": "nkb1x23owxyse70",
+    "league": "MLS_2026",
+    "scopeCount": 1,
+    "matchedCount": 0,
+    "total": 0,
+    "real": 0,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "vjxm8ghxx4dxr6o"
+    ],
+    "note": "1 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Philadelphia Union",
+    "teamId": "c467w80ogj0rt8p",
+    "league": "MLS_2026",
+    "scopeCount": 1,
+    "matchedCount": 0,
+    "total": 0,
+    "real": 0,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "4jwq2ghx0nz0m0v"
+    ],
+    "note": "1 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Sporting Kansas City",
+    "teamId": "s4luxy1om7jrihp",
+    "league": "MLS_2026",
+    "scopeCount": 1,
+    "matchedCount": 1,
+    "total": 1,
+    "real": 1,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [],
+    "note": ""
+  },
+  {
+    "teamName": "LA Galaxy",
+    "teamId": "1z88sr5ovy0ntsd",
+    "league": "MLS_2026",
+    "scopeCount": 1,
+    "matchedCount": 1,
+    "total": 1,
+    "real": 1,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [],
+    "note": ""
+  },
+  {
+    "teamName": "New York Red Bulls",
+    "teamId": "mfiws1aotwhsdxd",
+    "league": "MLS_2026",
+    "scopeCount": 1,
+    "matchedCount": 0,
+    "total": 0,
+    "real": 0,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "y39mp1h1xwgjmoj"
+    ],
+    "note": "1 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Real Salt Lake",
+    "teamId": "jz5xx7nosk4rbib",
+    "league": "MLS_2026",
+    "scopeCount": 2,
+    "matchedCount": 1,
+    "total": 1,
+    "real": 1,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "l5ergphn7ozzr8k"
+    ],
+    "note": "1 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Toronto FC",
+    "teamId": "54cvbml0235rl7t",
+    "league": "MLS_2026",
+    "scopeCount": 1,
+    "matchedCount": 0,
+    "total": 0,
+    "real": 0,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "dn1m1ghn6v5xmoe"
+    ],
+    "note": "1 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Lausanne Sport",
+    "teamId": "o6jamrlv3ons3t6",
+    "league": "Switzerland_Super_League",
+    "scopeCount": 22,
+    "matchedCount": 20,
+    "total": 20,
+    "real": 20,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "dj2ryohnzdopq1z",
+      "4jwq2gh75e3dm0v"
+    ],
+    "note": "2 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Luzern",
+    "teamId": "no03wnpo8gjrah5",
+    "league": "Switzerland_Super_League",
+    "scopeCount": 25,
+    "matchedCount": 23,
+    "total": 23,
+    "real": 23,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "y0or5jhgo614qwz",
+      "k82rekh3gde7rep"
+    ],
+    "note": "2 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Servette",
+    "teamId": "jqcfxzpo24osdt6",
+    "league": "Switzerland_Super_League",
+    "scopeCount": 25,
+    "matchedCount": 22,
+    "total": 22,
+    "real": 22,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "4jwq2gh73ddm0ve",
+      "vjxm8ghjee12r6o",
+      "pxwrxlhvjoj0ryk"
+    ],
+    "note": "3 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Sion",
+    "teamId": "bm0nxito4kas3t6",
+    "league": "Switzerland_Super_League",
+    "scopeCount": 24,
+    "matchedCount": 22,
+    "total": 22,
+    "real": 22,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "l5ergphvl02xr8k",
+      "jw2r09hwx1g8rz8"
+    ],
+    "note": "2 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "St Gallen",
+    "teamId": "1z88sr5ov0zntsd",
+    "league": "Switzerland_Super_League",
+    "scopeCount": 29,
+    "matchedCount": 23,
+    "total": 23,
+    "real": 23,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "x7lm7ph9dokom2w",
+      "l7oqdehljgd8r51",
+      "1l4rjnhxpg62m7v",
+      "8yomo4h0ke2dq0j",
+      "vjxm8ghj90ygr6o",
+      "l5ergphnl984r8k"
+    ],
+    "note": "6 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Thun",
+    "teamId": "jqcfxzpowensdt6",
+    "league": "Switzerland_Super_League",
+    "scopeCount": 25,
+    "matchedCount": 21,
+    "total": 21,
+    "real": 21,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "965mkyh3kj26r1g",
+      "1l4rjnhek7djm7v",
+      "n54qllhk048qvy9",
+      "4jwq2ghx89ezm0v"
+    ],
+    "note": "4 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Vaduz",
+    "teamId": "jy2us9to478n7fj",
+    "league": "Switzerland_Super_League",
+    "scopeCount": 22,
+    "matchedCount": 19,
+    "total": 19,
+    "real": 19,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "zp5rzghzlgpvq82",
+      "965mkyhev349r1g",
+      "23xmvkhd76x5qg8"
+    ],
+    "note": "3 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Young Boys",
+    "teamId": "jz5xx7noldarbib",
+    "league": "Switzerland_Super_League",
+    "scopeCount": 19,
+    "matchedCount": 17,
+    "total": 17,
+    "real": 17,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "1l4rjnhxjlo1m7v",
+      "x7lm7ph9eyk6m2w"
+    ],
+    "note": "2 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "Zuerich",
+    "teamId": "nkb1x23ol58se70",
+    "league": "Switzerland_Super_League",
+    "scopeCount": 17,
+    "matchedCount": 16,
+    "total": 16,
+    "real": 16,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "965mkyhn8k9xr1g"
+    ],
+    "note": "1 thesport_id not found on Player-tab DOM (likely transferred)"
+  },
+  {
+    "teamName": "PSV",
+    "teamId": "s4luxy1o3korihp",
+    "league": "UEFA_Champions_League_2025",
+    "scopeCount": 1,
+    "matchedCount": 1,
+    "total": 1,
+    "real": 1,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [],
+    "note": ""
+  },
+  {
+    "teamName": "Stuttgart",
+    "teamId": "jy2us9tol7hn7fj",
+    "league": "UEFA_Champions_League_2025",
+    "scopeCount": 29,
+    "matchedCount": 23,
+    "total": 23,
+    "real": 23,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "y0or5jhe42wxqwz",
+      "x7lm7ph0jj60m2w",
+      "n54qllh84kxjqvy",
+      "3glrw7hy749xqdy",
+      "dn1m1gh35k78moe",
+      "pxwrxlhj2n53ryk"
+    ],
+    "note": "6 thesport_id not found on Player-tab DOM (likely transferred); Duplicate team entry: same teamId/thesportIds as VfB Stuttgart (Germany_Bundesliga_missing), reused verified result to avoid redundant re-testing."
+  },
+  {
+    "teamName": "Viking",
+    "teamId": "2es0s3koh8hntnv",
+    "league": "UEFA_Champions_League_2025",
+    "scopeCount": 23,
+    "matchedCount": 22,
+    "total": 22,
+    "real": 22,
+    "fallback": 0,
+    "error": 0,
+    "fallbackUrls": [],
+    "notFoundIds": [
+      "1l4rjnhkw8zkm7v"
+    ],
+    "note": "1 thesport_id not found on Player-tab DOM (likely transferred)"
+  }
+]

@@ -1,0 +1,872 @@
+{
+  "1 FC Koln": {
+    "id": "bm0nxitor77s3t6",
+    "name": "Köln",
+    "country": "Germany",
+    "user_count": 83458,
+    "league": "Germany_Bundesliga_missing"
+  },
+  "Anderlecht": {
+    "id": "neo1xaso1ocr6iv",
+    "name": "Anderlecht",
+    "country": "Belgium",
+    "market_value": 93800000,
+    "user_count": 119151,
+    "league": "Belgian_Pro_League_2026"
+  },
+  "Antwerp": {
+    "id": "o6jamrlvm4os3t6",
+    "name": "Royal Antwerp",
+    "country": "Belgium",
+    "market_value": 61050000,
+    "user_count": 100297,
+    "league": "Belgian_Pro_League_2026"
+  },
+  "Arminia Bielefeld": {
+    "id": "nkb1x23ol92se70",
+    "name": "Bielefeld",
+    "country": "Germany",
+    "market_value": 19700000,
+    "user_count": 17187,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "Arsenal": {
+    "id": "c467w80old4rt8p",
+    "name": "Arsenal",
+    "country": "England",
+    "market_value": 1328000000,
+    "user_count": 2535697,
+    "league": "UEFA_Champions_League_2025"
+  },
+  "Athletico Paranaense": {
+    "id": "2wogs0ko471s1xj",
+    "name": "Athletico-PR",
+    "country": "Brazil",
+    "market_value": 68975000,
+    "user_count": 139514,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "Atlanta United": {
+    "id": "o6jamrl07nas3t6",
+    "name": "Atlanta",
+    "country": "United States",
+    "market_value": 59300000,
+    "user_count": 29422,
+    "league": "MLS_2026"
+  },
+  "Atletico Mineiro": {
+    "id": "jy2us9tom22n7fj",
+    "name": "Atlético-MG",
+    "country": "Brazil",
+    "market_value": 96700000,
+    "user_count": 283692,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "Austin FC": {
+    "id": "mx7a61lq53hse70",
+    "name": "Austin FC",
+    "country": "United States",
+    "market_value": 35450000,
+    "user_count": 11240,
+    "league": "MLS_2026"
+  },
+  "Bahia": {
+    "id": "mfiws1ao193sdxd",
+    "name": "Bahia",
+    "country": "Brazil",
+    "market_value": 106200000,
+    "user_count": 228404,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "Basel": {
+    "id": "s4luxy1ome4rihp",
+    "name": "Basel",
+    "country": "Switzerland",
+    "market_value": 54300000,
+    "user_count": 71919,
+    "league": "Switzerland_Super_League"
+  },
+  "Bayer 04 Leverkusen": {
+    "id": "7au4xbkomwqr31c",
+    "name": "Leverkusen",
+    "country": "Germany",
+    "market_value": 480950000,
+    "user_count": 1239980,
+    "league": "Germany_Bundesliga_missing"
+  },
+  "Bayern Munich": {
+    "id": "bm0nxitory5s3t6",
+    "name": "Bayern",
+    "country": "Germany",
+    "market_value": 1037500000,
+    "user_count": 2204491,
+    "league": "UEFA_Champions_League_2025"
+  },
+  "Beveren": {
+    "id": "c9dxsq8otnjr5s2",
+    "name": "Beveren",
+    "country": "Belgium",
+    "market_value": 16125000,
+    "user_count": 5258,
+    "league": "Belgian_Pro_League_2026"
+  },
+  "Bochum": {
+    "id": "no03wnpog13rah5",
+    "name": "Bochum",
+    "country": "Germany",
+    "market_value": 24875000,
+    "user_count": 75664,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "Bodo Glimt": {
+    "id": "o014smco7xbs6pk",
+    "name": "Bodo/Glimt",
+    "country": "Norway",
+    "market_value": 79175000,
+    "user_count": 196633,
+    "league": "UEFA_Champions_League_2025"
+  },
+  "Borussia Dortmund": {
+    "id": "7au4xbkom4qr31c",
+    "name": "Dortmund",
+    "country": "Germany",
+    "user_count": 1536397,
+    "league": "Germany_Bundesliga_missing"
+  },
+  "Borussia Monchengladbach": {
+    "id": "o014smco7o7s6pk",
+    "name": "M'gladbach",
+    "country": "Germany",
+    "market_value": 138550000,
+    "user_count": 130387,
+    "league": "Germany_Bundesliga_missing"
+  },
+  "Botafogo": {
+    "id": "87dyw5rolkbni6u",
+    "name": "Botafogo",
+    "country": "Brazil",
+    "market_value": 117100000,
+    "user_count": 346727,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "Cercle Brugge": {
+    "id": "g38gsxooh0qrl7t",
+    "name": "Cercle Brugge",
+    "country": "Belgium",
+    "market_value": 34850000,
+    "user_count": 37386,
+    "league": "Belgian_Pro_League_2026"
+  },
+  "Chapecoense": {
+    "id": "s5ofw4korj8n5ek",
+    "name": "Chapecoense",
+    "country": "Brazil",
+    "market_value": 20000000,
+    "user_count": 26188,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "Charlotte FC": {
+    "id": "q69zrnl527srah5",
+    "name": "Charlotte",
+    "country": "United States",
+    "market_value": 42625000,
+    "user_count": 15636,
+    "league": "MLS_2026"
+  },
+  "Chicago Fire FC": {
+    "id": "2wogs0kowlrs1xj",
+    "name": "Chicago",
+    "country": "United States",
+    "market_value": 53500000,
+    "user_count": 15444,
+    "league": "MLS_2026"
+  },
+  "Club Brugge": {
+    "id": "2wogs0kowwrs1xj",
+    "name": "Club Brugge",
+    "country": "Belgium",
+    "market_value": 199000000,
+    "user_count": 257014,
+    "league": "UEFA_Champions_League_2025"
+  },
+  "Colorado Rapids": {
+    "id": "ym2xwfiosl4s006",
+    "name": "Colorado",
+    "country": "United States",
+    "market_value": 51200000,
+    "user_count": 12517,
+    "league": "MLS_2026"
+  },
+  "Columbus Crew": {
+    "id": "1z88sr5o66sntsd",
+    "name": "Columbus",
+    "country": "United States",
+    "market_value": 61075000,
+    "user_count": 29306,
+    "league": "MLS_2026"
+  },
+  "Corinthians": {
+    "id": "y3d7s6do7zqrq93",
+    "name": "Corinthians",
+    "country": "Brazil",
+    "market_value": 149800000,
+    "user_count": 578166,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "Coritiba": {
+    "id": "2wogs0koweqs1xj",
+    "name": "Coritiba",
+    "country": "Brazil",
+    "market_value": 45350000,
+    "user_count": 51905,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "Cruzeiro": {
+    "id": "7au4xbkome3r31c",
+    "name": "Cruzeiro",
+    "country": "Brazil",
+    "market_value": 168400000,
+    "user_count": 272541,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "DC United": {
+    "id": "s5ofw4korv5n5ek",
+    "name": "DC United",
+    "country": "United States",
+    "market_value": 30650000,
+    "user_count": 13426,
+    "league": "MLS_2026"
+  },
+  "Darmstadt 98": {
+    "id": "c467w80og32rt8p",
+    "name": "Darmstadt",
+    "country": "Germany",
+    "market_value": 28250000,
+    "user_count": 41730,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "Dynamo Dresden": {
+    "id": "y3d7s6do7w2rq93",
+    "name": "Dresden",
+    "country": "Germany",
+    "market_value": 23925000,
+    "user_count": 16033,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "Eintracht Braunschweig": {
+    "id": "c9dxsq8orwyr5s2",
+    "name": "Braunschweig",
+    "country": "Germany",
+    "market_value": 19275000,
+    "user_count": 14036,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "Eintracht Frankfurt": {
+    "id": "s4luxy1omnyrihp",
+    "name": "Frankfurt",
+    "country": "Germany",
+    "market_value": 288650000,
+    "user_count": 294701,
+    "league": "Germany_Bundesliga_missing"
+  },
+  "Energie Cottbus": {
+    "id": "7au4xbkomocr31c",
+    "name": "Cottbus",
+    "country": "Germany",
+    "market_value": 11150000,
+    "user_count": 7423,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "FC Augsburg": {
+    "id": "ym2xwfiohvqs006",
+    "name": "Augsburg",
+    "country": "Germany",
+    "market_value": 172000000,
+    "user_count": 81392,
+    "league": "Germany_Bundesliga_missing"
+  },
+  "FC Bayern Munchen": {
+    "id": "bm0nxitory5s3t6",
+    "name": "Bayern",
+    "country": "Germany",
+    "user_count": 2204491,
+    "league": "Germany_Bundesliga_missing"
+  },
+  "FC Dallas": {
+    "id": "jy2us9tolzhn7fj",
+    "name": "Dallas",
+    "country": "United States",
+    "market_value": 48225000,
+    "user_count": 16493,
+    "league": "MLS_2026"
+  },
+  "FC Schalke 04": {
+    "id": "jqcfxzpoekysdt6",
+    "name": "Schalke",
+    "country": "Germany",
+    "market_value": 70925000,
+    "user_count": 72526,
+    "league": "Germany_Bundesliga_missing"
+  },
+  "Flamengo": {
+    "id": "bm0nxitor47s3t6",
+    "name": "Flamengo",
+    "country": "Brazil",
+    "market_value": 204250000,
+    "user_count": 883297,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "Fluminense": {
+    "id": "s4luxy1om4yrihp",
+    "name": "Fluminense",
+    "country": "Brazil",
+    "market_value": 112625000,
+    "user_count": 373311,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "Genk": {
+    "id": "2es0s3kolzjntnv",
+    "name": "Genk",
+    "country": "Belgium",
+    "market_value": 98500000,
+    "user_count": 115711,
+    "league": "Belgian_Pro_League_2026"
+  },
+  "Gent": {
+    "id": "o014smco79bs6pk",
+    "name": "Gent",
+    "country": "Belgium",
+    "user_count": 98865,
+    "league": "Belgian_Pro_League_2026"
+  },
+  "Grasshoppers": {
+    "id": "s4luxy1o36arihp",
+    "name": "Grasshopper",
+    "country": "Switzerland",
+    "user_count": 0,
+    "league": "Switzerland_Super_League"
+  },
+  "Gremio": {
+    "id": "s5ofw4kold2n5ek",
+    "name": "Gremio",
+    "country": "Brazil",
+    "market_value": 79950000,
+    "user_count": 259586,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "Hannover 96": {
+    "id": "no03wnpoglsrah5",
+    "name": "Hannover",
+    "country": "Germany",
+    "market_value": 35075000,
+    "user_count": 24363,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "Heidenheim": {
+    "id": "q69zrnl941crah5",
+    "name": "Heidenheim",
+    "country": "Germany",
+    "market_value": 37900000,
+    "user_count": 75668,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "Hertha BSC": {
+    "id": "jqcfxzpoe3qsdt6",
+    "name": "Hertha",
+    "country": "Germany",
+    "user_count": 44578,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "Holstein Kiel": {
+    "id": "2es0s3koglcntnv",
+    "name": "Kiel",
+    "country": "Germany",
+    "market_value": 32025000,
+    "user_count": 41261,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "Houston Dynamo FC": {
+    "id": "jz5xx7nox70rbib",
+    "name": "Houston",
+    "country": "United States",
+    "market_value": 33950000,
+    "user_count": 12378,
+    "league": "MLS_2026"
+  },
+  "Inter Miami CF": {
+    "id": "ykcv4ilqgd4s1xj",
+    "name": "Inter Miami",
+    "country": "United States",
+    "market_value": 96750000,
+    "user_count": 1434912,
+    "league": "MLS_2026"
+  },
+  "Internacional": {
+    "id": "o014smcofxas6pk",
+    "name": "Internacional",
+    "country": "Brazil",
+    "market_value": 75500000,
+    "user_count": 230848,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "Kaiserslautern": {
+    "id": "2l31xgoo266sjyf",
+    "name": "Kaiserslautern",
+    "country": "Germany",
+    "market_value": 34150000,
+    "user_count": 20955,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "Karlsruher SC": {
+    "id": "c467w80ox2nrt8p",
+    "name": "Karlsruher",
+    "country": "Germany",
+    "market_value": 32825000,
+    "user_count": 19752,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "Kortrijk": {
+    "id": "h5bhxp8o9jmr35v",
+    "name": "Kortrijk",
+    "country": "Belgium",
+    "market_value": 23750000,
+    "user_count": 13839,
+    "league": "Belgian_Pro_League_2026"
+  },
+  "LA Galaxy": {
+    "id": "1z88sr5ovy0ntsd",
+    "name": "LA Galaxy",
+    "country": "United States",
+    "market_value": 46925000,
+    "user_count": 38101,
+    "league": "MLS_2026"
+  },
+  "Lausanne Sport": {
+    "id": "o6jamrlv3ons3t6",
+    "name": "Lausanne",
+    "country": "Switzerland",
+    "market_value": 32975000,
+    "user_count": 11253,
+    "league": "Switzerland_Super_League"
+  },
+  "Lommel": {
+    "id": "b1ta1llsmgcrbib",
+    "name": "Lommel",
+    "country": "Belgium",
+    "market_value": 25600000,
+    "user_count": 6143,
+    "league": "Belgian_Pro_League_2026"
+  },
+  "Los Angeles Football Club": {
+    "id": "o6jamrlcx5gs3t6",
+    "name": "Los Angeles FC",
+    "country": "United States",
+    "market_value": 58625000,
+    "user_count": 65482,
+    "league": "MLS_2026"
+  },
+  "Lugano": {
+    "id": "2l31xgoo20asjyf",
+    "name": "Lugano",
+    "country": "Switzerland",
+    "market_value": 45225000,
+    "user_count": 37543,
+    "league": "Switzerland_Super_League"
+  },
+  "Luzern": {
+    "id": "no03wnpo8gjrah5",
+    "name": "Luzern",
+    "country": "Switzerland",
+    "market_value": 28800000,
+    "user_count": 15724,
+    "league": "Switzerland_Super_League"
+  },
+  "Magdeburg": {
+    "id": "mfiws1ao9w9sdxd",
+    "name": "Magdeburg",
+    "country": "Germany",
+    "market_value": 26700000,
+    "user_count": 17894,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "Mechelen": {
+    "id": "1z88sr5oty3ntsd",
+    "name": "Mechelen",
+    "country": "Belgium",
+    "market_value": 41600000,
+    "user_count": 20754,
+    "league": "Belgian_Pro_League_2026"
+  },
+  "Mirassol": {
+    "id": "ykcv4il1wx7s1xj",
+    "name": "Mirassol",
+    "country": "Brazil",
+    "market_value": 29475000,
+    "user_count": 38859,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "Nashville SC": {
+    "id": "mx7a61lsw80se70",
+    "name": "Nashville",
+    "country": "United States",
+    "market_value": 47200000,
+    "user_count": 21828,
+    "league": "MLS_2026"
+  },
+  "New England Revolution": {
+    "id": "mfiws1ao2z6sdxd",
+    "name": "New England Rev",
+    "country": "United States",
+    "market_value": 49475000,
+    "user_count": 15303,
+    "league": "MLS_2026"
+  },
+  "New York Red Bulls": {
+    "id": "mfiws1aotwhsdxd",
+    "name": "NY Red Bulls",
+    "country": "United States",
+    "market_value": 49700000,
+    "user_count": 23992,
+    "league": "MLS_2026"
+  },
+  "Nurnberg": {
+    "id": "2es0s3kol04ntnv",
+    "name": "Nürnberg",
+    "country": "Germany",
+    "market_value": 42650000,
+    "user_count": 20763,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "OH Leuven": {
+    "id": "no03wnpoon2rah5",
+    "name": "OH Leuven",
+    "country": "Belgium",
+    "market_value": 30900000,
+    "user_count": 14612,
+    "league": "Belgian_Pro_League_2026"
+  },
+  "Orlando City": {
+    "id": "nkb1x23owxyse70",
+    "name": "Orlando",
+    "country": "United States",
+    "market_value": 59100000,
+    "user_count": 24210,
+    "league": "MLS_2026"
+  },
+  "Osnabruck": {
+    "id": "jqcfxzpow9asdt6",
+    "name": "Osnabrück",
+    "country": "Germany",
+    "market_value": 12150000,
+    "user_count": 7005,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "PSV": {
+    "id": "s4luxy1o3korihp",
+    "name": "PSV",
+    "country": "Netherlands",
+    "market_value": 284450000,
+    "user_count": 543458,
+    "league": "UEFA_Champions_League_2025"
+  },
+  "Palmeiras": {
+    "id": "7au4xbko796r31c",
+    "name": "Palmeiras",
+    "country": "Brazil",
+    "market_value": 209475000,
+    "user_count": 603511,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "Philadelphia Union": {
+    "id": "c467w80ogj0rt8p",
+    "name": "Philadelphia",
+    "country": "United States",
+    "market_value": 51900000,
+    "user_count": 28280,
+    "league": "MLS_2026"
+  },
+  "RB Bragantino": {
+    "id": "sybadnln778sdt6",
+    "name": "RB Bragantino",
+    "country": "Brazil",
+    "market_value": 97850000,
+    "user_count": 140336,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "RB Leipzig": {
+    "id": "c467w80ollhrt8p",
+    "name": "Leipzig",
+    "country": "Germany",
+    "market_value": 487950000,
+    "user_count": 583482,
+    "league": "UEFA_Champions_League_2025"
+  },
+  "Real Salt Lake": {
+    "id": "jz5xx7nosk4rbib",
+    "name": "Salt Lake",
+    "country": "United States",
+    "market_value": 54650000,
+    "user_count": 11846,
+    "league": "MLS_2026"
+  },
+  "Remo": {
+    "id": "g38gsxoovoarl7t",
+    "name": "Remo",
+    "country": "Brazil",
+    "market_value": 25625000,
+    "user_count": 29177,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "SC Freiburg": {
+    "id": "o014smco727s6pk",
+    "name": "Freiburg",
+    "country": "Germany",
+    "user_count": 133488,
+    "league": "Germany_Bundesliga_missing"
+  },
+  "SC Paderborn 07": {
+    "id": "no03wnpo4lbrah5",
+    "name": "Paderborn",
+    "country": "Germany",
+    "market_value": 48375000,
+    "user_count": 22350,
+    "league": "Germany_Bundesliga_missing"
+  },
+  "SV 07 Elversberg": {
+    "id": "c9dxsq8owp3r5s2",
+    "name": "Elversberg",
+    "country": "Germany",
+    "market_value": 58050000,
+    "user_count": 16786,
+    "league": "Germany_Bundesliga_missing"
+  },
+  "SV Werder Bremen": {
+    "id": "2l31xgoolxrsjyf",
+    "name": "Bremen",
+    "country": "Germany",
+    "market_value": 122075000,
+    "user_count": 97211,
+    "league": "Germany_Bundesliga_missing"
+  },
+  "Santos": {
+    "id": "o014smcodd0s6pk",
+    "name": "Santos",
+    "country": "Brazil",
+    "user_count": 0,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "Sao Paulo": {
+    "id": "g38gsxoorj9rl7t",
+    "name": "Sao Paulo",
+    "country": "Brazil",
+    "market_value": 84300000,
+    "user_count": 440997,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "Seattle Sounders FC": {
+    "id": "o6jamrlvt4as3t6",
+    "name": "Seattle",
+    "country": "United States",
+    "market_value": 51900000,
+    "user_count": 28302,
+    "league": "MLS_2026"
+  },
+  "Servette": {
+    "id": "jqcfxzpo24osdt6",
+    "name": "Servette",
+    "country": "Switzerland",
+    "market_value": 25875000,
+    "user_count": 50087,
+    "league": "Switzerland_Super_League"
+  },
+  "Sint Truiden": {
+    "id": "y3d7s6dolo5rq93",
+    "name": "St. Truidense",
+    "country": "Belgium",
+    "market_value": 36875000,
+    "user_count": 16753,
+    "league": "Belgian_Pro_League_2026"
+  },
+  "Sion": {
+    "id": "bm0nxito4kas3t6",
+    "name": "Sion",
+    "country": "Switzerland",
+    "market_value": 40925000,
+    "user_count": 16719,
+    "league": "Switzerland_Super_League"
+  },
+  "SpVgg Greuther Furth": {
+    "id": "neo1xaso172r6iv",
+    "name": "Furth",
+    "country": "Germany",
+    "market_value": 22250000,
+    "user_count": 16607,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "Sporting Charleroi": {
+    "id": "jy2us9tol1zn7fj",
+    "name": "Charleroi",
+    "country": "Belgium",
+    "market_value": 26850000,
+    "user_count": 21326,
+    "league": "Belgian_Pro_League_2026"
+  },
+  "Sporting Kansas City": {
+    "id": "s4luxy1om7jrihp",
+    "name": "Kansas City",
+    "country": "United States",
+    "market_value": 43875000,
+    "user_count": 12302,
+    "league": "MLS_2026"
+  },
+  "St Gallen": {
+    "id": "1z88sr5ov0zntsd",
+    "name": "St. Gallen",
+    "country": "Switzerland",
+    "market_value": 34000000,
+    "user_count": 25765,
+    "league": "Switzerland_Super_League"
+  },
+  "St Louis City SC": {
+    "id": "5z3v0blgvn1rq93",
+    "name": "St. Louis",
+    "country": "United States",
+    "market_value": 44400000,
+    "user_count": 9133,
+    "league": "MLS_2026"
+  },
+  "St Pauli": {
+    "id": "jz5xx7nosvzrbib",
+    "name": "St. Pauli",
+    "country": "Germany",
+    "market_value": 48425000,
+    "user_count": 77018,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "Standard Liege": {
+    "id": "h5bhxp8o9n4r35v",
+    "name": "Standard Liege",
+    "country": "Belgium",
+    "market_value": 53250000,
+    "user_count": 35686,
+    "league": "Belgian_Pro_League_2026"
+  },
+  "Stuttgart": {
+    "id": "jy2us9tol7hn7fj",
+    "name": "Stuttgart",
+    "country": "Germany",
+    "market_value": 379700000,
+    "user_count": 278722,
+    "league": "UEFA_Champions_League_2025"
+  },
+  "Thun": {
+    "id": "jqcfxzpowensdt6",
+    "name": "Thun",
+    "country": "Switzerland",
+    "market_value": 19700000,
+    "user_count": 11202,
+    "league": "Switzerland_Super_League"
+  },
+  "Toronto FC": {
+    "id": "54cvbml0235rl7t",
+    "name": "Toronto",
+    "country": "Canada",
+    "user_count": 20647,
+    "league": "MLS_2026"
+  },
+  "Union Saint Gilloise": {
+    "id": "sybadnln9lasdt6",
+    "name": "USG",
+    "country": "Belgium",
+    "market_value": 93700000,
+    "user_count": 149429,
+    "league": "Belgian_Pro_League_2026"
+  },
+  "Vaduz": {
+    "id": "jy2us9to478n7fj",
+    "name": "Vaduz",
+    "country": "Switzerland",
+    "market_value": 8050000,
+    "user_count": 6127,
+    "league": "Switzerland_Super_League"
+  },
+  "Vancouver Whitecaps FC": {
+    "id": "h5bhxp8oxv5r35v",
+    "name": "Vancouver ",
+    "country": "Canada",
+    "market_value": 60900000,
+    "user_count": 22052,
+    "league": "MLS_2026"
+  },
+  "Vasco da Gama": {
+    "id": "mfiws1aotl5sdxd",
+    "name": "Vasco",
+    "country": "Brazil",
+    "market_value": 133350000,
+    "user_count": 325657,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "VfB Stuttgart": {
+    "id": "jy2us9tol7hn7fj",
+    "name": "Stuttgart",
+    "country": "Germany",
+    "market_value": 379700000,
+    "user_count": 278722,
+    "league": "Germany_Bundesliga_missing"
+  },
+  "Viking": {
+    "id": "2es0s3koh8hntnv",
+    "name": "Viking",
+    "country": "Norway",
+    "market_value": 56000000,
+    "user_count": 40714,
+    "league": "UEFA_Champions_League_2025"
+  },
+  "Vitoria": {
+    "id": "jz5xx7noldjrbib",
+    "name": "Vitoria",
+    "country": "Brazil",
+    "market_value": 43475000,
+    "user_count": 124742,
+    "league": "Brazil_Serie_A_2025"
+  },
+  "Westerlo": {
+    "id": "jz5xx7nos1srbib",
+    "name": "Westerlo",
+    "country": "Belgium",
+    "market_value": 41925000,
+    "user_count": 20193,
+    "league": "Belgian_Pro_League_2026"
+  },
+  "Wolfsburg": {
+    "id": "87dyw5rolnnni6u",
+    "name": "Wolfsburg",
+    "country": "Germany",
+    "user_count": 0,
+    "league": "Germany_2_Bundesliga_2025"
+  },
+  "Young Boys": {
+    "id": "jz5xx7noldarbib",
+    "name": "Young Boys",
+    "country": "Switzerland",
+    "market_value": 67800000,
+    "user_count": 190736,
+    "league": "Switzerland_Super_League"
+  },
+  "Zuerich": {
+    "id": "nkb1x23ol58se70",
+    "name": "FC Zurich",
+    "country": "Switzerland",
+    "market_value": 16400000,
+    "user_count": 35393,
+    "league": "Switzerland_Super_League"
+  },
+  "Zulte Waregem": {
+    "id": "bm0nxitor69s3t6",
+    "name": "Zulte-Waregem",
+    "country": "Belgium",
+    "market_value": 24850000,
+    "user_count": 11412,
+    "league": "Belgian_Pro_League_2026"
+  }
+}

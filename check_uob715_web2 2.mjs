@@ -1,0 +1,16 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch();
+const p = await b.newPage();
+const calls = new Set();
+p.on('request', r => { const u=r.url(); if (u.includes('opta-api.uniscore.vn')) calls.add(u.replace('https://opta-api.uniscore.vn','')); });
+await p.goto('https://staging.uniscore.vn/en/football', { waitUntil: 'load', timeout: 60000 }).catch(e=>console.log(e.message));
+await p.waitForTimeout(2000);
+const inp = await p.$('input[placeholder="Search"]');
+await inp.click();
+await inp.type('Noah', {delay:100});
+await p.waitForTimeout(1500);
+const teamTab = await p.evaluate(() => { const el=[...document.querySelectorAll('button,div')].find(e=>e.textContent?.trim()==='Team'); if(el){el.click(); return true;} return false; });
+console.log('team tab clicked:', teamTab);
+await p.waitForTimeout(1500);
+await p.screenshot({path: '/tmp/uob715_search_team.png'});
+await b.close();

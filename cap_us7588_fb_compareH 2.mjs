@@ -1,0 +1,10 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch();
+const p = await b.newPage();
+const calls = new Set();
+p.on('request', r => { const u = r.url(); if (u.includes('opta-api.uniscore.vn')) calls.add(u.replace('https://opta-api.uniscore.vn','')); });
+await p.goto('https://staging.uniscore.vn/en/football/compare-team/juventus/h5bhxp8ov4gr35v', { waitUntil: 'load', timeout: 60000 }).catch(()=>{});
+await p.waitForTimeout(8000);
+console.log('--- all calls ---');
+[...calls].sort().forEach(u => console.log(u));
+await b.close();
