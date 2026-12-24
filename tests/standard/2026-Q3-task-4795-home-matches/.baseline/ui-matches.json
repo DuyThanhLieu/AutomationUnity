@@ -107,6 +107,15 @@
     "scoreText": null,
     "seenAt": "2026-12-16T12:53:23.310Z"
   },
+  "5z3v0blcr490vu6": {
+    "id": "5z3v0blcr490vu6",
+    "date": "2026-12-24",
+    "uiState": "live",
+    "homeTeam": "Gaziantep",
+    "awayTeam": "Balikesirspor",
+    "scoreText": null,
+    "seenAt": "2026-12-24T07:51:08.017Z"
+  },
   "5z3v0blcrz2fvu6": {
     "id": "5z3v0blcrz2fvu6",
     "date": "2026-12-16",
@@ -151,6 +160,15 @@
     "awayTeam": "Aston Villa",
     "scoreText": null,
     "seenAt": "2026-12-21T07:51:22.736Z"
+  },
+  "6hqac9l19l0yvme": {
+    "id": "6hqac9l19l0yvme",
+    "date": "2026-12-24",
+    "uiState": "live",
+    "homeTeam": "Keciorengucu",
+    "awayTeam": "Kocaelispor",
+    "scoreText": null,
+    "seenAt": "2026-12-24T07:51:08.017Z"
   },
   "6hqac9l19zh9vme": {
     "id": "6hqac9l19zh9vme",
@@ -476,6 +494,15 @@
     "scoreText": null,
     "seenAt": "2026-12-17T07:45:25.219Z"
   },
+  "mx7a61l2vp54wi4": {
+    "id": "mx7a61l2vp54wi4",
+    "date": "2026-12-24",
+    "uiState": "upcoming",
+    "homeTeam": "Besiktas",
+    "awayTeam": "Eskisehirspor",
+    "scoreText": null,
+    "seenAt": "2026-12-24T07:51:08.017Z"
+  },
   "mx7a61l2vwylwi4": {
     "id": "mx7a61l2vwylwi4",
     "date": "2026-12-16",
@@ -530,6 +557,15 @@
     "scoreText": null,
     "seenAt": "2026-12-17T07:45:25.219Z"
   },
+  "o6jamrlr15zlw7q": {
+    "id": "o6jamrlr15zlw7q",
+    "date": "2026-12-24",
+    "uiState": "upcoming",
+    "homeTeam": "Goztepe",
+    "awayTeam": "Corum",
+    "scoreText": null,
+    "seenAt": "2026-12-24T07:51:08.017Z"
+  },
   "o6jamrlr1j7mw7q": {
     "id": "o6jamrlr1j7mw7q",
     "date": "2026-12-23",
@@ -556,6 +592,15 @@
     "awayTeam": "Angers",
     "scoreText": null,
     "seenAt": "2026-12-18T07:10:26.985Z"
+  },
+  "o8tzjglq4er0w47": {
+    "id": "o8tzjglq4er0w47",
+    "date": "2026-12-24",
+    "uiState": "upcoming",
+    "homeTeam": "Trabzonspor",
+    "awayTeam": "Sebat Genclikspor",
+    "scoreText": null,
+    "seenAt": "2026-12-24T07:51:08.017Z"
   },
   "o8tzjglq4lnkw47": {
     "id": "o8tzjglq4lnkw47",
