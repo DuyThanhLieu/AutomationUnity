@@ -53,6 +53,15 @@
     "scoreText": null,
     "seenAt": "2026-12-16T12:53:23.310Z"
   },
+  "270vqalr7x89w0m": {
+    "id": "270vqalr7x89w0m",
+    "date": "2026-12-26",
+    "uiState": "live",
+    "homeTeam": "Aston Villa",
+    "awayTeam": "Leeds",
+    "scoreText": null,
+    "seenAt": "2026-12-26T07:48:31.209Z"
+  },
   "4m9appl6ej25r6b": {
     "id": "4m9appl6ej25r6b",
     "date": "2026-12-25",
@@ -106,6 +115,15 @@
     "awayTeam": "Deportivo",
     "scoreText": null,
     "seenAt": "2026-12-16T12:53:23.310Z"
+  },
+  "5z3v0bl2l9s1vu6": {
+    "id": "5z3v0bl2l9s1vu6",
+    "date": "2026-12-26",
+    "uiState": "live",
+    "homeTeam": "Everton",
+    "awayTeam": "Sunderland",
+    "scoreText": null,
+    "seenAt": "2026-12-26T07:48:31.209Z"
   },
   "5z3v0blc14b8vu6": {
     "id": "5z3v0blc14b8vu6",
@@ -341,6 +359,15 @@
     "scoreText": null,
     "seenAt": "2026-12-18T07:10:26.985Z"
   },
+  "a8qv3rlqle0qr1c": {
+    "id": "a8qv3rlqle0qr1c",
+    "date": "2026-12-26",
+    "uiState": "upcoming",
+    "homeTeam": "Hull",
+    "awayTeam": "Liverpool",
+    "scoreText": null,
+    "seenAt": "2026-12-26T07:48:31.209Z"
+  },
   "a8qv3rlqmpcwr1c": {
     "id": "a8qv3rlqmpcwr1c",
     "date": "2026-12-19",
@@ -413,6 +440,15 @@
     "scoreText": null,
     "seenAt": "2026-12-19T06:57:43.871Z"
   },
+  "cq0afilnm9zxv78": {
+    "id": "cq0afilnm9zxv78",
+    "date": "2026-12-26",
+    "uiState": "upcoming",
+    "homeTeam": "Ipswich",
+    "awayTeam": "Brentford",
+    "scoreText": null,
+    "seenAt": "2026-12-26T07:48:31.209Z"
+  },
   "gk7aeql4gn3qv0f": {
     "id": "gk7aeql4gn3qv0f",
     "date": "2026-12-17",
@@ -475,6 +511,15 @@
     "awayTeam": "Inter",
     "scoreText": null,
     "seenAt": "2026-12-18T07:10:26.985Z"
+  },
+  "go6v7ilslz3arxk": {
+    "id": "go6v7ilslz3arxk",
+    "date": "2026-12-26",
+    "uiState": "upcoming",
+    "homeTeam": "Tottenham",
+    "awayTeam": "Bournemouth",
+    "scoreText": null,
+    "seenAt": "2026-12-26T07:48:31.209Z"
   },
   "go6v7ilslznarxk": {
     "id": "go6v7ilslznarxk",
@@ -539,6 +584,15 @@
     "scoreText": null,
     "seenAt": "2026-12-19T06:57:43.871Z"
   },
+  "mx7a61lrlv6owi4": {
+    "id": "mx7a61lrlv6owi4",
+    "date": "2026-12-26",
+    "uiState": "upcoming",
+    "homeTeam": "Fulham",
+    "awayTeam": "Brighton",
+    "scoreText": null,
+    "seenAt": "2026-12-26T07:48:31.209Z"
+  },
   "mx7a61lrm821wi4": {
     "id": "mx7a61lrm821wi4",
     "date": "2026-12-17",
@@ -565,6 +619,15 @@
     "awayTeam": "Freiburg",
     "scoreText": null,
     "seenAt": "2026-12-17T07:45:25.219Z"
+  },
+  "n97akmlnl4akwnv": {
+    "id": "n97akmlnl4akwnv",
+    "date": "2026-12-26",
+    "uiState": "upcoming",
+    "homeTeam": "Newcastle",
+    "awayTeam": "Man City",
+    "scoreText": null,
+    "seenAt": "2026-12-26T07:48:31.209Z"
   },
   "o6jamrlr15zlw7q": {
     "id": "o6jamrlr15zlw7q",
