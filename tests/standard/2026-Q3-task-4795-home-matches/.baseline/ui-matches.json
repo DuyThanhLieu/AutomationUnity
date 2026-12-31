@@ -62,6 +62,15 @@
     "scoreText": null,
     "seenAt": "2026-12-26T07:48:31.209Z"
   },
+  "5z3v0bl2wd8wvu6": {
+    "id": "5z3v0bl2wd8wvu6",
+    "date": "2026-12-31",
+    "uiState": "live",
+    "homeTeam": "Al-Ettifaq",
+    "awayTeam": "Al-Fayha",
+    "scoreText": null,
+    "seenAt": "2026-12-31T08:34:36.596Z"
+  },
   "5z3v0blcr490vu6": {
     "id": "5z3v0blcr490vu6",
     "date": "2026-12-24",
@@ -124,6 +133,15 @@
     "awayTeam": "Lazio",
     "scoreText": null,
     "seenAt": "2026-12-22T07:56:54.187Z"
+  },
+  "9zuz9plc7dyqrm3": {
+    "id": "9zuz9plc7dyqrm3",
+    "date": "2026-12-31",
+    "uiState": "upcoming",
+    "homeTeam": "Al-Ittihad",
+    "awayTeam": "Al-Taawoun",
+    "scoreText": null,
+    "seenAt": "2026-12-31T08:34:36.596Z"
   },
   "a8qv3rlqle0qr1c": {
     "id": "a8qv3rlqle0qr1c",
@@ -295,5 +313,14 @@
     "awayTeam": "Sebat Genclikspor",
     "scoreText": null,
     "seenAt": "2026-12-24T07:51:08.017Z"
+  },
+  "sybadnlf2wbxwhq": {
+    "id": "sybadnlf2wbxwhq",
+    "date": "2026-12-31",
+    "uiState": "upcoming",
+    "homeTeam": "Al Kholood",
+    "awayTeam": "Al-Hazm",
+    "scoreText": null,
+    "seenAt": "2026-12-31T08:34:36.596Z"
   }
 }
