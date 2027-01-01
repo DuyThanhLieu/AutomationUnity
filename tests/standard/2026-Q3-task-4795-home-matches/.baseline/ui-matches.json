@@ -8,15 +8,6 @@
     "scoreText": null,
     "seenAt": "2026-12-30T08:34:48.807Z"
   },
-  "1ztvu6l8wz65v9p": {
-    "id": "1ztvu6l8wz65v9p",
-    "date": "2026-12-21",
-    "uiState": "upcoming",
-    "homeTeam": "Athletic Club",
-    "awayTeam": "Real Betis",
-    "scoreText": null,
-    "seenAt": "2026-12-21T07:51:22.736Z"
-  },
   "270vqalr7x89w0m": {
     "id": "270vqalr7x89w0m",
     "date": "2026-12-26",
@@ -89,15 +80,6 @@
     "scoreText": null,
     "seenAt": "2026-12-27T07:48:44.051Z"
   },
-  "623z28lelpqevx5": {
-    "id": "623z28lelpqevx5",
-    "date": "2026-12-21",
-    "uiState": "live",
-    "homeTeam": "Chelsea",
-    "awayTeam": "Aston Villa",
-    "scoreText": null,
-    "seenAt": "2026-12-21T07:51:22.736Z"
-  },
   "6hqac9l19l0yvme": {
     "id": "6hqac9l19l0yvme",
     "date": "2026-12-24",
@@ -169,6 +151,15 @@
     "awayTeam": "Bournemouth",
     "scoreText": null,
     "seenAt": "2026-12-30T08:34:48.807Z"
+  },
+  "a8qv3rlqlec4r1c": {
+    "id": "a8qv3rlqlec4r1c",
+    "date": "2027-01-01",
+    "uiState": "live",
+    "homeTeam": "Leeds",
+    "awayTeam": "Everton",
+    "scoreText": null,
+    "seenAt": "2027-01-01T08:54:53.837Z"
   },
   "b44vv3l36n3mrxp": {
     "id": "b44vv3l36n3mrxp",
